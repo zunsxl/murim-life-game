@@ -1,0 +1,94 @@
+using Murim.Core.Camera;
+using UnityEngine;
+
+namespace Murim.View
+{
+    /// <summary>
+    /// Drives the locked orthographic Valley camera by polling input, stepping <see cref="CameraRules"/>,
+    /// and applying position and orthographic size without per-frame allocations.
+    /// </summary>
+    public sealed class CameraRig : MonoBehaviour
+    {
+        private const float CameraDepthZ = -10f;
+
+        private readonly CameraInputReader _inputReader = new CameraInputReader();
+
+        private Camera _mainCamera;
+        private LetterboxViewport _letterboxViewport;
+        private CameraTunables _tunables = CameraTunables.Default;
+        private ViewState _state = ViewState.Default;
+        private bool _initialized;
+
+        public ViewState State => _state;
+        public CameraTunables Tunables => _tunables;
+        public Camera MainCamera => _mainCamera;
+        public LetterboxViewport LetterboxViewport => _letterboxViewport;
+        public CameraInputReader InputReader => _inputReader;
+
+        /// <summary>
+        /// Binds camera dependencies and applies the initial default framing and letterboxed viewport.
+        /// </summary>
+        public void Initialize(Camera mainCamera, LetterboxViewport letterboxViewport, CameraTunables tunables)
+        {
+            _mainCamera = mainCamera;
+            _letterboxViewport = letterboxViewport;
+            _tunables = tunables;
+            _state = ViewState.Default;
+            _initialized = true;
+
+            if (_letterboxViewport != null)
+            {
+                _letterboxViewport.SyncViewport();
+            }
+
+            ApplyState();
+        }
+
+        /// <summary>
+        /// Sets the camera state explicitly and updates the camera transform and orthographic size.
+        /// </summary>
+        public void SetState(ViewState state)
+        {
+            _state = state;
+            ApplyState();
+        }
+
+        /// <summary>
+        /// Advances <see cref="State"/> by one step and applies the resulting transform and orthographic size.
+        /// </summary>
+        public void StepAndApply(in CameraInput input)
+        {
+            _state = CameraRules.Step(in _state, in input, in _tunables);
+            ApplyState();
+        }
+
+        private void Update()
+        {
+            if (!_initialized || _mainCamera == null || _letterboxViewport == null)
+            {
+                return;
+            }
+
+            _letterboxViewport.SyncViewport();
+            _inputReader.Read(
+                Application.isFocused,
+                _letterboxViewport.ViewportPx,
+                Time.unscaledDeltaTime,
+                out CameraInput input);
+            StepAndApply(in input);
+        }
+
+        private void ApplyState()
+        {
+            if (_mainCamera == null)
+            {
+                return;
+            }
+
+            float worldX = _state.CenterX / ReferenceCanvas.PixelsPerWorldUnit;
+            float worldY = _state.CenterY / ReferenceCanvas.PixelsPerWorldUnit;
+            _mainCamera.transform.position = new Vector3(worldX, worldY, CameraDepthZ);
+            _mainCamera.orthographicSize = ReferenceCanvas.HalfHeight / ReferenceCanvas.PixelsPerWorldUnit / _state.Zoom;
+        }
+    }
+}
