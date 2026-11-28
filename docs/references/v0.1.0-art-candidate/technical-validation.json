@@ -1,0 +1,405 @@
+{
+  "status": "PASS",
+  "scope": "Delivered PNG format checks only. Not a Unity test or visual-reference acceptance.",
+  "expectedFiles": 22,
+  "actualFiles": 22,
+  "totalBytes": 46280705,
+  "results": [
+    {
+      "file": "art001_base_terrain.png",
+      "sortOrder": 0,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 17152990,
+      "visiblePixelFraction": 1,
+      "sha256": "b0ac1ff38ac7951be7147647684cf92c376023347fd9872e6e01a8168ec0bfd3"
+    },
+    {
+      "file": "art003_stream_river.png",
+      "sortOrder": 10,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1912892,
+      "visiblePixelFraction": 0.09445240162037037,
+      "sha256": "c06ba9023e1f342706ab28e832e5511678d5eb23c58d3f33a9760f39c6a9d76c"
+    },
+    {
+      "file": "art003_waterfall.png",
+      "sortOrder": 20,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 327146,
+      "visiblePixelFraction": 0.0100024112654321,
+      "sha256": "82d626bdb00ce8882aeb44b87237377b45233a6ae45da2b634f9aa721483e0ee"
+    },
+    {
+      "file": "art002_slope_upper_terrace.png",
+      "sortOrder": 30,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1113124,
+      "visiblePixelFraction": 0.042553650655864195,
+      "sha256": "92245738f234473c9a93752077ecacb1dff95db4605bb8236ac5e97cbe80d651"
+    },
+    {
+      "file": "art002_slope_north_riverbank.png",
+      "sortOrder": 40,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 721919,
+      "visiblePixelFraction": 0.025809220679012347,
+      "sha256": "45e29444d5076310dfa428c6c1aafc4c9b558f19b0031ed9e26fbd64c7c9d460"
+    },
+    {
+      "file": "art004_spring_pool.png",
+      "sortOrder": 50,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 497983,
+      "visiblePixelFraction": 0.016658347800925927,
+      "sha256": "451316c89f596627b1a31e27587fde05ed7df48812d625474c26a557e999a355"
+    },
+    {
+      "file": "art007_bamboo_rear.png",
+      "sortOrder": 60,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1534381,
+      "visiblePixelFraction": 0.06748119212962964,
+      "sha256": "e7a66473ee8acb2ea05a0d8dda82dfc827f2d57cc9eab405c3a37a68fa9ac878"
+    },
+    {
+      "file": "art006_trees_backdrop.png",
+      "sortOrder": 70,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1591851,
+      "visiblePixelFraction": 0.05273316936728395,
+      "sha256": "b4ffbfa240e1309ace0f29bc6236fba8f0ddbb8f7a2fa691f2b848f29f7e4e5a"
+    },
+    {
+      "file": "art007_bamboo_front.png",
+      "sortOrder": 80,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1724206,
+      "visiblePixelFraction": 0.05538375289351852,
+      "sha256": "40f3481a0b21b84fa185dc8be626c7e6b6cf82a1e5b5527d3389d0efe6cacada"
+    },
+    {
+      "file": "art005_rocks_ridge_crags.png",
+      "sortOrder": 90,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1980309,
+      "visiblePixelFraction": 0.07915593653549383,
+      "sha256": "12c2bda7ca624112e3771a245b77ca188bbe8534591d52c9a8a5b6cbb7003911"
+    },
+    {
+      "file": "art006_trees_ridge.png",
+      "sortOrder": 100,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1040067,
+      "visiblePixelFraction": 0.032435619212962966,
+      "sha256": "7bcaca97d9f9f41ca91b461f79652035a514abc95b2ab676b0b3da4c54f1c120"
+    },
+    {
+      "file": "art005_rocks_waterfall_gorge.png",
+      "sortOrder": 110,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 840529,
+      "visiblePixelFraction": 0.022810932677469135,
+      "sha256": "006bfe088ea41c354be78da656ec904327a4e96f1da0c8e63af33e413371fb3d"
+    },
+    {
+      "file": "art005_rocks_mid_left.png",
+      "sortOrder": 120,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 641902,
+      "visiblePixelFraction": 0.021836540316358025,
+      "sha256": "c51edf8b130a29259d29555ad62540fb7c1a4ebb85d1e9f3ce786e87ad28fb63"
+    },
+    {
+      "file": "art005_rocks_east_clearing.png",
+      "sortOrder": 130,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 810470,
+      "visiblePixelFraction": 0.026671971450617282,
+      "sha256": "4b0ee99e9a61e21e461fb297c6f4f6eeebc597cf54e98d05d200cae58ef017af"
+    },
+    {
+      "file": "art005_rocks_north_bank.png",
+      "sortOrder": 140,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1637951,
+      "visiblePixelFraction": 0.057754509066358026,
+      "sha256": "1366971afab462bbcb3d251c68b5d330cd305d92488991a5aea9ee9435909f82"
+    },
+    {
+      "file": "art005_rocks_south_bank.png",
+      "sortOrder": 150,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1740069,
+      "visiblePixelFraction": 0.06612569926697531,
+      "sha256": "810d96c722cfeffa8bb3f9918cc4cc108ab5dd432d58d5170235b2f873448b53"
+    },
+    {
+      "file": "art008_wildflowers.png",
+      "sortOrder": 160,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 4335031,
+      "visiblePixelFraction": 0.14270640432098766,
+      "sha256": "00096103b5bf1693d0bf982fc1887224a22fdcfc7391e98ed68e630d81bba995"
+    },
+    {
+      "file": "art008_ferns.png",
+      "sortOrder": 170,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 1575474,
+      "visiblePixelFraction": 0.05037893036265432,
+      "sha256": "5cc75d1e07ae7ba6023a4a841338dae07f6e503cc44c1bf703a304cca9f4be74"
+    },
+    {
+      "file": "art008_shrubs.png",
+      "sortOrder": 180,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 3947608,
+      "visiblePixelFraction": 0.13405225212191357,
+      "sha256": "d5ba9538639f2a05e17310bcd1ad54fd5968035c91814d85bcb8e4ebff8b537f"
+    },
+    {
+      "file": "art006_trees_mid_left_pine.png",
+      "sortOrder": 190,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 240925,
+      "visiblePixelFraction": 0.006350067515432099,
+      "sha256": "6fad3d931f58b6a68a1f82ef495c441695c585487ce0d98d2898329802aa650b"
+    },
+    {
+      "file": "art006_trees_left_blossom.png",
+      "sortOrder": 200,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 616222,
+      "visiblePixelFraction": 0.01866114486882716,
+      "sha256": "5c014e61b03ebba8ec05727d3c0c2c15aee5396ae9fdc600a17db1a46acc0ffd"
+    },
+    {
+      "file": "art004_central_pine.png",
+      "sortOrder": 210,
+      "checks": {
+        "dimensions": true,
+        "bitDepth": true,
+        "mode": true,
+        "nonInterlaced": true,
+        "colorProfile": true,
+        "sizeCap": true,
+        "alpha": true,
+        "nonEmpty": true
+      },
+      "allPass": true,
+      "bytes": 297656,
+      "visiblePixelFraction": 0.008196252893518519,
+      "sha256": "7b3ba7a5da3e272032d8ae9a8de9a91408fb1b8d20d0d963ca9ece8ff0e7e245"
+    }
+  ]
+}
