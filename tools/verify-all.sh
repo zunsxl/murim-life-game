@@ -233,7 +233,7 @@ run_suite_core() {
   fi
 
   local -a args
-  args=(test "tests/Core/Murim.Core.Tests.csproj" -c Release --locked-mode)
+  args=(test "tests/Core/Murim.Core.Tests.csproj" -c Release -p:RestoreLockedMode=true)
   if [ -n "${filter}" ]; then
     args+=(--filter "${filter}")
   fi
@@ -384,7 +384,11 @@ EOF
   : > "${log_file}"
   MOCK_LOG="${log_file}" PATH="${mock_bin}:${PATH}" UNITY_EDITOR_PATH="${mock_bin}/mock-unity" \
     bash "${runner}" --suite core --filter "T-CORE-01" >>"${out_file}" 2>&1
-  grep -qE '^dotnet test tests/Core/Murim\.Core\.Tests\.csproj .*--filter T-CORE-01' "${log_file}"
+  grep -qE '^dotnet test tests/Core/Murim\.Core\.Tests\.csproj .*-p:RestoreLockedMode=true .*--filter T-CORE-01' "${log_file}"
+  if grep -q -- '--locked-mode' "${log_file}"; then
+    emit_err "SELF-TEST FAIL: core suite must not pass --locked-mode directly to dotnet test"
+    return 1
+  fi
 
   : > "${log_file}"
   MOCK_LOG="${log_file}" PATH="${mock_bin}:${PATH}" UNITY_EDITOR_PATH="${mock_bin}/mock-unity" \
