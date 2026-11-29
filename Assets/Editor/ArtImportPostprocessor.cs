@@ -35,6 +35,13 @@ namespace Murim.Editor
                 ? SpriteMeshType.FullRect
                 : SpriteMeshType.Tight;
 
+            ApplyImporterDefaults(importer);
+            SyncLegacyMaxTextureSize(importer);
+            ApplySpriteTextureSettings(importer, meshType);
+        }
+
+        private static void ApplyImporterDefaults(TextureImporter importer)
+        {
             importer.textureType = TextureImporterType.Sprite;
             importer.spriteImportMode = SpriteImportMode.Single;
             importer.spritePixelsPerUnit = TargetPixelsPerUnit;
@@ -53,7 +60,10 @@ namespace Murim.Editor
             defaultPlatform.textureCompression = TextureImporterCompression.CompressedHQ;
             defaultPlatform.crunchedCompression = false;
             importer.SetPlatformTextureSettings(defaultPlatform);
+        }
 
+        private static void SyncLegacyMaxTextureSize(TextureImporter importer)
+        {
             var serializedImporter = new SerializedObject(importer);
             SerializedProperty legacyMaxSizeProp = serializedImporter.FindProperty("m_MaxTextureSize");
             if (legacyMaxSizeProp != null && legacyMaxSizeProp.intValue != TargetMaxTextureSize)
@@ -61,7 +71,10 @@ namespace Murim.Editor
                 legacyMaxSizeProp.intValue = TargetMaxTextureSize;
                 serializedImporter.ApplyModifiedPropertiesWithoutUndo();
             }
+        }
 
+        private static void ApplySpriteTextureSettings(TextureImporter importer, SpriteMeshType meshType)
+        {
             var settings = new TextureImporterSettings();
             importer.ReadTextureSettings(settings);
             settings.spriteMode = (int)SpriteImportMode.Single;
