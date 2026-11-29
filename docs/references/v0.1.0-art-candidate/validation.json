@@ -263,7 +263,7 @@
       "space": "srgb",
       "hasAlpha": true,
       "hasIcc": true,
-      "bytes": 1591851,
+      "bytes": 990923,
       "clearedEdgePixels": 10480,
       "registration": {
         "sourceBounds": {
@@ -286,7 +286,7 @@
         },
         "note": "Authoring correction only; exported canvas remains full frame with center origin."
       },
-      "sha256": "b4ffbfa240e1309ace0f29bc6236fba8f0ddbb8f7a2fa691f2b848f29f7e4e5a",
+      "sha256": "add63795baaafc5f0983b5eabbde7ec0ef3fcaa7fe39dd05debe6eb3d8d9ebbb",
       "technicalPass": true
     },
     {
@@ -600,10 +600,10 @@
       "space": "srgb",
       "hasAlpha": true,
       "hasIcc": true,
-      "bytes": 4335031,
+      "bytes": 2997736,
       "clearedEdgePixels": 174655,
       "registration": "Full-frame proportional resampling; no crop in exported canvas",
-      "sha256": "00096103b5bf1693d0bf982fc1887224a22fdcfc7391e98ed68e630d81bba995",
+      "sha256": "e6b2c1f8043ca7682cd67108b5b511b05fc11af6e1cc19edf7d4d96db5070b41",
       "technicalPass": true
     },
     {
@@ -787,6 +787,7 @@
     "Central pine/pool, waterfall, terrace and several boulder bounds were corrected during authoring, but bounding alignment is not proof of matching internal shapes.",
     "Terrain is newly painted and has different small-scale meadow texture and vegetation distribution from the reference.",
     "All sources were generated at 1672 x 941 and resampled. Maximum-zoom fine detail does not equal native 3840 x 2160 painting.",
-    "Unity import, build capture and runtime package checks have not been run; these files are a standalone art handoff."
-  ]
+    "The implementation reviewer reports Unity checks on the prior candidate in PR #8 comment 7248159409. The corrected assets still need Unity reimport and an art-suite rerun."
+  ],
+  "alphaCorrection": "alpha-correction.json"
 }
