@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.IO;
 using Murim.Core.Camera;
@@ -24,6 +25,27 @@ namespace Murim.Tests.Engine
             base.Setup();
             _keyboard = InputSystem.AddDevice<Keyboard>();
             _mouse = InputSystem.AddDevice<Mouse>();
+        }
+
+        [UnityTearDown]
+        public IEnumerator TearDownValleyScene()
+        {
+            ValleyBootstrap[] bootstraps = UnityEngine.Object.FindObjectsByType<ValleyBootstrap>(FindObjectsSortMode.None);
+            for (int i = 0; i < bootstraps.Length; i++)
+            {
+                if (bootstraps[i] != null)
+                {
+                    UnityEngine.Object.DestroyImmediate(bootstraps[i].gameObject);
+                }
+            }
+
+            Scene valleyScene = SceneManager.GetSceneByName("Valley");
+            if (valleyScene.IsValid() && valleyScene.isLoaded)
+            {
+                Scene emptyScene = SceneManager.CreateScene("EmptyTeardown_" + Guid.NewGuid().ToString("N"));
+                SceneManager.SetActiveScene(emptyScene);
+                yield return SceneManager.UnloadSceneAsync(valleyScene);
+            }
         }
 
         [UnityTest]
