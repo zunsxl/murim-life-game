@@ -24,7 +24,7 @@ namespace Murim.Core.Camera
             ViewState next = ApplyWheelZoom(state, input, tunables);
             next = ApplyKeyboardZoom(next, input, tunables, dt);
             next = ApplyPan(next, input, tunables, dt);
-            return ClampToBounds(next);
+            return ClampToBounds(next, tunables);
         }
 
         private static ViewState ApplyWheelZoom(in ViewState state, in CameraInput input, in CameraTunables tunables)
@@ -137,10 +137,13 @@ namespace Murim.Core.Camera
             return new ViewState(centerX, centerY, state.Zoom);
         }
 
-        private static ViewState ClampToBounds(in ViewState state)
+        private static ViewState ClampToBounds(in ViewState state, in CameraTunables tunables)
         {
-            float maxOffsetX = ReferenceCanvas.HalfWidth * (1f - (1f / state.Zoom));
-            float maxOffsetY = ReferenceCanvas.HalfHeight * (1f - (1f / state.Zoom));
+            WorldBounds.ComputeMaxCenterOffset(
+                state.Zoom,
+                tunables.PerimeterMistMarginCu,
+                out float maxOffsetX,
+                out float maxOffsetY);
             float centerX = Clamp(state.CenterX, -maxOffsetX, maxOffsetX);
             float centerY = Clamp(state.CenterY, -maxOffsetY, maxOffsetY);
             return new ViewState(centerX, centerY, state.Zoom);

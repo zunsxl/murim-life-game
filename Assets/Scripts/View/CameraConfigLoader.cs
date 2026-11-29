@@ -47,6 +47,7 @@ namespace Murim.View
                     dto.wheelZoomStep,
                     dto.keyZoomRatePerSec,
                     dto.keyPanViewHeightsPerSec,
+                    CameraTunables.DefaultPerimeterMistMarginCu,
                     out CameraTunables tunables,
                     out string validationReason))
             {
