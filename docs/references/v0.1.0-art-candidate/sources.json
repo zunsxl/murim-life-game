@@ -68,7 +68,7 @@
     "generatorOutput": "exec-9d439b6e-57e2-4943-b2d6-2b14a777e0ab.png",
     "promptFile": "prompts.json",
     "correctionPrompt": null,
-    "postProcessing": "Sharp: alpha cleanup, authoring registration adjustments, muted-palette normalization, full-canvas resampling to 3840x2160, PNG sRGB export",
+    "postProcessing": "Sharp: alpha cleanup, authoring registration adjustments, muted-palette normalization, full-canvas resampling to 3840x2160, PNG sRGB export; Pillow: alpha-only normalization to 0–255; straight RGB, zero-alpha mask and ICC profile verified unchanged",
     "referencePixelsUsedInRuntimeAsset": false
   },
   {
@@ -149,7 +149,7 @@
     "generatorOutput": "exec-f09f7fb4-4cbc-493c-bd53-6fa7854ff348.png",
     "promptFile": "prompts.json",
     "correctionPrompt": null,
-    "postProcessing": "Sharp: alpha cleanup, authoring registration adjustments, muted-palette normalization, full-canvas resampling to 3840x2160, PNG sRGB export",
+    "postProcessing": "Sharp: alpha cleanup, authoring registration adjustments, muted-palette normalization, full-canvas resampling to 3840x2160, PNG sRGB export; Pillow: alpha-only normalization to 0–255; straight RGB, zero-alpha mask and ICC profile verified unchanged",
     "referencePixelsUsedInRuntimeAsset": false
   },
   {

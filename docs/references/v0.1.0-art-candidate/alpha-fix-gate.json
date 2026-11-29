@@ -1,0 +1,8 @@
+{
+  "command": "python quality-gates/run_gates.py art-quality --spec docs/specs/v0.1.0-technical.md",
+  "decision": "PASS",
+  "exitCode": 0,
+  "findings": {"Critical": 0, "High": 0, "Medium": 0, "Low": 0},
+  "checks": {"AQ-1": "PASS", "AQ-2": "PASS", "AQ-3": "PASS", "AQ-4": "PASS", "AQ-5": "PASS", "AQ-6": "SKIP: no fonts", "AQ-7": "SKIP: no Unity metadata on this branch; --require-meta not set", "AQ-8": "PASS: all eight families credited"},
+  "limits": "File-level gate only. Exact alpha endpoints independently checked in technical-validation.json. Corrected Unity imports and runtime captures require retesting on the implementation branch. RC-3 through RC-5 remain not passed."
+}
