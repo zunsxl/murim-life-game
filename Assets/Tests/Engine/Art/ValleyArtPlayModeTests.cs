@@ -14,6 +14,27 @@ namespace Murim.Tests.Engine.Art
     [Category("Art")]
     public sealed class ValleyArtPlayModeTests
     {
+        [UnityTearDown]
+        public IEnumerator TearDown()
+        {
+            ValleyBootstrap[] bootstraps = UnityEngine.Object.FindObjectsByType<ValleyBootstrap>(FindObjectsSortMode.None);
+            for (int i = 0; i < bootstraps.Length; i++)
+            {
+                if (bootstraps[i] != null)
+                {
+                    UnityEngine.Object.DestroyImmediate(bootstraps[i].gameObject);
+                }
+            }
+
+            Scene valleyScene = SceneManager.GetSceneByName("Valley");
+            if (valleyScene.IsValid() && valleyScene.isLoaded)
+            {
+                Scene emptyScene = SceneManager.CreateScene("EmptyTeardown_" + Guid.NewGuid().ToString("N"));
+                SceneManager.SetActiveScene(emptyScene);
+                yield return SceneManager.UnloadSceneAsync(valleyScene);
+            }
+        }
+
         [UnityTest]
         public IEnumerator T_ART_04_ValleyLoadsAll22LayersWithBoundsSortOrderMaterialAndCaptures()
         {
