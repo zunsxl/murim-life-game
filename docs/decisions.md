@@ -31,7 +31,7 @@ To waive a specific blocking deterministic gate finding, record an entry here co
 
 ## Version decisions
 
-### v0.1.0 *(Spec Draft 4 — awaiting owner approval)*
+### v0.1.0 *(Specs approved 2026-11-29; product-spec file header retains Draft 4)*
 
 | Topic | Decision | Reason | Link |
 |---|---|---|---|
