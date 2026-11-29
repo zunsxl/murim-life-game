@@ -1,0 +1,200 @@
+[
+  {
+    "file": "art001_base_terrain.png",
+    "sortOrder": 0,
+    "mode": "RGB",
+    "width": 3840,
+    "height": 2160,
+    "content": "All six ground zones as one opaque painting covering every pixel, including ground under every other layer and the three former interface areas",
+    "prompt": "Use case: stylized-concept. Production asset: art001_base_terrain.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. Paint ONLY the continuous opaque ground substrate of this valley, with all six zones covered edge-to-edge: upper-left rocky hillside, elevated upper-center terrace, upper-right descending slope, central clearing, north riverbank and south foreground bank. Reconstruct natural meadow under all removed buildings/paths/UI. REMOVE all buildings/props/people/interface, trees, bamboo, large rocks, wildflower clusters, ferns, shrubs, pool and flowing water; those are separate layers. Fill their hidden footprints with plausible adjoining meadow/earth, including an earth riverbed beneath later water. Keep landforms at the same exact screen positions: upper terrace step curves x10%-78% around y29%-40%; north riverbank slopes around y74%-85%; foreground riverbed spans lower y81%-100% and curls up the right edge. No prominent boulders, trees or centerpiece on this base. Subtle small grass/moss ground texture is welcome. No paths, repeated bands, trails, retaining wall, circular artificial clearing. Fully opaque RGB background, no empty transparent spots.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Fully opaque image. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art003_stream_river.png",
+    "sortOrder": 10,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Right-flank stream and foreground river, continuous under the former bridge and behind both lower interface corners",
+    "prompt": "Use case: stylized-concept. Production asset: art003_stream_river.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY the continuous RIGHT-FLANK STREAM AND FOREGROUND RIVER WATER. Preserve the exact meandering channel from source; no trees, ground, rocks, waterfalls or vegetation. Channel follows x97%-100% down y35%-70%, widens from x92%-100% at y69%-77%; sweeps across bottom from right to left: approximate north bank points (100%,70%),(91%,77%),(79%,80%),(62%,85%),(51%,86%),(37%,90%),(25%,95%),(22%,100%); south bank (100%,79%),(91%,84%),(79%,88%),(67%,91%),(55%,97%),(43%,100%). Continue water to bottom-left behind former UI where source channel implies it. Remove bridge and bridge shadows/reflections, keep clear cool slate-turquoise water, shallow submerged stones, white subtle ripples and warm light reflections. Nothing outside this winding water silhouette; full canvas alpha.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art003_waterfall.png",
+    "sortOrder": 20,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Three-tier waterfall, plunge pool, and lower rapid; overlaps the stream so no gap shows where they join",
+    "prompt": "Use case: stylized-concept. Production asset: art003_waterfall.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY upper-right WATERFALL WATER AND FOAM: three tiers, small plunge pool and lower rapid. Exact source location, mostly x91%-100%, y19%-39%, with tiny join down to y43% at right edge. Keep three irregular cascades descending between the rocks, source silhouette and fall heights. No rocks, grass, trees, bamboo, ground or other river stretch. Transparent holes between cascades. Cool grey-turquoise water, pale foam, same small scale and painterly detail as source.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art002_slope_upper_terrace.png",
+    "sortOrder": 30,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Upper-terrace embankment behind the central clearing",
+    "prompt": "Use case: stylized-concept. Production asset: art002_slope_upper_terrace.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY narrow upper-terrace NATURAL EARTH EMBANKMENT spanning source retaining-wall footprint, continuous but irregular from x12% y27% across x21%-42% y29%-36%, center x43%-53% y28%-38%, right x54%-72% y30%-40%. This is a low grassy natural slope, not a mountain or wall. Replace stairs, masonry, balustrades and lanterns with grass/moss/soil using exact old step heights and contour. Preserve clearings above/below: all other image pixels transparent. A few subtle embedded small weathered rocks, no distinct large boulders, no tree, no flowering bushes. No clipped straight rectangular patch, soften natural grass edge.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art002_slope_north_riverbank.png",
+    "sortOrder": 40,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Clearing-side (north) riverbank embankment; its lower edge overlaps the river",
+    "prompt": "Use case: stylized-concept. Production asset: art002_slope_north_riverbank.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY north riverbank EARTH EMBANKMENT corresponding to foreground retaining wall and former bridge north landing. Narrow irregular band from x28% y79%, through x38% y73%, x47% y72%, x58% y72%, x64% y70%, x68% y73%, ending x72% y77%; lower mossy bank edge down to y86%. Use natural grass-moss soil slope with little embedded stones and no masonry or stairs. Match original height, preserve river channel outside. No river water, bridge, trees, large separate boulders or flowers; all other canvas transparent.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art004_spring_pool.png",
+    "sortOrder": 50,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Pool water, mossy rock island, and the natural river-stone and earth rim",
+    "prompt": "Use case: stylized-concept. Production asset: art004_spring_pool.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY central NATURAL SPRING POOL: keep original crescent water and mossy rocky island, replace octagonal constructed wall by LOW irregular mossy river stones and earth rim. Bounds x41.2%-55.2%, y44.3%-60.8%, center x48%,y53%. Exact water crescent and island scale from source. NO PINE TREE OR ROOTS (separate layer), no other vegetation except moss on pool rocks, no external grass carpet. Low roughly oval perspective pool, neither pond enlarged nor symmetrical ring. No masonry, blocks or mortar. All other full canvas transparent.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art007_bamboo_rear.png",
+    "sortOrder": 60,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Rear deep-shaded grove backdrop",
+    "prompt": "Use case: stylized-concept. Production asset: art007_bamboo_rear.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY REAR DEEP-SHADED BAMBOO GROVE. Source upper-right background x58%-100%, y0%-20%, dropping to y27% along far right. Keep same grove boundary and dense slender dark olive/forest-green culm rhythm, extend behind removed status bar and roof occlusions. This is the rear thin trunk/leaf depth layer, not sunlit front fronds. Do not add rocks, ground, trees or manmade structures. Nothing elsewhere in canvas; genuine alpha around irregular grove. No rectangular solid background.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art006_trees_backdrop.png",
+    "sortOrder": 70,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Upper-center ridge backdrop trees with completed lower trunks",
+    "prompt": "Use case: stylized-concept. Production asset: art006_trees_backdrop.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY UPPER-CENTER RIDGE BACKDROP TREES behind former main hall, between x31%-63%, y0%-21%, completing lower trunks behind removed hall roof. Same source small irregular crowns, restrained warm olive-yellow foliage with dark trunks, transitions to bamboo on right. No bamboo culms, rocks, ground, or foreground trees. No new giant tree landmark. Broad irregular canopy top-clipped by image edge; natural transparent gaps. Exact fullframe location and scale.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art007_bamboo_front.png",
+    "sortOrder": 80,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Foreground sunlit culms and leaf canopy, extended across the former top bar",
+    "prompt": "Use case: stylized-concept. Production asset: art007_bamboo_front.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY FRONT SUNLIT BAMBOO CULMS AND FEATHERY LEAVES. Upper-right source grove from x57%-100%, y0%-19%, down right border toward y28%. Slender separated segmented olive-yellow culms catching upper-left gold light, airy leaf clusters, alpha between each stalk. Complete top former statusbar area seamlessly. No rear opaque dark forest wall, ground, rocks, buildings or other trees. Same exact grove density and boundaries.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_ridge_crags.png",
+    "sortOrder": 90,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Upper-left ridge crags and outcrops",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_ridge_crags.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY upper-left mountain ridge CRAGS AND GRANITE OUTCROPS at exact original locations: principal masses at x1%-43%, y3%-29%, clustered at x8%-18% y17%-28%, x16%-25% y7%-18%, x34%-42% y3%-16%. Separate irregular rocks and cliffs with gaps; preserve source silhouettes. No trees, bamboo or shrubs, only subtle moss on rock surfaces. No unrelated ground or sky. Golden upper-left highlights, muted warm grey-brown granite. All rest transparent.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art006_trees_ridge.png",
+    "sortOrder": 100,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Upper-left ridge trees and the upper-terrace gnarled pine",
+    "prompt": "Use case: stylized-concept. Production asset: art006_trees_ridge.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY UPPER-LEFT RIDGE TREES and upper-terrace gnarled pine between former huts and hall. Trees hug x0%-30% y0%-20%; individual low gnarled pine at x29%-40% y7%-21%. Preserve original silhouettes and placements, no giant invented crowns. Leaves muted olive/yellow-green, branches dark gnarled brown with upper-left sun. No rocks, land, buildings, bamboo or other edge trees. Full transparent field elsewhere.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_waterfall_gorge.png",
+    "sortOrder": 110,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Gorge rocks flanking the waterfall tiers, plunge pool, and rapid; drawn over the waterfall",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_waterfall_gorge.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY WATERFALL GORGE ROCKS. Source weathered granite flanking rightmost three cascades, approximately x82%-100%, y13%-45%. Keep channel openings transparent, no water painted. Grey/slate ochre moss-capped irregular boulders around x85%-94% y17%-29% and right edge x97%-100% y23%-42%. Preserve reference outlines, small cavities and fall channel widths. No trees, bamboo, ground or vegetation beyond small surface moss.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_mid_left.png",
+    "sortOrder": 120,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Mid-left slope boulder clusters",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_mid_left.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY MID-LEFT SLOPE BOULDER CLUSTERS: source rocks west of market and terrace, principally x0%-14% y20%-42%, plus small rock cluster x27%-33% y38%-44%. Keep every rock exact source scale and relative positions, separated alpha silhouettes, no rock wall, no ground polygon. Grey-brown granite with subdued moss, highlights upper-left. No trees, flowers, buildings or water.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_east_clearing.png",
+    "sortOrder": 130,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Eastern slope outcrops and the lower-right central-clearing boulder cluster",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_east_clearing.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY EASTERN SLOPE BOULDERS AND LOWER-RIGHT CLEARING BOULDER. Sparse source outcrops along x73%-100% y38%-73%, with prominent mossy boulder cluster at x65%-72% y61%-69%. Keep its natural squat silhouette; don't enlarge. Also source rocks on far east border at y44%,y58%,y68%. No water, buildings, ground, shrubs or extra boulders in central clearing. Fullframe alpha elsewhere.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_north_bank.png",
+    "sortOrder": 140,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Clearing-side (north) riverbank boulders and emergent in-stream stones; drawn over the river",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_north_bank.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY NORTH RIVERBANK BOULDERS and emergent IN-STREAM stones. Source irregular rocky band from x21%-40% y77%-92%, x45%-66% y77%-87%, x67%-96% y70%-82%, plus small scattered in-stream stones in lower-left and lower-middle river. These sit along northern/upper side of winding river. Preserve source rock forms and placements. No bridge, masonry, river, ground, plants other than surface moss, no south bank masses. Transparent gaps between individual clusters.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art005_rocks_south_bank.png",
+    "sortOrder": 150,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Bottom-edge (south) riverbank boulders, including both lower interface corners; drawn over the river",
+    "prompt": "Use case: stylized-concept. Production asset: art005_rocks_south_bank.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY SOUTH / BOTTOM-EDGE RIVERBANK BOULDERS, source foreground rock clusters at x28%-36% y95%-100%, x43%-48% y91%-100%, x58%-67% y93%-100%, x75%-88% y83%-100%, x88%-100% y75%-100%. Reconstruct bottom UI-hidden adjacent continuity without inventing a new landmark. Same slate-grey/warm ochre granite and moss. No water, trees, grass ground, flowers, bridge or manmade path. Organic separate transparent silhouettes.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art008_wildflowers.png",
+    "sortOrder": 160,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Creamy-white and pale-yellow wildflower drifts",
+    "prompt": "Use case: stylized-concept. Production asset: art008_wildflowers.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY WILDFLOWER DRIFTS, every reference cluster on one transparent fullframe layer. Small creamy-white/pale yellow blossoms with thin understated green stems/leaflets. Clusters especially x0%-14% y39%-51%, x0%-12% y56%-85%, x0%-22% y77%-100%, x35%-44% y29%-40%, x38%-56% y54%-61%, x40%-65% y69%-77%, x60%-100% y88%-100%, and small sparse terrace/right-slope accents. Keep source individual blossom scale and spacing, not giant garden flowers. No solid grass, bushes, trees, rocks, water or background. Soft naturally feathered stems and alpha gaps. Do not draw all meadow vegetation, only flowering drifts.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art008_ferns.png",
+    "sortOrder": 170,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Rock-base ferns and grass tufts",
+    "prompt": "Use case: stylized-concept. Production asset: art008_ferns.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY SMALL ROCK-BASE FERNS AND GRASS TUFTS from source, isolated in original fullframe positions against terrace base (x14%-71% y31%-42%), western boulders, central pool around x40%-55% y53%-61%, north riverbank (x23%-91% y73%-87%), bottom border (x0%-100% y91%-100%) and sparse east slope bases. Restrained small muted olive/moss green tufts, fine delicate fronds, transparent gaps. No dirt carpet, flowers, broadleaf bushes, trees, rocks, water or structures. Sparse scale-faithful accents, do not blanket image with ferns.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art008_shrubs.png",
+    "sortOrder": 180,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Low rounded valley shrub clusters",
+    "prompt": "Use case: stylized-concept. Production asset: art008_shrubs.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY LOW ROUNDED VALLEY SHRUB CLUSTERS at source positions. Small muted moss/olive ground bushes along upper slope x10%-88% y16%-31%, terrace base x14%-75% y33%-42%, left edge x0%-10% y31%-48%, waterfall edge x82%-97% y31%-45%, north bank x35%-91% y70%-84%, plus scattered small source clearing bushes. Preserve source spacing and shapes, no new prominent bush landmark, no tall trees. No flowers, rocks, ground, bamboo or water. Full alpha background and separate shrub silhouettes.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art006_trees_mid_left_pine.png",
+    "sortOrder": 190,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Sprawling mid-left edge gnarled pine",
+    "prompt": "Use case: stylized-concept. Production asset: art006_trees_mid_left_pine.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY MID-LEFT EDGE SPRAWLING GNARLED PINE in source. Cropped by left frame border, canopy x0%-10%, y24%-32%; dark twisting trunk and branches x0%-4%, y28%-39%. This is a horizontally leaning tree at left edge above removed market, not upper ridge trees, not blossom tree. Preserve exact scale and silhouette, muted olive foliage and warm upper-left highlights. Nothing else, transparent remaining canvas; no ground, rocks, grass, blossoms or other trees.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art006_trees_left_blossom.png",
+    "sortOrder": 200,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Mid-left and lower-left pale-blossom broadleaf edge trees",
+    "prompt": "Use case: stylized-concept. Production asset: art006_trees_left_blossom.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY TWO PALE-BLOSSOM BROADLEAF EDGE TREES at source mid-left and lower-left. First tree canopy x0%-7%, y42%-51%, irregular dark forked trunk down to y58%; second tree x0%-8%, y57%-75%, leaves/blossoms brushing left border. Small pale creamy blossom accents, muted green leaves, gnarled dark branching. Preserve source shape/size/place, don't enlarge or center. No pine, rocks, ground, grass, additional trees or background.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  },
+  {
+    "file": "art004_central_pine.png",
+    "sortOrder": 210,
+    "mode": "RGBA",
+    "width": 3840,
+    "height": 2160,
+    "content": "Central gnarled pine: trunk, surface roots, and foliage; the top layer of the stack",
+    "prompt": "Use case: stylized-concept. Production asset: art004_central_pine.png; full-canvas layer for a 22-layer static 2.5D hand-painted valley. ONLY CENTRAL GNARLED PINE, newly painted exact source tree: low horizontally spreading irregular canopy x41.5%-55.3%, y35.3%-44.5%; twisted trunk centered near x48%,y44%; roots trail left to x44%,y51%. EXACT source silhouette, trunk lean and muted foliage distribution. Tree must remain small in enormous transparent canvas at source location; never center or enlarge. No pool, rocks, soil, grass, shadow pad or other object. All padding transparent.\nInput image is a reference for composition, camera angle, scale and colors ONLY. Newly author the painting, no pasted reference pixels. Every specified position is percent from TOP-LEFT of the ORIGINAL FULL FRAME; never crop, zoom, recenter or rearrange. Keep source camera, light, muted olive/sage/yellow-grey palette and delicate brush texture. No saturated fantasy green. Output requested 3840x2160 PNG. Genuine RGBA transparency outside only the listed content, antialiased organic silhouettes, no opaque background or checkerboard pixels. Do not include text, labels, grid, borders, UI, people, paths, bridge, masonry, structures or unrelated layer content."
+  }
+]

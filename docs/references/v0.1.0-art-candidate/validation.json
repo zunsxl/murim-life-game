@@ -1,0 +1,793 @@
+{
+  "status": "CANDIDATE — FORMAT PASS; STRICT 1:1 VISUAL ACCEPTANCE NOT PASSED",
+  "layers": 22,
+  "technicalPass": true,
+  "resolutionNote": "Generated at 1672 x 941, resampled to contract canvas. Not native 4K detail.",
+  "referencePixelsInRuntimeAssets": false,
+  "results": [
+    {
+      "file": "art001_base_terrain.png",
+      "sortOrder": 0,
+      "source": "source-layers\\art001_base_terrain.png",
+      "sourceDimensions": [
+        1672,
+        940
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 3,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasIcc": true,
+      "bytes": 17152990,
+      "clearedEdgePixels": 0,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "b0ac1ff38ac7951be7147647684cf92c376023347fd9872e6e01a8168ec0bfd3",
+      "technicalPass": true
+    },
+    {
+      "file": "art003_stream_river.png",
+      "sortOrder": 10,
+      "source": "source-layers\\art003_stream_river.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1912892,
+      "clearedEdgePixels": 12551,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "c06ba9023e1f342706ab28e832e5511678d5eb23c58d3f33a9760f39c6a9d76c",
+      "technicalPass": true
+    },
+    {
+      "file": "art003_waterfall.png",
+      "sortOrder": 20,
+      "source": "source-layers\\art003_waterfall.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 327146,
+      "clearedEdgePixels": 79744,
+      "registration": {
+        "sourceBounds": {
+          "left": 1509,
+          "top": 159,
+          "width": 163,
+          "height": 245
+        },
+        "targetReferenceBounds": [
+          1715,
+          200,
+          1896,
+          451
+        ],
+        "exportContentBounds": {
+          "left": 3473,
+          "top": 405,
+          "width": 367,
+          "height": 509
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "82d626bdb00ce8882aeb44b87237377b45233a6ae45da2b634f9aa721483e0ee",
+      "technicalPass": true
+    },
+    {
+      "file": "art002_slope_upper_terrace.png",
+      "sortOrder": 30,
+      "source": "corrected-sources\\art002_slope_upper_terrace.png",
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1113124,
+      "clearedEdgePixels": 12064,
+      "registration": {
+        "sourceBounds": {
+          "left": 163,
+          "top": 226,
+          "width": 1232,
+          "height": 183
+        },
+        "targetReferenceBounds": [
+          239,
+          278,
+          1350,
+          425
+        ],
+        "exportContentBounds": {
+          "left": 484,
+          "top": 563,
+          "width": 2250,
+          "height": 298
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "92245738f234473c9a93752077ecacb1dff95db4605bb8236ac5e97cbe80d651",
+      "technicalPass": true
+    },
+    {
+      "file": "art002_slope_north_riverbank.png",
+      "sortOrder": 40,
+      "source": "source-layers\\art002_slope_north_riverbank.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 721919,
+      "clearedEdgePixels": 7425,
+      "registration": {
+        "sourceBounds": {
+          "left": 425,
+          "top": 646,
+          "width": 820,
+          "height": 178
+        },
+        "targetReferenceBounds": [
+          604,
+          749,
+          1210,
+          891
+        ],
+        "exportContentBounds": {
+          "left": 1223,
+          "top": 1518,
+          "width": 1227,
+          "height": 288
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "45e29444d5076310dfa428c6c1aafc4c9b558f19b0031ed9e26fbd64c7c9d460",
+      "technicalPass": true
+    },
+    {
+      "file": "art004_spring_pool.png",
+      "sortOrder": 50,
+      "source": "source-layers\\art004_spring_pool.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 497983,
+      "clearedEdgePixels": 4906,
+      "registration": {
+        "sourceBounds": {
+          "left": 604,
+          "top": 431,
+          "width": 405,
+          "height": 181
+        },
+        "targetReferenceBounds": [
+          780,
+          471,
+          1047,
+          649
+        ],
+        "exportContentBounds": {
+          "left": 1580,
+          "top": 954,
+          "width": 541,
+          "height": 361
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "451316c89f596627b1a31e27587fde05ed7df48812d625474c26a557e999a355",
+      "technicalPass": true
+    },
+    {
+      "file": "art007_bamboo_rear.png",
+      "sortOrder": 60,
+      "source": "source-layers\\art007_bamboo_rear.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1534381,
+      "clearedEdgePixels": 11097,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "e7a66473ee8acb2ea05a0d8dda82dfc827f2d57cc9eab405c3a37a68fa9ac878",
+      "technicalPass": true
+    },
+    {
+      "file": "art006_trees_backdrop.png",
+      "sortOrder": 70,
+      "source": "source-layers\\art006_trees_backdrop.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 990923,
+      "clearedEdgePixels": 10480,
+      "registration": {
+        "sourceBounds": {
+          "left": 497,
+          "top": 0,
+          "width": 590,
+          "height": 206
+        },
+        "targetReferenceBounds": [
+          560,
+          0,
+          1190,
+          225
+        ],
+        "exportContentBounds": {
+          "left": 1134,
+          "top": 0,
+          "width": 1276,
+          "height": 456
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "add63795baaafc5f0983b5eabbde7ec0ef3fcaa7fe39dd05debe6eb3d8d9ebbb",
+      "technicalPass": true
+    },
+    {
+      "file": "art007_bamboo_front.png",
+      "sortOrder": 80,
+      "source": "source-layers\\art007_bamboo_front.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1724206,
+      "clearedEdgePixels": 19143,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "40f3481a0b21b84fa185dc8be626c7e6b6cf82a1e5b5527d3389d0efe6cacada",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_ridge_crags.png",
+      "sortOrder": 90,
+      "source": "corrected-sources\\art005_rocks_ridge_crags.png",
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1980309,
+      "clearedEdgePixels": 13953,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "12c2bda7ca624112e3771a245b77ca188bbe8534591d52c9a8a5b6cbb7003911",
+      "technicalPass": true
+    },
+    {
+      "file": "art006_trees_ridge.png",
+      "sortOrder": 100,
+      "source": "source-layers\\art006_trees_ridge.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1040067,
+      "clearedEdgePixels": 21656,
+      "registration": {
+        "sourceBounds": {
+          "left": 0,
+          "top": 18,
+          "width": 719,
+          "height": 307
+        },
+        "targetReferenceBounds": [
+          0,
+          0,
+          756,
+          232
+        ],
+        "exportContentBounds": {
+          "left": 0,
+          "top": 0,
+          "width": 1531,
+          "height": 470
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "7bcaca97d9f9f41ca91b461f79652035a514abc95b2ab676b0b3da4c54f1c120",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_waterfall_gorge.png",
+      "sortOrder": 110,
+      "source": "source-layers\\art005_rocks_waterfall_gorge.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 840529,
+      "clearedEdgePixels": 6586,
+      "registration": {
+        "sourceBounds": {
+          "left": 1150,
+          "top": 100,
+          "width": 522,
+          "height": 298
+        },
+        "targetReferenceBounds": [
+          1537,
+          140,
+          1896,
+          488
+        ],
+        "exportContentBounds": {
+          "left": 3113,
+          "top": 284,
+          "width": 727,
+          "height": 705
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "006bfe088ea41c354be78da656ec904327a4e96f1da0c8e63af33e413371fb3d",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_mid_left.png",
+      "sortOrder": 120,
+      "source": "source-layers\\art005_rocks_mid_left.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 641902,
+      "clearedEdgePixels": 9927,
+      "registration": {
+        "sourceBounds": {
+          "left": 0,
+          "top": 172,
+          "width": 569,
+          "height": 305
+        },
+        "targetReferenceBounds": [
+          0,
+          207,
+          642,
+          450
+        ],
+        "exportContentBounds": {
+          "left": 0,
+          "top": 419,
+          "width": 1300,
+          "height": 492
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "c51edf8b130a29259d29555ad62540fb7c1a4ebb85d1e9f3ce786e87ad28fb63",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_east_clearing.png",
+      "sortOrder": 130,
+      "source": "source-layers\\art005_rocks_east_clearing.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 810470,
+      "clearedEdgePixels": 10968,
+      "registration": {
+        "componentCorrections": [
+          {
+            "source": [
+              1000,
+              550,
+              1280,
+              710
+            ],
+            "target": [
+              1237,
+              665,
+              1358,
+              736
+            ]
+          }
+        ],
+        "note": "Regional layer exported on full registered canvas."
+      },
+      "sha256": "4b0ee99e9a61e21e461fb297c6f4f6eeebc597cf54e98d05d200cae58ef017af",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_north_bank.png",
+      "sortOrder": 140,
+      "source": "corrected-sources\\art005_rocks_north_bank.png",
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1637951,
+      "clearedEdgePixels": 15358,
+      "registration": {
+        "componentCorrections": [
+          {
+            "source": [
+              200,
+              680,
+              690,
+              880
+            ],
+            "target": [
+              345,
+              788,
+              650,
+              980
+            ]
+          },
+          {
+            "source": [
+              690,
+              650,
+              1115,
+              825
+            ],
+            "target": [
+              795,
+              770,
+              1210,
+              905
+            ]
+          }
+        ],
+        "note": "Regional layer exported on full registered canvas."
+      },
+      "sha256": "1366971afab462bbcb3d251c68b5d330cd305d92488991a5aea9ee9435909f82",
+      "technicalPass": true
+    },
+    {
+      "file": "art005_rocks_south_bank.png",
+      "sortOrder": 150,
+      "source": "source-layers\\art005_rocks_south_bank.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1740069,
+      "clearedEdgePixels": 12964,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "810d96c722cfeffa8bb3f9918cc4cc108ab5dd432d58d5170235b2f873448b53",
+      "technicalPass": true
+    },
+    {
+      "file": "art008_wildflowers.png",
+      "sortOrder": 160,
+      "source": "source-layers\\art008_wildflowers.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 2997736,
+      "clearedEdgePixels": 174655,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "e6b2c1f8043ca7682cd67108b5b511b05fc11af6e1cc19edf7d4d96db5070b41",
+      "technicalPass": true
+    },
+    {
+      "file": "art008_ferns.png",
+      "sortOrder": 170,
+      "source": "source-layers\\art008_ferns.png",
+      "sourceDimensions": [
+        1673,
+        940
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 1575474,
+      "clearedEdgePixels": 94664,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "5cc75d1e07ae7ba6023a4a841338dae07f6e503cc44c1bf703a304cca9f4be74",
+      "technicalPass": true
+    },
+    {
+      "file": "art008_shrubs.png",
+      "sortOrder": 180,
+      "source": "source-layers\\art008_shrubs.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 3947608,
+      "clearedEdgePixels": 220681,
+      "registration": "Full-frame proportional resampling; no crop in exported canvas",
+      "sha256": "d5ba9538639f2a05e17310bcd1ad54fd5968035c91814d85bcb8e4ebff8b537f",
+      "technicalPass": true
+    },
+    {
+      "file": "art006_trees_mid_left_pine.png",
+      "sortOrder": 190,
+      "source": "source-layers\\art006_trees_mid_left_pine.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 240925,
+      "clearedEdgePixels": 4378,
+      "registration": {
+        "sourceBounds": {
+          "left": 0,
+          "top": 237,
+          "width": 233,
+          "height": 161
+        },
+        "targetReferenceBounds": [
+          0,
+          248,
+          190,
+          417
+        ],
+        "exportContentBounds": {
+          "left": 0,
+          "top": 503,
+          "width": 385,
+          "height": 342
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "6fad3d931f58b6a68a1f82ef495c441695c585487ce0d98d2898329802aa650b",
+      "technicalPass": true
+    },
+    {
+      "file": "art006_trees_left_blossom.png",
+      "sortOrder": 200,
+      "source": "source-layers\\art006_trees_left_blossom.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 616222,
+      "clearedEdgePixels": 9373,
+      "registration": {
+        "sourceBounds": {
+          "left": 0,
+          "top": 401,
+          "width": 172,
+          "height": 381
+        },
+        "targetReferenceBounds": [
+          0,
+          449,
+          169,
+          843
+        ],
+        "exportContentBounds": {
+          "left": 0,
+          "top": 910,
+          "width": 342,
+          "height": 798
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "5c014e61b03ebba8ec05727d3c0c2c15aee5396ae9fdc600a17db1a46acc0ffd",
+      "technicalPass": true
+    },
+    {
+      "file": "art004_central_pine.png",
+      "sortOrder": 210,
+      "source": "source-layers\\art004_central_pine.png",
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "exportDimensions": [
+        3840,
+        2160
+      ],
+      "channels": 4,
+      "depth": "uchar",
+      "space": "srgb",
+      "hasAlpha": true,
+      "hasIcc": true,
+      "bytes": 297656,
+      "clearedEdgePixels": 5247,
+      "registration": {
+        "sourceBounds": {
+          "left": 677,
+          "top": 332,
+          "width": 258,
+          "height": 154
+        },
+        "targetReferenceBounds": [
+          790,
+          377,
+          1051,
+          553
+        ],
+        "exportContentBounds": {
+          "left": 1600,
+          "top": 764,
+          "width": 529,
+          "height": 357
+        },
+        "note": "Authoring correction only; exported canvas remains full frame with center origin."
+      },
+      "sha256": "7b3ba7a5da3e272032d8ae9a8de9a91408fb1b8d20d0d963ca9ece8ff0e7e245",
+      "technicalPass": true
+    }
+  ],
+  "visualFindings": [
+    "Generated rock contours and tree/foliage silhouettes differ from the reference outside the approved reconstruction regions. The strict release checks RC-3, RC-4 and RC-5 are not passed.",
+    "Central pine/pool, waterfall, terrace and several boulder bounds were corrected during authoring, but bounding alignment is not proof of matching internal shapes.",
+    "Terrain is newly painted and has different small-scale meadow texture and vegetation distribution from the reference.",
+    "All sources were generated at 1672 x 941 and resampled. Maximum-zoom fine detail does not equal native 3840 x 2160 painting.",
+    "The implementation reviewer reports Unity checks on the prior candidate in PR #8 comment 7248159409. The corrected assets still need Unity reimport and an art-suite rerun."
+  ],
+  "alphaCorrection": "alpha-correction.json"
+}

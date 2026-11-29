@@ -1,0 +1,189 @@
+{
+  "canvas": [
+    3840,
+    2160
+  ],
+  "origin": "center",
+  "destination": "Assets/Resources/Art/Valley",
+  "status": "CANDIDATE \u2014 FORMAT PASS; STRICT 1:1 VISUAL ACCEPTANCE NOT PASSED",
+  "layers": [
+    {
+      "file": "art001_base_terrain.png",
+      "artId": "ART-001",
+      "sortOrder": 0,
+      "mode": "RGB",
+      "content": "All six ground zones as one opaque painting covering every pixel, including ground under every other layer and the three former interface areas"
+    },
+    {
+      "file": "art003_stream_river.png",
+      "artId": "ART-003",
+      "sortOrder": 10,
+      "mode": "RGBA",
+      "content": "Right-flank stream and foreground river, continuous under the former bridge and behind both lower interface corners"
+    },
+    {
+      "file": "art003_waterfall.png",
+      "artId": "ART-003",
+      "sortOrder": 20,
+      "mode": "RGBA",
+      "content": "Three-tier waterfall, plunge pool, and lower rapid; overlaps the stream so no gap shows where they join"
+    },
+    {
+      "file": "art002_slope_upper_terrace.png",
+      "artId": "ART-002",
+      "sortOrder": 30,
+      "mode": "RGBA",
+      "content": "Upper-terrace embankment behind the central clearing"
+    },
+    {
+      "file": "art002_slope_north_riverbank.png",
+      "artId": "ART-002",
+      "sortOrder": 40,
+      "mode": "RGBA",
+      "content": "Clearing-side (north) riverbank embankment; its lower edge overlaps the river"
+    },
+    {
+      "file": "art004_spring_pool.png",
+      "artId": "ART-004",
+      "sortOrder": 50,
+      "mode": "RGBA",
+      "content": "Pool water, mossy rock island, and the natural river-stone and earth rim"
+    },
+    {
+      "file": "art007_bamboo_rear.png",
+      "artId": "ART-007",
+      "sortOrder": 60,
+      "mode": "RGBA",
+      "content": "Rear deep-shaded grove backdrop"
+    },
+    {
+      "file": "art006_trees_backdrop.png",
+      "artId": "ART-006",
+      "sortOrder": 70,
+      "mode": "RGBA",
+      "content": "Upper-center ridge backdrop trees with completed lower trunks"
+    },
+    {
+      "file": "art007_bamboo_front.png",
+      "artId": "ART-007",
+      "sortOrder": 80,
+      "mode": "RGBA",
+      "content": "Foreground sunlit culms and leaf canopy, extended across the former top bar"
+    },
+    {
+      "file": "art005_rocks_ridge_crags.png",
+      "artId": "ART-005",
+      "sortOrder": 90,
+      "mode": "RGBA",
+      "content": "Upper-left ridge crags and outcrops"
+    },
+    {
+      "file": "art006_trees_ridge.png",
+      "artId": "ART-006",
+      "sortOrder": 100,
+      "mode": "RGBA",
+      "content": "Upper-left ridge trees and the upper-terrace gnarled pine"
+    },
+    {
+      "file": "art005_rocks_waterfall_gorge.png",
+      "artId": "ART-005",
+      "sortOrder": 110,
+      "mode": "RGBA",
+      "content": "Gorge rocks flanking the waterfall tiers, plunge pool, and rapid; drawn over the waterfall"
+    },
+    {
+      "file": "art005_rocks_mid_left.png",
+      "artId": "ART-005",
+      "sortOrder": 120,
+      "mode": "RGBA",
+      "content": "Mid-left slope boulder clusters"
+    },
+    {
+      "file": "art005_rocks_east_clearing.png",
+      "artId": "ART-005",
+      "sortOrder": 130,
+      "mode": "RGBA",
+      "content": "Eastern slope outcrops and the lower-right central-clearing boulder cluster"
+    },
+    {
+      "file": "art005_rocks_north_bank.png",
+      "artId": "ART-005",
+      "sortOrder": 140,
+      "mode": "RGBA",
+      "content": "Clearing-side (north) riverbank boulders and emergent in-stream stones; drawn over the river"
+    },
+    {
+      "file": "art005_rocks_south_bank.png",
+      "artId": "ART-005",
+      "sortOrder": 150,
+      "mode": "RGBA",
+      "content": "Bottom-edge (south) riverbank boulders, including both lower interface corners; drawn over the river"
+    },
+    {
+      "file": "art008_wildflowers.png",
+      "artId": "ART-008",
+      "sortOrder": 160,
+      "mode": "RGBA",
+      "content": "Creamy-white and pale-yellow wildflower drifts"
+    },
+    {
+      "file": "art008_ferns.png",
+      "artId": "ART-008",
+      "sortOrder": 170,
+      "mode": "RGBA",
+      "content": "Rock-base ferns and grass tufts"
+    },
+    {
+      "file": "art008_shrubs.png",
+      "artId": "ART-008",
+      "sortOrder": 180,
+      "mode": "RGBA",
+      "content": "Low rounded valley shrub clusters"
+    },
+    {
+      "file": "art006_trees_mid_left_pine.png",
+      "artId": "ART-006",
+      "sortOrder": 190,
+      "mode": "RGBA",
+      "content": "Sprawling mid-left edge gnarled pine"
+    },
+    {
+      "file": "art006_trees_left_blossom.png",
+      "artId": "ART-006",
+      "sortOrder": 200,
+      "mode": "RGBA",
+      "content": "Mid-left and lower-left pale-blossom broadleaf edge trees"
+    },
+    {
+      "file": "art004_central_pine.png",
+      "artId": "ART-004",
+      "sortOrder": 210,
+      "mode": "RGBA",
+      "content": "Central gnarled pine: trunk, surface roots, and foliage; the top layer of the stack"
+    }
+  ],
+  "maskApproval": {
+    "quote": "Approved",
+    "scope": "38 proposed removal/reconstruction mask regions in this chat",
+    "publishedToGitHub": true
+  },
+  "processingApproval": {
+    "quote": "Yes\u2014use image processing to finish the layers",
+    "scope": "Canvas sizing, registration, transparency and compositing"
+  },
+  "generation": "Built-in image_gen; 22 initial layer calls and 3 targeted corrections.",
+  "sourceResolution": [
+    1672,
+    941
+  ],
+  "exportResolution": [
+    3840,
+    2160
+  ],
+  "visualAcceptance": "Not passed; see review/validation.json. Mask approval is not approval of generated art.",
+  "publicationAuthorization": {
+    "quote": "Push it to the PR.",
+    "scope": "Publish this candidate on PR #8; not release acceptance or merge authorization."
+  },
+  "specCheckedAtCommit": "d66774f55d99fca3c76cee813a7e83d865680ff5"
+}

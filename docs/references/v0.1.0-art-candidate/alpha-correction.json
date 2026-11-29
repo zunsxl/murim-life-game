@@ -1,0 +1,45 @@
+{
+  "comment": "https://github.com/zunsxl/murim-life-game/pull/8#issuecomment-7248159409",
+  "method": "Normalize each affected alpha channel: round(alpha * 255 / previousMax). Preserve straight RGB, zero-alpha support, full-canvas registration and ICC profile.",
+  "originalValidationError": "The previous authoring check used maxAlpha > 0; T-ART-03 requires maxAlpha == 255.",
+  "changes": [
+    {
+      "file": "art006_trees_backdrop.png",
+      "oldSha256": "b4ffbfa240e1309ace0f29bc6236fba8f0ddbb8f7a2fa691f2b848f29f7e4e5a",
+      "newSha256": "add63795baaafc5f0983b5eabbde7ec0ef3fcaa7fe39dd05debe6eb3d8d9ebbb",
+      "beforeAlphaRange": [
+        0,
+        253
+      ],
+      "afterAlphaRange": [
+        0,
+        255
+      ],
+      "maxAlphaDelta": 2,
+      "opaquePixels": 110,
+      "rgbUnchanged": true,
+      "zeroAlphaMaskUnchanged": true,
+      "iccUnchanged": true
+    },
+    {
+      "file": "art008_wildflowers.png",
+      "oldSha256": "00096103b5bf1693d0bf982fc1887224a22fdcfc7391e98ed68e630d81bba995",
+      "newSha256": "e6b2c1f8043ca7682cd67108b5b511b05fc11af6e1cc19edf7d4d96db5070b41",
+      "beforeAlphaRange": [
+        0,
+        246
+      ],
+      "afterAlphaRange": [
+        0,
+        255
+      ],
+      "maxAlphaDelta": 9,
+      "opaquePixels": 6,
+      "rgbUnchanged": true,
+      "zeroAlphaMaskUnchanged": true,
+      "iccUnchanged": true
+    }
+  ],
+  "unityRetest": "Pending on implementation branch",
+  "visualAcceptance": "RC-3 through RC-5 remain not passed"
+}
