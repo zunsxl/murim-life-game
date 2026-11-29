@@ -315,10 +315,19 @@ assert_no_abs_paths() {
   fi
 }
 
+_self_test_tmp_root=""
+
+cleanup_self_test_tmp() {
+  if [ -n "${_self_test_tmp_root}" ]; then
+    rm -rf "${_self_test_tmp_root}"
+    _self_test_tmp_root=""
+  fi
+}
+
 run_self_test() {
-  local tmp_root
-  tmp_root="$(mktemp -d)"
-  trap 'rm -rf "${tmp_root}"' RETURN
+  _self_test_tmp_root="$(mktemp -d)"
+  trap cleanup_self_test_tmp EXIT RETURN
+  local tmp_root="${_self_test_tmp_root}"
 
   local fake_repo="${tmp_root}/repo"
   local mock_bin="${tmp_root}/bin"
@@ -471,6 +480,8 @@ EOF
   local sha
   sha="$(get_git_sha)"
   emit "SELF-TEST PASS: sha=${sha} all checks passed"
+  cleanup_self_test_tmp
+  trap - EXIT RETURN
 }
 
 main() {

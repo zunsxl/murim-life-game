@@ -608,14 +608,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: murim-life-game-wt-ARCH-001
+  metroPackageName: Murim Life Game
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: murim-life-game-wt-ARCH-001
+  metroApplicationDescription: Murim Life Game
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
