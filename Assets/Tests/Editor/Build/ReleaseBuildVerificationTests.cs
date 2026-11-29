@@ -16,21 +16,199 @@ namespace Murim.Tests.Editor.Build
     public sealed class ReleaseBuildVerificationTests
     {
         private const string ReferenceDirectory = "docs/references";
+        private const string HandoffChecksumPath = "docs/references/v0.2.0/world-art-handoff-v001.sha256";
+        private const int ExpectedChecksumEntryCount = 122;
         private const string AssetsDirectory = "Assets";
-        private const string ValleyArtPrefix = "Assets/Resources/Art/Valley/";
+        private const string ResourcesDirectory = "Assets/Resources";
+        private const string WorldArtPrefix = "Assets/Resources/Art/World/";
+        private const string RetiredValleyArtPrefix = "Assets/Resources/Art/Valley/";
         private const string BuiltMurimViewDllPath = "Builds/Windows/MurimLifeGame_Data/Managed/Murim.View.dll";
+        private const string BuiltStreamingAssetsDir = "Builds/Windows/MurimLifeGame_Data/StreamingAssets";
 
         private static readonly HashSet<string> TextureExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
         {
             ".png", ".jpg", ".jpeg", ".webp", ".tga", ".bmp", ".tif", ".tiff", ".psd", ".exr", ".hdr", ".dds",
         };
 
+        private static readonly HashSet<string> ForbiddenResourceExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ".zip", ".psd", ".svg", ".webp",
+        };
+
         private bool _builtInCurrentRun;
 
         [Test]
-        public void T_BLD_05_BuildWindowsReleaseSucceedsWithAll22LayersAndFailsWhenOneLayerMissing()
+        public void T_BLD_02_NoReferenceAssetInAssetsPackedTexturesOnlyFromWorldAndStreamingAssetsClean()
         {
-            Assert.That(BuildScript.FindMissingValleyLayers(), Is.Empty, "All 22 Valley art layers must be present.");
+            // T-BLD-02
+            EnsureReleaseBuildForCurrentRun();
+
+            Assert.That(Directory.Exists(ReferenceDirectory), Is.True, "docs/references/ directory missing.");
+            var referenceHashes = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (string refFile in Directory.EnumerateFiles(ReferenceDirectory, "*", SearchOption.AllDirectories))
+            {
+                if (string.Equals(Path.GetFileName(refFile), ".gitkeep", StringComparison.Ordinal))
+                {
+                    continue;
+                }
+
+                if (string.Equals(Path.GetExtension(refFile), ".zip", StringComparison.OrdinalIgnoreCase))
+                {
+                    continue;
+                }
+
+                string hash = ComputeSha256Hex(refFile);
+                referenceHashes[hash] = refFile.Replace('\\', '/');
+            }
+
+            Assert.That(referenceHashes.Count, Is.GreaterThan(0), "No loose reference files found to verify against.");
+
+            Assert.That(File.Exists(HandoffChecksumPath), Is.True, $"Missing handoff checksum file: {HandoffChecksumPath}");
+            string[] checksumLines = File.ReadAllLines(HandoffChecksumPath);
+            int checksumEntries = 0;
+            for (int i = 0; i < checksumLines.Length; i++)
+            {
+                string line = checksumLines[i].Trim();
+                if (string.IsNullOrEmpty(line))
+                {
+                    continue;
+                }
+
+                int spaceIdx = line.IndexOf(' ');
+                Assert.That(spaceIdx, Is.EqualTo(64), $"Malformed SHA-256 entry in {HandoffChecksumPath} at line {i + 1}.");
+                string hexHash = line.Substring(0, 64).ToLowerInvariant();
+                string archivedRel = line.Substring(64).Trim();
+                if (!referenceHashes.ContainsKey(hexHash))
+                {
+                    referenceHashes[hexHash] = "archive:" + archivedRel;
+                }
+
+                checksumEntries++;
+            }
+
+            Assert.That(
+                checksumEntries,
+                Is.EqualTo(ExpectedChecksumEntryCount),
+                $"Expected {ExpectedChecksumEntryCount} SHA-256 entries in {HandoffChecksumPath}.");
+
+            foreach (string assetFile in Directory.EnumerateFiles(AssetsDirectory, "*", SearchOption.AllDirectories))
+            {
+                if (string.Equals(Path.GetFileName(assetFile), ".gitkeep", StringComparison.Ordinal))
+                {
+                    continue;
+                }
+
+                string hash = ComputeSha256Hex(assetFile);
+                if (referenceHashes.TryGetValue(hash, out string matchingRef))
+                {
+                    Assert.Fail(
+                        $"Asset file '{assetFile.Replace('\\', '/')}' matches SHA-256 of reference file '{matchingRef}'.");
+                }
+            }
+
+            if (Directory.Exists(ResourcesDirectory))
+            {
+                foreach (string resFile in Directory.EnumerateFiles(ResourcesDirectory, "*", SearchOption.AllDirectories))
+                {
+                    string ext = Path.GetExtension(resFile);
+                    Assert.That(
+                        ForbiddenResourceExtensions.Contains(ext),
+                        Is.False,
+                        $"Forbidden file type under {ResourcesDirectory}: {resFile.Replace('\\', '/')}");
+                }
+            }
+
+            string reportJson = File.ReadAllText(BuildScript.BuildReportPath);
+            BuildScript.BuildReportMetadata report = JsonUtility.FromJson<BuildScript.BuildReportMetadata>(reportJson);
+            Assert.That(report, Is.Not.Null);
+            Assert.That(report.packedAssets, Is.Not.Null);
+
+            var packedWorldTextures = new HashSet<string>(StringComparer.Ordinal);
+            for (int i = 0; i < report.packedAssets.Length; i++)
+            {
+                string assetPath = report.packedAssets[i].Replace('\\', '/');
+                Assert.That(
+                    assetPath.StartsWith(RetiredValleyArtPrefix, StringComparison.Ordinal),
+                    Is.False,
+                    $"Retired v0.1.0 Valley art path found in build report: {assetPath}");
+
+                if (!assetPath.StartsWith("Assets/", StringComparison.Ordinal))
+                {
+                    continue;
+                }
+
+                Type assetType = AssetDatabase.GetMainAssetTypeAtPath(assetPath);
+                string ext = Path.GetExtension(assetPath);
+                bool isTexture = (assetType != null && typeof(Texture).IsAssignableFrom(assetType))
+                    || TextureExtensions.Contains(ext);
+
+                if (isTexture)
+                {
+                    Assert.That(
+                        assetPath.StartsWith(WorldArtPrefix, StringComparison.Ordinal),
+                        Is.True,
+                        $"Unexpected packed texture outside {WorldArtPrefix}: {assetPath}");
+                    packedWorldTextures.Add(assetPath);
+                }
+            }
+
+            for (int i = 0; i < BuildScript.RequiredWorldTileFiles.Length; i++)
+            {
+                string expectedPath = WorldArtPrefix + BuildScript.RequiredWorldTileFiles[i];
+                Assert.That(
+                    packedWorldTextures.Contains(expectedPath),
+                    Is.True,
+                    $"Expected World art texture missing from build report: {expectedPath}");
+            }
+
+            Assert.That(
+                Directory.Exists(BuiltStreamingAssetsDir),
+                Is.True,
+                $"Built StreamingAssets directory missing: {BuiltStreamingAssetsDir}");
+            var streamingFiles = new List<string>();
+            string streamingRoot = Path.GetFullPath(BuiltStreamingAssetsDir);
+            foreach (string file in Directory.EnumerateFiles(BuiltStreamingAssetsDir, "*", SearchOption.AllDirectories))
+            {
+                if (string.Equals(Path.GetFileName(file), ".gitkeep", StringComparison.Ordinal)
+                    && new FileInfo(file).Length == 0)
+                {
+                    continue;
+                }
+
+                string rel = Path.GetRelativePath(streamingRoot, Path.GetFullPath(file)).Replace('\\', '/');
+                streamingFiles.Add(rel);
+            }
+
+            streamingFiles.Sort(StringComparer.Ordinal);
+            Assert.That(streamingFiles, Is.EqualTo(new[] { "Data/camera.json" }));
+        }
+
+        [Test]
+        public void T_BLD_04_ReleaseBuildMurimViewDllExcludesDevCaptureType()
+        {
+            // T-BLD-04
+            EnsureReleaseBuildForCurrentRun();
+
+            Assert.That(File.Exists(BuiltMurimViewDllPath), Is.True, $"Missing built assembly: {BuiltMurimViewDllPath}");
+
+            byte[] peBytes = File.ReadAllBytes(BuiltMurimViewDllPath);
+            List<string> definedTypes = ReadTypeDefFullNamesFromPeMetadata(peBytes);
+
+            Assert.That(
+                definedTypes.Contains("Murim.View.ValleyBootstrap"),
+                Is.True,
+                "Expected Murim.View.ValleyBootstrap in built Murim.View.dll metadata.");
+            Assert.That(
+                definedTypes.Contains("Murim.View.Dev.DevCapture"),
+                Is.False,
+                "Release build must not include Murim.View.Dev.DevCapture.");
+        }
+
+        [Test]
+        public void T_BLD_05_BuildWindowsReleaseSucceedsWithAll17TilesAndFailsWhenOneTileMissing()
+        {
+            // T-BLD-05
+            Assert.That(BuildScript.FindMissingWorldTiles(), Is.Empty, "All 17 World art tiles must be present.");
 
             EnsureReleaseBuildForCurrentRun();
 
@@ -40,17 +218,18 @@ namespace Murim.Tests.Editor.Build
             string reportJson = File.ReadAllText(BuildScript.BuildReportPath);
             BuildScript.BuildReportMetadata report = JsonUtility.FromJson<BuildScript.BuildReportMetadata>(reportJson);
             Assert.That(report, Is.Not.Null);
+            Assert.That(report.bundleVersion, Is.EqualTo("0.2.0"));
             Assert.That(report.scenes, Is.EqualTo(new[] { BuildScript.ValleyScenePath }));
             Assert.That(report.options, Is.EqualTo("BuildOptions.None"));
             Assert.That(report.options, Does.Not.Contain("Development"));
             Assert.That(report.options, Does.Not.Contain("AllowDebugging"));
             Assert.That(report.options, Does.Not.Contain("Profiler"));
 
-            string layerFileName = BuildScript.RequiredValleyLayerFiles[BuildScript.RequiredValleyLayerFiles.Length - 1];
-            string sourcePng = Path.Combine(BuildScript.ValleyArtDirectory, layerFileName);
+            string tileFileName = BuildScript.RequiredWorldTileFiles[BuildScript.RequiredWorldTileFiles.Length - 1];
+            string sourcePng = Path.Combine(BuildScript.WorldArtDirectory, tileFileName);
             string sourceMeta = sourcePng + ".meta";
             string tempDir = Path.Combine(Path.GetTempPath(), "murim-bld-05-" + Guid.NewGuid().ToString("N"));
-            string tempPng = Path.Combine(tempDir, layerFileName);
+            string tempPng = Path.Combine(tempDir, tileFileName);
             string tempMeta = tempPng + ".meta";
             bool movedPng = false;
             bool movedMeta = false;
@@ -66,7 +245,7 @@ namespace Murim.Tests.Editor.Build
                     movedMeta = true;
                 }
 
-                LogAssert.Expect(LogType.Error, new Regex("missing required Valley art layers"));
+                LogAssert.Expect(LogType.Error, new Regex("Build aborted; missing required World art tiles:"));
                 Assert.Throws<InvalidOperationException>(BuildScript.BuildWindowsRelease);
             }
             finally
@@ -86,100 +265,6 @@ namespace Murim.Tests.Editor.Build
                     Directory.Delete(tempDir, true);
                 }
             }
-        }
-
-        [Test]
-        public void T_BLD_02_NoReferenceAssetInAssetsAndPackedTexturesComeOnlyFromValleyArt()
-        {
-            EnsureReleaseBuildForCurrentRun();
-
-            Assert.That(Directory.Exists(ReferenceDirectory), Is.True, "docs/references/ directory missing.");
-            var referenceHashes = new Dictionary<string, string>(StringComparer.Ordinal);
-            foreach (string refFile in Directory.EnumerateFiles(ReferenceDirectory, "*", SearchOption.AllDirectories))
-            {
-                if (string.Equals(Path.GetFileName(refFile), ".gitkeep", StringComparison.Ordinal))
-                {
-                    continue;
-                }
-
-                string hash = ComputeSha256Hex(refFile);
-                referenceHashes[hash] = refFile.Replace('\\', '/');
-            }
-
-            Assert.That(referenceHashes.Count, Is.GreaterThan(0), "No reference files found to verify against.");
-
-            foreach (string assetFile in Directory.EnumerateFiles(AssetsDirectory, "*", SearchOption.AllDirectories))
-            {
-                if (string.Equals(Path.GetFileName(assetFile), ".gitkeep", StringComparison.Ordinal))
-                {
-                    continue;
-                }
-
-                string hash = ComputeSha256Hex(assetFile);
-                if (referenceHashes.TryGetValue(hash, out string matchingRef))
-                {
-                    Assert.Fail(
-                        $"Asset file '{assetFile.Replace('\\', '/')}' matches SHA-256 of reference file '{matchingRef}'.");
-                }
-            }
-
-            string reportJson = File.ReadAllText(BuildScript.BuildReportPath);
-            BuildScript.BuildReportMetadata report = JsonUtility.FromJson<BuildScript.BuildReportMetadata>(reportJson);
-            Assert.That(report, Is.Not.Null);
-            Assert.That(report.packedAssets, Is.Not.Null);
-
-            var packedValleyTextures = new HashSet<string>(StringComparer.Ordinal);
-            for (int i = 0; i < report.packedAssets.Length; i++)
-            {
-                string assetPath = report.packedAssets[i].Replace('\\', '/');
-                if (!assetPath.StartsWith("Assets/", StringComparison.Ordinal))
-                {
-                    continue;
-                }
-
-                Type assetType = AssetDatabase.GetMainAssetTypeAtPath(assetPath);
-                string ext = Path.GetExtension(assetPath);
-                bool isTexture = (assetType != null && typeof(Texture).IsAssignableFrom(assetType))
-                    || TextureExtensions.Contains(ext);
-
-                if (isTexture)
-                {
-                    Assert.That(
-                        assetPath.StartsWith(ValleyArtPrefix, StringComparison.Ordinal),
-                        Is.True,
-                        $"Unexpected packed texture outside {ValleyArtPrefix}: {assetPath}");
-                    packedValleyTextures.Add(assetPath);
-                }
-            }
-
-            for (int i = 0; i < BuildScript.RequiredValleyLayerFiles.Length; i++)
-            {
-                string expectedPath = ValleyArtPrefix + BuildScript.RequiredValleyLayerFiles[i];
-                Assert.That(
-                    packedValleyTextures.Contains(expectedPath),
-                    Is.True,
-                    $"Expected Valley art texture missing from build report: {expectedPath}");
-            }
-        }
-
-        [Test]
-        public void T_BLD_04_ReleaseBuildMurimViewDllExcludesDevCaptureType()
-        {
-            EnsureReleaseBuildForCurrentRun();
-
-            Assert.That(File.Exists(BuiltMurimViewDllPath), Is.True, $"Missing built assembly: {BuiltMurimViewDllPath}");
-
-            byte[] peBytes = File.ReadAllBytes(BuiltMurimViewDllPath);
-            List<string> definedTypes = ReadTypeDefFullNamesFromPeMetadata(peBytes);
-
-            Assert.That(
-                definedTypes.Contains("Murim.View.ValleyBootstrap"),
-                Is.True,
-                "Expected Murim.View.ValleyBootstrap in built Murim.View.dll metadata.");
-            Assert.That(
-                definedTypes.Contains("Murim.View.Dev.DevCapture"),
-                Is.False,
-                "Release build must not include Murim.View.Dev.DevCapture.");
         }
 
         private void EnsureReleaseBuildForCurrentRun()

@@ -42,8 +42,8 @@ namespace Murim.Core.Tests
             Assert.That(float.IsFinite(state.Zoom), Is.True, "Zoom must be finite");
             Assert.That(state.Zoom, Is.InRange(1f, CameraTunables.Default.ZoomMax));
 
-            float maxX = 960f * (1f - (1f / state.Zoom));
-            float maxY = 540f * (1f - (1f / state.Zoom));
+            float maxX = 3000f - (960f / state.Zoom);
+            float maxY = 1740f - (540f / state.Zoom);
             Assert.That(Math.Abs(state.CenterX), Is.LessThanOrEqualTo(maxX));
             Assert.That(Math.Abs(state.CenterY), Is.LessThanOrEqualTo(maxY));
         }
@@ -67,37 +67,47 @@ namespace Murim.Core.Tests
         }
 
         [Test]
-        public void T_CORE_02_PanAndDragAtDefaultZoomStayAtDefault()
+        public void T_CORE_02_PanAndDragAtDefaultZoomMoveImmediately()
         {
-            // T-CORE-02 (CE-1, EC-2, F-05, RC-7)
-            ViewState state = ViewState.Default;
+            // T-CORE-02 (CE-1, CE-2, EC-1, F-01, F-04, RC-7)
+            ViewState start = ViewState.Default;
 
-            CameraInput[] panInputs =
-            {
-                new CameraInput { PanLeft = true, DeltaSeconds = 0.1f },
-                new CameraInput { PanRight = true, DeltaSeconds = 0.1f },
-                new CameraInput { PanUp = true, DeltaSeconds = 0.1f },
-                new CameraInput { PanDown = true, DeltaSeconds = 0.1f },
-            };
-
-            for (int d = 0; d < panInputs.Length; d++)
-            {
-                for (int step = 0; step < 10; step++)
-                {
-                    state = CameraRules.Step(in state, in panInputs[d], in CameraTunables.Default);
-                    AssertStateExact(state, 0f, 0f, 1f);
-                }
-            }
+            AssertStateApprox(
+                CameraRules.Step(in start, new CameraInput { PanRight = true, DeltaSeconds = 0.1f }, in CameraTunables.Default),
+                86.4f,
+                0f,
+                1f);
+            AssertStateApprox(
+                CameraRules.Step(in start, new CameraInput { PanLeft = true, DeltaSeconds = 0.1f }, in CameraTunables.Default),
+                -86.4f,
+                0f,
+                1f);
+            AssertStateApprox(
+                CameraRules.Step(in start, new CameraInput { PanUp = true, DeltaSeconds = 0.1f }, in CameraTunables.Default),
+                0f,
+                86.4f,
+                1f);
+            AssertStateApprox(
+                CameraRules.Step(in start, new CameraInput { PanDown = true, DeltaSeconds = 0.1f }, in CameraTunables.Default),
+                0f,
+                -86.4f,
+                1f);
+            AssertStateApprox(
+                CameraRules.Step(
+                    in start,
+                    new CameraInput { PanRight = true, PanUp = true, DeltaSeconds = 0.1f },
+                    in CameraTunables.Default),
+                61.094f,
+                61.094f,
+                1f);
 
             var drag = new CameraInput
             {
                 DragHeld = true,
-                DragDeltaU = 0.3f,
-                DragDeltaV = -0.3f,
+                DragDeltaU = 0.25f,
                 DeltaSeconds = 0.1f,
             };
-            state = CameraRules.Step(in state, in drag, in CameraTunables.Default);
-            AssertStateExact(state, 0f, 0f, 1f);
+            AssertStateApprox(CameraRules.Step(in start, in drag, in CameraTunables.Default), -480f, 0f, 1f);
         }
 
         [Test]
@@ -119,38 +129,16 @@ namespace Murim.Core.Tests
         [Test]
         public void T_CORE_04_PanClampsCleanlyAtAllFourBorders()
         {
-            // T-CORE-04 (CE-1, EC-2, F-05, RC-7)
-            ViewState rightState = new ViewState(470f, 0f, 2f);
-            var panRight = new CameraInput { PanRight = true, DeltaSeconds = 0.1f };
-            for (int i = 0; i < 3; i++)
-            {
-                rightState = CameraRules.Step(in rightState, in panRight, in CameraTunables.Default);
-                AssertStateExact(rightState, 480f, 0f, 2f);
-            }
+            // T-CORE-04 (CE-1, EC-2, F-03, F-04, RC-7)
+            AssertBorderClamp(new ViewState(2000f, 0f, 1f), new CameraInput { PanRight = true, DeltaSeconds = 0.1f }, 2040f, 0f);
+            AssertBorderClamp(new ViewState(-2000f, 0f, 1f), new CameraInput { PanLeft = true, DeltaSeconds = 0.1f }, -2040f, 0f);
+            AssertBorderClamp(new ViewState(0f, 1150f, 1f), new CameraInput { PanUp = true, DeltaSeconds = 0.1f }, 0f, 1200f);
+            AssertBorderClamp(new ViewState(0f, -1150f, 1f), new CameraInput { PanDown = true, DeltaSeconds = 0.1f }, 0f, -1200f);
 
-            ViewState leftState = new ViewState(-470f, 0f, 2f);
-            var panLeft = new CameraInput { PanLeft = true, DeltaSeconds = 0.1f };
-            for (int i = 0; i < 3; i++)
-            {
-                leftState = CameraRules.Step(in leftState, in panLeft, in CameraTunables.Default);
-                AssertStateExact(leftState, -480f, 0f, 2f);
-            }
-
-            ViewState upState = new ViewState(0f, 260f, 2f);
-            var panUp = new CameraInput { PanUp = true, DeltaSeconds = 0.1f };
-            for (int i = 0; i < 3; i++)
-            {
-                upState = CameraRules.Step(in upState, in panUp, in CameraTunables.Default);
-                AssertStateExact(upState, 0f, 270f, 2f);
-            }
-
-            ViewState downState = new ViewState(0f, -260f, 2f);
-            var panDown = new CameraInput { PanDown = true, DeltaSeconds = 0.1f };
-            for (int i = 0; i < 3; i++)
-            {
-                downState = CameraRules.Step(in downState, in panDown, in CameraTunables.Default);
-                AssertStateExact(downState, 0f, -270f, 2f);
-            }
+            AssertBorderClamp(new ViewState(2500f, 0f, 2f), new CameraInput { PanRight = true, DeltaSeconds = 0.1f }, 2520f, 0f);
+            AssertBorderClamp(new ViewState(-2500f, 0f, 2f), new CameraInput { PanLeft = true, DeltaSeconds = 0.1f }, -2520f, 0f);
+            AssertBorderClamp(new ViewState(0f, 1450f, 2f), new CameraInput { PanUp = true, DeltaSeconds = 0.1f }, 0f, 1470f);
+            AssertBorderClamp(new ViewState(0f, -1450f, 2f), new CameraInput { PanDown = true, DeltaSeconds = 0.1f }, 0f, -1470f);
         }
 
         [Test]
@@ -178,17 +166,17 @@ namespace Murim.Core.Tests
         [Test]
         public void T_CORE_06_DragPanMovementAndExactBorderClamp()
         {
-            // T-CORE-06 (CE-2, F-05, RC-7)
-            var start = new ViewState(0f, 0f, 2f);
-
+            // T-CORE-06 (CE-2, F-04, RC-7)
+            var originZoomed = new ViewState(0f, 0f, 2f);
             var dragLeft = new CameraInput { DragHeld = true, DragDeltaU = 0.25f, DeltaSeconds = 0.016f };
-            AssertStateApprox(CameraRules.Step(in start, in dragLeft, in CameraTunables.Default), -240f, 0f, 2f);
+            AssertStateApprox(CameraRules.Step(in originZoomed, in dragLeft, in CameraTunables.Default), -240f, 0f, 2f);
 
+            var nearNorthBorder = new ViewState(0f, 1400f, 2f);
             var dragUpExact = new CameraInput { DragHeld = true, DragDeltaV = -0.5f, DeltaSeconds = 0.016f };
-            AssertStateExact(CameraRules.Step(in start, in dragUpExact, in CameraTunables.Default), 0f, 270f, 2f);
+            AssertStateExact(CameraRules.Step(in nearNorthBorder, in dragUpExact, in CameraTunables.Default), 0f, 1470f, 2f);
 
             var dragUpClamped = new CameraInput { DragHeld = true, DragDeltaV = -0.9f, DeltaSeconds = 0.016f };
-            AssertStateExact(CameraRules.Step(in start, in dragUpClamped, in CameraTunables.Default), 0f, 270f, 2f);
+            AssertStateExact(CameraRules.Step(in nearNorthBorder, in dragUpClamped, in CameraTunables.Default), 0f, 1470f, 2f);
         }
 
         [Test]
@@ -324,39 +312,38 @@ namespace Murim.Core.Tests
         }
 
         [Test]
-        public void T_CORE_11_ZoomOutFromCornerRemainsInBoundsAndConvergesToDefault()
+        public void T_CORE_11_ZoomOutFromCornerEdgeAndOuterRegionRemainsInBounds()
         {
-            // T-CORE-11 (CE-3, EC-2, F-05, RC-7)
-            var start = new ViewState(480f, 270f, 2f);
-
-            // (a) Keyboard zoom out for 7 steps of dt = 0.1
-            ViewState keyState = start;
+            // T-CORE-11 (CE-3, EC-2, EC-3, F-03, F-04, RC-7)
+            var neCorner = new ViewState(2520f, 1470f, 2f);
             var keyZoomOut = new CameraInput { ZoomOutHeld = true, DeltaSeconds = 0.1f };
-            for (int step = 0; step < 7; step++)
-            {
-                keyState = CameraRules.Step(in keyState, in keyZoomOut, in CameraTunables.Default);
-                AssertInsideBounds(keyState);
-            }
 
-            AssertStateExact(keyState, 0f, 0f, 1f);
+            // (a) Keyboard zoom out from NE corner for 7 steps
+            AssertStateExact(StepRepeatedChecked(neCorner, keyZoomOut, 7), 2040f, 1200f, 1f);
 
-            // (b) Wheel -1 with cursor (0, 0) for 8 steps
-            ViewState wheelState = start;
-            var wheelZoomOut = new CameraInput { WheelDetents = -1, CursorU = 0f, CursorV = 0f };
-            for (int step = 0; step < 8; step++)
-            {
-                wheelState = CameraRules.Step(in wheelState, in wheelZoomOut, in CameraTunables.Default);
-                AssertInsideBounds(wheelState);
-            }
+            // (b) Wheel -1 with cursor (0, 0) and separately cursor (1, 1) for 8 steps each
+            var wheelSw = new CameraInput { WheelDetents = -1, CursorU = 0f, CursorV = 0f };
+            AssertStateExact(StepRepeatedChecked(neCorner, wheelSw, 8), 2040f, 1200f, 1f);
 
-            AssertStateExact(wheelState, 0f, 0f, 1f);
+            var wheelNe = new CameraInput { WheelDetents = -1, CursorU = 1f, CursorV = 1f };
+            ViewState neAnchorEnd = StepRepeatedChecked(neCorner, wheelNe, 8);
+            Assert.That(neAnchorEnd.CenterX, Is.EqualTo(2040f).Within(Tolerance));
+            Assert.That(neAnchorEnd.CenterY, Is.EqualTo(1200f).Within(Tolerance));
+            Assert.That(neAnchorEnd.Zoom, Is.EqualTo(1f));
+
+            // (c) Off-center North edge preserves CenterX = 1000
+            var northEdge = new ViewState(1000f, 1470f, 2f);
+            AssertStateExact(StepRepeatedChecked(northEdge, keyZoomOut, 7), 1000f, 1200f, 1f);
+
+            // (d) REGION_003 center stays put and never snaps back to REGION_000
+            var region003 = new ViewState(1920f, 0f, 2f);
+            AssertStateExact(StepRepeatedChecked(region003, keyZoomOut, 7), 1920f, 0f, 1f);
         }
 
         [Test]
         public void T_CORE_12_ResetPressedOverridesAllOtherInputs()
         {
-            // T-CORE-12 (CE-4, EC-4, F-05, RC-7)
-            var start = new ViewState(480f, -270f, 2f);
+            // T-CORE-12 (CE-4, EC-4, F-04, RC-7)
             var input = new CameraInput
             {
                 ResetPressed = true,
@@ -371,8 +358,11 @@ namespace Murim.Core.Tests
                 DeltaSeconds = 0.1f,
             };
 
-            ViewState next = CameraRules.Step(in start, in input, in CameraTunables.Default);
-            AssertStateExact(next, 0f, 0f, 1f);
+            var neCorner = new ViewState(2520f, 1470f, 2f);
+            AssertStateExact(CameraRules.Step(in neCorner, in input, in CameraTunables.Default), 0f, 0f, 1f);
+
+            var swRegion = new ViewState(-1920f, -1080f, 1.5f);
+            AssertStateExact(CameraRules.Step(in swRegion, in input, in CameraTunables.Default), 0f, 0f, 1f);
         }
 
         [Test]
@@ -430,66 +420,66 @@ namespace Murim.Core.Tests
         [Test]
         public void T_CORE_14_CameraTunablesTryCreateValidatesSchemaAndInclusiveRanges()
         {
-            // T-CORE-14 (F-05)
-            bool okDefault = CameraTunables.TryCreate(
+            // T-CORE-14 (F-04)
+            bool okV2 = CameraTunables.TryCreate(
+                2,
+                2.0f,
+                1.10f,
+                1.0f,
+                0.8f,
+                120.0f,
+                out CameraTunables defaults,
+                out string defaultReason);
+            Assert.That(okV2, Is.True);
+            Assert.That(defaultReason, Is.Empty);
+            Assert.That(defaults, Is.EqualTo(CameraTunables.Default));
+
+            // v1 backward compatibility ignores perimeterMistMarginCu even when NaN and defaults to 120.0f
+            bool okV1 = CameraTunables.TryCreate(
                 1,
                 2.0f,
                 1.10f,
                 1.0f,
                 0.8f,
-                out CameraTunables defaults,
-                out string defaultReason);
-            Assert.That(okDefault, Is.True);
-            Assert.That(defaultReason, Is.Empty);
-            Assert.That(defaults, Is.EqualTo(CameraTunables.Default));
+                float.NaN,
+                out CameraTunables v1Compat,
+                out string v1Reason);
+            Assert.That(okV1, Is.True);
+            Assert.That(v1Reason, Is.Empty);
+            Assert.That(v1Compat.PerimeterMistMarginCu, Is.EqualTo(120.0f));
+            Assert.That(v1Compat, Is.EqualTo(CameraTunables.Default));
 
-            Assert.That(CameraTunables.TryCreate(0, 2.0f, 1.10f, 1.0f, 0.8f, out _, out string v0Reason), Is.False);
+            Assert.That(CameraTunables.TryCreate(0, 2.0f, 1.10f, 1.0f, 0.8f, 120.0f, out _, out string v0Reason), Is.False);
             Assert.That(v0Reason, Is.EqualTo("unsupported schemaVersion"));
-            Assert.That(CameraTunables.TryCreate(2, 2.0f, 1.10f, 1.0f, 0.8f, out _, out string v2Reason), Is.False);
-            Assert.That(v2Reason, Is.EqualTo("unsupported schemaVersion"));
+            Assert.That(CameraTunables.TryCreate(3, 2.0f, 1.10f, 1.0f, 0.8f, 120.0f, out _, out string v3Reason), Is.False);
+            Assert.That(v3Reason, Is.EqualTo("unsupported schemaVersion"));
 
             // Boundary inclusive minimums and maximums
-            Assert.That(CameraTunables.TryCreate(1, 1.0f, 1.01f, 0.1f, 0.1f, out CameraTunables minTunables, out _), Is.True);
+            Assert.That(CameraTunables.TryCreate(2, 1.0f, 1.01f, 0.1f, 0.1f, 40.0f, out CameraTunables minTunables, out _), Is.True);
             Assert.That(minTunables.ZoomMax, Is.EqualTo(1.0f));
             Assert.That(minTunables.WheelZoomStep, Is.EqualTo(1.01f));
             Assert.That(minTunables.KeyZoomRatePerSec, Is.EqualTo(0.1f));
             Assert.That(minTunables.KeyPanViewHeightsPerSec, Is.EqualTo(0.1f));
+            Assert.That(minTunables.PerimeterMistMarginCu, Is.EqualTo(40.0f));
 
-            Assert.That(CameraTunables.TryCreate(1, 4.0f, 2.0f, 5.0f, 5.0f, out CameraTunables maxTunables, out _), Is.True);
+            Assert.That(CameraTunables.TryCreate(2, 4.0f, 2.0f, 5.0f, 5.0f, 140.0f, out CameraTunables maxTunables, out _), Is.True);
             Assert.That(maxTunables.ZoomMax, Is.EqualTo(4.0f));
             Assert.That(maxTunables.WheelZoomStep, Is.EqualTo(2.0f));
             Assert.That(maxTunables.KeyZoomRatePerSec, Is.EqualTo(5.0f));
             Assert.That(maxTunables.KeyPanViewHeightsPerSec, Is.EqualTo(5.0f));
+            Assert.That(maxTunables.PerimeterMistMarginCu, Is.EqualTo(140.0f));
 
-            // Invalid zoomMax
-            AssertInvalidField(0.99f, 1.10f, 1.0f, 0.8f, "zoomMax");
-            AssertInvalidField(4.01f, 1.10f, 1.0f, 0.8f, "zoomMax");
-            AssertInvalidField(float.NaN, 1.10f, 1.0f, 0.8f, "zoomMax");
-            AssertInvalidField(float.PositiveInfinity, 1.10f, 1.0f, 0.8f, "zoomMax");
-
-            // Invalid wheelZoomStep
-            AssertInvalidField(2.0f, 1.009f, 1.0f, 0.8f, "wheelZoomStep");
-            AssertInvalidField(2.0f, 2.01f, 1.0f, 0.8f, "wheelZoomStep");
-            AssertInvalidField(2.0f, float.NaN, 1.0f, 0.8f, "wheelZoomStep");
-            AssertInvalidField(2.0f, float.PositiveInfinity, 1.0f, 0.8f, "wheelZoomStep");
-
-            // Invalid keyZoomRatePerSec
-            AssertInvalidField(2.0f, 1.10f, 0.09f, 0.8f, "keyZoomRatePerSec");
-            AssertInvalidField(2.0f, 1.10f, 5.01f, 0.8f, "keyZoomRatePerSec");
-            AssertInvalidField(2.0f, 1.10f, float.NaN, 0.8f, "keyZoomRatePerSec");
-            AssertInvalidField(2.0f, 1.10f, float.PositiveInfinity, 0.8f, "keyZoomRatePerSec");
-
-            // Invalid keyPanViewHeightsPerSec
-            AssertInvalidField(2.0f, 1.10f, 1.0f, 0.09f, "keyPanViewHeightsPerSec");
-            AssertInvalidField(2.0f, 1.10f, 1.0f, 5.01f, "keyPanViewHeightsPerSec");
-            AssertInvalidField(2.0f, 1.10f, 1.0f, float.NaN, "keyPanViewHeightsPerSec");
-            AssertInvalidField(2.0f, 1.10f, 1.0f, float.PositiveInfinity, "keyPanViewHeightsPerSec");
+            AssertInvalidFieldCases(0, 0.99f, 4.01f, "zoomMax");
+            AssertInvalidFieldCases(1, 1.009f, 2.01f, "wheelZoomStep");
+            AssertInvalidFieldCases(2, 0.09f, 5.01f, "keyZoomRatePerSec");
+            AssertInvalidFieldCases(3, 0.09f, 5.01f, "keyPanViewHeightsPerSec");
+            AssertInvalidFieldCases(4, 39.99f, 140.01f, "perimeterMistMarginCu");
         }
 
         [Test]
         public void T_CORE_15_RandomFuzzOneHundredThousandStepsMaintainsInvariants()
         {
-            // T-CORE-15 (EC-2, F-05, RC-7)
+            // T-CORE-15 (EC-2, F-03, F-04, RC-7)
             var rng = new Random(12345);
             ViewState state = ViewState.Default;
 
@@ -518,23 +508,85 @@ namespace Murim.Core.Tests
             }
         }
 
-        private static void AssertInvalidField(
-            float zoomMax,
-            float wheelZoomStep,
-            float keyZoomRatePerSec,
-            float keyPanViewHeightsPerSec,
-            string fieldName)
+        [Test]
+        public void T_CORE_18_WorldBoundsMaxCenterOffsetLeavesMistBufferAndLaunchHasZeroMist()
         {
-            bool ok = CameraTunables.TryCreate(
-                1,
-                zoomMax,
-                wheelZoomStep,
-                keyZoomRatePerSec,
-                keyPanViewHeightsPerSec,
-                out _,
-                out string reason);
-            Assert.That(ok, Is.False);
-            Assert.That(reason, Is.EqualTo("invalid " + fieldName));
+            // T-CORE-18 (F-03, EC-2, RC-5, RC-8)
+            Assert.That(WorldBounds.RegionColumns, Is.EqualTo(3));
+            Assert.That(WorldBounds.RegionRows, Is.EqualTo(3));
+            Assert.That(WorldBounds.RegionCount, Is.EqualTo(9));
+            Assert.That(WorldBounds.WorldWidth, Is.EqualTo(5760f));
+            Assert.That(WorldBounds.WorldHeight, Is.EqualTo(3240f));
+            Assert.That(WorldBounds.WorldHalfWidth, Is.EqualTo(2880f));
+            Assert.That(WorldBounds.WorldHalfHeight, Is.EqualTo(1620f));
+            Assert.That(WorldBounds.MistBandDepthCu, Is.EqualTo(160f));
+
+            float[] zooms = { 1.0f, 2.0f, 4.0f };
+            float[] margins = { 40.0f, 120.0f, 140.0f };
+
+            for (int zi = 0; zi < zooms.Length; zi++)
+            {
+                for (int mi = 0; mi < margins.Length; mi++)
+                {
+                    float z = zooms[zi];
+                    float m = margins[mi];
+                    WorldBounds.ComputeMaxCenterOffset(z, m, out float maxOffsetX, out float maxOffsetY);
+
+                    float outerEdgeX = maxOffsetX + (960f / z);
+                    float outerEdgeY = maxOffsetY + (540f / z);
+                    Assert.That(outerEdgeX, Is.EqualTo(2880f + m));
+                    Assert.That(outerEdgeY, Is.EqualTo(1620f + m));
+                    Assert.That(outerEdgeX, Is.LessThan(3040f));
+                    Assert.That(outerEdgeY, Is.LessThan(1780f));
+                }
+            }
+
+            // At z = 1 default (0, 0, 1), visible viewport [-960, 960] x [-540, 540] is strictly inside 3x3 world
+            Assert.That(ReferenceCanvas.HalfWidth, Is.LessThan(WorldBounds.WorldHalfWidth));
+            Assert.That(ReferenceCanvas.HalfHeight, Is.LessThan(WorldBounds.WorldHalfHeight));
+        }
+
+        private static void AssertBorderClamp(ViewState start, CameraInput input, float expectedX, float expectedY)
+        {
+            ViewState state = start;
+            for (int i = 0; i < 3; i++)
+            {
+                state = CameraRules.Step(in state, in input, in CameraTunables.Default);
+                AssertStateExact(state, expectedX, expectedY, start.Zoom);
+            }
+        }
+
+        private static ViewState StepRepeatedChecked(ViewState start, CameraInput input, int steps)
+        {
+            ViewState state = start;
+            for (int i = 0; i < steps; i++)
+            {
+                state = CameraRules.Step(in state, in input, in CameraTunables.Default);
+                AssertInsideBounds(state);
+            }
+
+            return state;
+        }
+
+        private static void AssertInvalidFieldCases(int fieldIndex, float belowMin, float aboveMax, string fieldName)
+        {
+            float[] badValues = { belowMin, aboveMax, float.NaN, float.PositiveInfinity };
+            for (int i = 0; i < badValues.Length; i++)
+            {
+                float[] args = { 2.0f, 1.10f, 1.0f, 0.8f, 120.0f };
+                args[fieldIndex] = badValues[i];
+                bool ok = CameraTunables.TryCreate(
+                    2,
+                    args[0],
+                    args[1],
+                    args[2],
+                    args[3],
+                    args[4],
+                    out _,
+                    out string reason);
+                Assert.That(ok, Is.False);
+                Assert.That(reason, Is.EqualTo("invalid " + fieldName));
+            }
         }
     }
 }

@@ -17,36 +17,45 @@ namespace Murim.Tests.Editor.Build
     public sealed class BaselineBuildTests
     {
         [Test]
-        public void T_BLD_01_BuildWindowsReleaseRequiresAllValleyLayersAndUsesReleaseOptions()
+        public void T_BLD_01_BuildWindowsReleaseRequiresAllWorldTilesAndUsesReleaseOptions()
         {
+            // T-BLD-01
             BuildPlayerOptions buildOptions = BuildScript.CreateWindowsReleaseBuildOptions();
             Assert.That(buildOptions.scenes, Is.EqualTo(new[] { BuildScript.ValleyScenePath }));
             Assert.That(buildOptions.target, Is.EqualTo(BuildTarget.StandaloneWindows64));
             Assert.That(buildOptions.locationPathName, Is.EqualTo(BuildScript.OutputExecutablePath));
             Assert.That(buildOptions.options, Is.EqualTo(BuildOptions.None));
+            Assert.That(BuildScript.RequiredWorldTileFiles.Length, Is.EqualTo(17));
 
             bool exeExistedBefore = File.Exists(BuildScript.OutputExecutablePath);
             DateTime exeWriteTimeBefore = exeExistedBefore
                 ? File.GetLastWriteTimeUtc(BuildScript.OutputExecutablePath)
                 : DateTime.MinValue;
 
-            string firstLayerPath = Path.Combine(
-                BuildScript.ValleyArtDirectory,
-                BuildScript.RequiredValleyLayerFiles[0]);
-            bool movedTemporarily = false;
+            string tileFileName = BuildScript.RequiredWorldTileFiles[0];
+            string sourcePng = Path.Combine(BuildScript.WorldArtDirectory, tileFileName);
+            string sourceMeta = sourcePng + ".meta";
+            bool movedPng = false;
+            bool movedMeta = false;
             string tempDir = Path.Combine(Path.GetTempPath(), "murim-bld-01-" + Guid.NewGuid().ToString("N"));
-            string tempLayerPath = Path.Combine(tempDir, BuildScript.RequiredValleyLayerFiles[0]);
+            string tempPng = Path.Combine(tempDir, tileFileName);
+            string tempMeta = tempPng + ".meta";
 
             try
             {
-                if (BuildScript.FindMissingValleyLayers().Count == 0 && File.Exists(firstLayerPath))
+                if (BuildScript.FindMissingWorldTiles().Count == 0 && File.Exists(sourcePng))
                 {
                     Directory.CreateDirectory(tempDir);
-                    File.Move(firstLayerPath, tempLayerPath);
-                    movedTemporarily = true;
+                    File.Move(sourcePng, tempPng);
+                    movedPng = true;
+                    if (File.Exists(sourceMeta))
+                    {
+                        File.Move(sourceMeta, tempMeta);
+                        movedMeta = true;
+                    }
                 }
 
-                LogAssert.Expect(LogType.Error, new Regex("missing required Valley art layers"));
+                LogAssert.Expect(LogType.Error, new Regex("Build aborted; missing required World art tiles:"));
                 Assert.Throws<InvalidOperationException>(BuildScript.BuildWindowsRelease);
 
                 if (exeExistedBefore)
@@ -62,9 +71,14 @@ namespace Murim.Tests.Editor.Build
             }
             finally
             {
-                if (movedTemporarily && File.Exists(tempLayerPath) && !File.Exists(firstLayerPath))
+                if (movedMeta && File.Exists(tempMeta) && !File.Exists(sourceMeta))
                 {
-                    File.Move(tempLayerPath, firstLayerPath);
+                    File.Move(tempMeta, sourceMeta);
+                }
+
+                if (movedPng && File.Exists(tempPng) && !File.Exists(sourcePng))
+                {
+                    File.Move(tempPng, sourcePng);
                 }
 
                 if (Directory.Exists(tempDir))
@@ -77,9 +91,10 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_03_PlayerQualityInputAudioAndUrp2DSettingsMatchSpec()
         {
+            // T-BLD-03
             Assert.That(PlayerSettings.productName, Is.EqualTo("Murim Life Game"));
             Assert.That(PlayerSettings.companyName, Is.EqualTo("Murim Life Game"));
-            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.1.0"));
+            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.2.0"));
             Assert.That(PlayerSettings.colorSpace, Is.EqualTo(ColorSpace.Gamma));
 
             Assert.That(PlayerSettings.fullScreenMode, Is.EqualTo(FullScreenMode.Windowed));
