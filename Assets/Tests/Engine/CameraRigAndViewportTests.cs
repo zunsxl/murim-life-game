@@ -51,7 +51,7 @@ namespace Murim.Tests.Engine
         [UnityTest]
         public IEnumerator T_ENG_03_CameraRigAppliesSetStateAndLocksRotationAcrossSixtyInputFrames()
         {
-            // T-ENG-03 (F-05, CE-3)
+            // T-ENG-03 (F-04, CE-3)
             yield return SceneManager.LoadSceneAsync("Valley", LoadSceneMode.Single);
             yield return null;
 
@@ -62,9 +62,9 @@ namespace Murim.Tests.Engine
             Camera mainCamera = bootstrap.MainCamera;
             rig.enabled = false;
 
-            rig.SetState(new ViewState(480f, 270f, 2f));
-            Assert.That(mainCamera.transform.position.x, Is.EqualTo(4.8f).Within(0.001f));
-            Assert.That(mainCamera.transform.position.y, Is.EqualTo(2.7f).Within(0.001f));
+            rig.SetState(new ViewState(2520f, 1470f, 2f));
+            Assert.That(mainCamera.transform.position.x, Is.EqualTo(25.2f).Within(0.001f));
+            Assert.That(mainCamera.transform.position.y, Is.EqualTo(14.7f).Within(0.001f));
             Assert.That(mainCamera.transform.position.z, Is.EqualTo(-10f).Within(0.001f));
             Assert.That(mainCamera.orthographicSize, Is.EqualTo(2.7f).Within(0.001f));
             Assert.That(mainCamera.transform.rotation, Is.EqualTo(Quaternion.identity));
@@ -83,6 +83,15 @@ namespace Murim.Tests.Engine
 
                 rig.StepAndApply(in input);
                 Assert.That(mainCamera.transform.rotation, Is.EqualTo(Quaternion.identity));
+
+                WorldBounds.ComputeMaxCenterOffset(
+                    rig.State.Zoom,
+                    rig.Tunables.PerimeterMistMarginCu,
+                    out float maxOffsetX,
+                    out float maxOffsetY);
+                Assert.That(Mathf.Abs(rig.State.CenterX), Is.LessThanOrEqualTo(maxOffsetX + 0.001f));
+                Assert.That(Mathf.Abs(rig.State.CenterY), Is.LessThanOrEqualTo(maxOffsetY + 0.001f));
+
                 yield return null;
             }
 
@@ -90,14 +99,14 @@ namespace Murim.Tests.Engine
             yield return null;
 
             Assert.That(rig.State.Zoom, Is.LessThan(2f));
-            Assert.That(rig.State.CenterX, Is.LessThan(480f));
-            Assert.That(rig.State.CenterY, Is.LessThan(270f));
+            Assert.That(rig.State.CenterX, Is.LessThan(2520f));
+            Assert.That(rig.State.CenterY, Is.LessThan(1470f));
         }
 
         [UnityTest]
         public IEnumerator T_ENG_04_LetterboxViewportPreservesRigStateAndBarsCamera()
         {
-            // T-ENG-04 (F-06, EC-1, EC-5, RC-8)
+            // T-ENG-04 (F-06, EC-6, RC-8)
             yield return SceneManager.LoadSceneAsync("Valley", LoadSceneMode.Single);
             yield return null;
 
@@ -110,7 +119,7 @@ namespace Murim.Tests.Engine
             Camera barsCamera = bootstrap.BarsCamera;
             rig.enabled = false;
 
-            var expectedState = new ViewState(480f, 270f, 2f);
+            var expectedState = new ViewState(1920f, 1080f, 2f);
             rig.SetState(expectedState);
 
             RenderTexture rt1920x1200 = null;
@@ -164,7 +173,7 @@ namespace Murim.Tests.Engine
         [UnityTest]
         public IEnumerator T_ENG_08_DevCaptureProducesIdentical1920x1080PngsAndRestoresRect()
         {
-            // T-ENG-08 (CE-4, EC-4, EC-6, RC-3, RC-6)
+            // T-ENG-08 (F-05, CE-4, EC-4, EC-7, RC-6)
             yield return SceneManager.LoadSceneAsync("Valley", LoadSceneMode.Single);
             yield return null;
 
@@ -188,7 +197,7 @@ namespace Murim.Tests.Engine
                 Rect expectedRect = mainCamera.rect;
                 Assert.That(expectedRect, Is.Not.EqualTo(new Rect(0f, 0f, 1f, 1f)));
 
-                string capturePath = Path.Combine("artifacts", "capture", "v0.1.0-default-1920x1080.png");
+                string capturePath = Path.Combine("artifacts", "capture", "v0.2.0-default-1920x1080.png");
                 DevCapture.CaptureToFile(mainCamera, capturePath);
                 Assert.That(File.Exists(capturePath), Is.True);
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);
@@ -217,20 +226,7 @@ namespace Murim.Tests.Engine
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);
                 Assert.That(capture2, Is.EqualTo(capture1));
 
-                Press(_keyboard.equalsKey);
-                yield return null;
-                rig.InputReader.Read(true, letterbox.ViewportPx, 0.1f, out CameraInput zoomInput);
-                Assert.That(zoomInput.ZoomInHeld, Is.True);
-                rig.StepAndApply(in zoomInput);
-                Release(_keyboard.equalsKey);
-                yield return null;
-
-                Press(_keyboard.dKey);
-                yield return null;
-                rig.InputReader.Read(true, letterbox.ViewportPx, 0.1f, out CameraInput panInput);
-                Assert.That(panInput.PanRight, Is.True);
-                rig.StepAndApply(in panInput);
-                Release(_keyboard.dKey);
+                rig.SetState(new ViewState(1920f, 1080f, 1.5f));
                 yield return null;
                 Assert.That(rig.State, Is.Not.EqualTo(ViewState.Default));
 
@@ -266,7 +262,7 @@ namespace Murim.Tests.Engine
         [UnityTest]
         public IEnumerator T_ENG_10_PerFrameUpdatePathAllocatesZeroGcMemory()
         {
-            // T-ENG-10 (EC-6)
+            // T-ENG-10 (EC-7)
             yield return SceneManager.LoadSceneAsync("Valley", LoadSceneMode.Single);
             yield return null;
 

@@ -1,7 +1,8 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "zoomMax": 2.0,
   "wheelZoomStep": 1.10,
   "keyZoomRatePerSec": 1.0,
-  "keyPanViewHeightsPerSec": 0.8
+  "keyPanViewHeightsPerSec": 0.8,
+  "perimeterMistMarginCu": 120.0
 }
