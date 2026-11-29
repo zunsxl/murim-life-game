@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using Murim.View;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
@@ -15,31 +16,19 @@ namespace Murim.Editor
         public const string OutputExecutablePath = "Builds/Windows/MurimLifeGame.exe";
         public const string BuildReportPath = "artifacts/build/v0.1.0-build-report.json";
 
-        public static readonly string[] RequiredValleyLayerFiles =
+        public static readonly string[] RequiredValleyLayerFiles = CreateRequiredValleyLayerFiles();
+
+        private static string[] CreateRequiredValleyLayerFiles()
         {
-            "art001_base_terrain.png",
-            "art003_stream_river.png",
-            "art003_waterfall.png",
-            "art002_slope_upper_terrace.png",
-            "art002_slope_north_riverbank.png",
-            "art004_spring_pool.png",
-            "art007_bamboo_rear.png",
-            "art006_trees_backdrop.png",
-            "art007_bamboo_front.png",
-            "art005_rocks_ridge_crags.png",
-            "art006_trees_ridge.png",
-            "art005_rocks_waterfall_gorge.png",
-            "art005_rocks_mid_left.png",
-            "art005_rocks_east_clearing.png",
-            "art005_rocks_north_bank.png",
-            "art005_rocks_south_bank.png",
-            "art008_wildflowers.png",
-            "art008_ferns.png",
-            "art008_shrubs.png",
-            "art006_trees_mid_left_pine.png",
-            "art006_trees_left_blossom.png",
-            "art004_central_pine.png",
-        };
+            var layers = ValleyLayerTable.Layers;
+            var files = new string[layers.Length];
+            for (int i = 0; i < layers.Length; i++)
+            {
+                files[i] = layers[i].ResourceName + ".png";
+            }
+
+            return files;
+        }
 
         [Serializable]
         public sealed class BuildReportMetadata
