@@ -33,7 +33,7 @@ python -m unittest discover -s quality-gates/tests -v
 
 ## Verification runner (`tools/verify-all.sh`)
 
-Once the Unity and .NET Core projects are scaffolded, `tools/verify-all.sh` runs focused and full verification suites:
+`tools/verify-all.sh` runs focused and full verification suites for the .NET Core and Unity projects:
 
 ```bash
 # Focused suite run
@@ -46,4 +46,19 @@ bash tools/verify-all.sh --self-test
 bash tools/verify-all.sh
 ```
 
+### Prerequisites & suite behavior
+
+- **`core`:** Requires `dotnet` on `PATH` (SDK `10.0.100` in [global.json](../global.json)). Runs `dotnet test tests/Core/Murim.Core.Tests.csproj -c Release -p:RestoreLockedMode=true`.
+- **`engine` / `art` / `build`:** Require `UNITY_EDITOR_PATH` pointing to the Unity Editor executable (`6000.3.29f1` in [ProjectSettings/ProjectVersion.txt](../ProjectSettings/ProjectVersion.txt)). Exits `2` if `UNITY_EDITOR_PATH` or `dotnet` is unavailable.
+  - `engine`: Unity PlayMode tests under `Assets/Tests/Engine/` (excluding `Art/`) with graphics enabled (no `-nographics`).
+  - `art`: Unity EditMode tests (`-testCategory Art`, `-nographics`) in `Assets/Tests/Editor/Art/` and PlayMode tests (`-testCategory Art`, graphics enabled) in `Assets/Tests/Engine/Art/`.
+  - `build`: Unity EditMode tests (`-testCategory Build`, `-nographics`) in `Assets/Tests/Editor/Build/`.
+- **Evidence & logs:** Written to `artifacts/verify/` (`verify-<suite>-<short_sha>.json`, test result XMLs, and logs).
+
 See [docs/project-profile.md](../docs/project-profile.md) for the path-to-suite map.
+
+## Unity Editor build, art reimport & playtest
+
+- **Windows release build:** Run `Murim > Build > Windows Release` in the Unity Editor (`BuildScript.BuildWindowsRelease` in [Assets/Editor/BuildScript.cs](../Assets/Editor/BuildScript.cs)), which builds `Builds/Windows/MurimLifeGame.exe` (`StandaloneWindows64`, `BuildOptions.None`) and writes `artifacts/build/v0.1.0-build-report.json`.
+- **Reimport Valley art:** Run `Murim > Art > Reimport Valley Art` (`ArtImportPostprocessor.ReimportValleyArt` in [Assets/Editor/ArtImportPostprocessor.cs](../Assets/Editor/ArtImportPostprocessor.cs)).
+- **Owner playtest checklist:** [tests/playtest/v0.1.0.md](../tests/playtest/v0.1.0.md) (`PT-1`–`PT-9`).
