@@ -4,6 +4,7 @@ using System.IO;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace Murim.Editor
 {
@@ -118,7 +119,7 @@ namespace Murim.Editor
         private static void WriteBuildReport(BuildPlayerOptions buildOptions, BuildReport report)
         {
             var packedSet = new SortedSet<string>(StringComparer.Ordinal);
-            if (report.packedAssets != null)
+            if (report != null && report.packedAssets != null)
             {
                 for (int i = 0; i < report.packedAssets.Length; i++)
                 {
@@ -130,13 +131,14 @@ namespace Murim.Editor
 
                     for (int j = 0; j < chunk.contents.Length; j++)
                     {
-                        string assetPath = chunk.contents[j].sourceAssetPath;
-                        if (!string.IsNullOrEmpty(assetPath))
-                        {
-                            packedSet.Add(assetPath.Replace('\\', '/'));
-                        }
+                        AddNormalizedAssetPath(packedSet, chunk.contents[j].sourceAssetPath);
                     }
                 }
+            }
+
+            if (packedSet.Count == 0)
+            {
+                CollectFallbackPackedAssets(buildOptions, packedSet);
             }
 
             var packedArray = new string[packedSet.Count];
@@ -159,6 +161,89 @@ namespace Murim.Editor
             }
 
             File.WriteAllText(BuildReportPath, JsonUtility.ToJson(metadata, true) + "\n");
+        }
+
+        private static void CollectFallbackPackedAssets(BuildPlayerOptions buildOptions, SortedSet<string> packedSet)
+        {
+            var rootSet = new SortedSet<string>(StringComparer.Ordinal);
+
+            if (buildOptions.scenes != null)
+            {
+                for (int i = 0; i < buildOptions.scenes.Length; i++)
+                {
+                    AddNormalizedAssetPath(rootSet, buildOptions.scenes[i]);
+                }
+            }
+
+            if (Directory.Exists("Assets"))
+            {
+                var resourcesDirs = new List<string>();
+                foreach (string dir in Directory.EnumerateDirectories("Assets", "Resources", SearchOption.AllDirectories))
+                {
+                    resourcesDirs.Add(dir.Replace('\\', '/'));
+                }
+
+                resourcesDirs.Sort(StringComparer.Ordinal);
+                if (resourcesDirs.Count > 0)
+                {
+                    string[] guids = AssetDatabase.FindAssets(string.Empty, resourcesDirs.ToArray());
+                    for (int i = 0; i < guids.Length; i++)
+                    {
+                        AddNormalizedAssetPath(rootSet, AssetDatabase.GUIDToAssetPath(guids[i]));
+                    }
+                }
+            }
+
+            UnityEngine.Object[] preloadedAssets = PlayerSettings.GetPreloadedAssets();
+            if (preloadedAssets != null)
+            {
+                for (int i = 0; i < preloadedAssets.Length; i++)
+                {
+                    AddObjectAssetPath(rootSet, preloadedAssets[i]);
+                }
+            }
+
+            AddObjectAssetPath(rootSet, GraphicsSettings.defaultRenderPipeline);
+            AddObjectAssetPath(rootSet, QualitySettings.renderPipeline);
+
+            if (rootSet.Count == 0)
+            {
+                return;
+            }
+
+            var rootArray = new string[rootSet.Count];
+            rootSet.CopyTo(rootArray);
+
+            string[] dependencies = AssetDatabase.GetDependencies(rootArray, true);
+            if (dependencies != null)
+            {
+                for (int i = 0; i < dependencies.Length; i++)
+                {
+                    AddNormalizedAssetPath(packedSet, dependencies[i]);
+                }
+            }
+        }
+
+        private static void AddObjectAssetPath(SortedSet<string> targetSet, UnityEngine.Object asset)
+        {
+            if (asset != null)
+            {
+                AddNormalizedAssetPath(targetSet, AssetDatabase.GetAssetPath(asset));
+            }
+        }
+
+        private static void AddNormalizedAssetPath(SortedSet<string> targetSet, string assetPath)
+        {
+            if (string.IsNullOrEmpty(assetPath))
+            {
+                return;
+            }
+
+            string normalized = assetPath.Replace('\\', '/');
+            if (!AssetDatabase.IsValidFolder(normalized))
+            {
+                targetSet.Add(normalized);
+            }
         }
     }
 }
