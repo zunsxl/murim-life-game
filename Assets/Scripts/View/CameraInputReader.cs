@@ -32,7 +32,14 @@ namespace Murim.View
             }
 
             input.DeltaSeconds = unscaledDeltaTime;
+            ReadKeyboard(keyboard, ref input);
+            Vector2 mousePos = ReadCursorPosition(mouse, viewportPx, ref input);
+            UpdateDrag(mouse, mousePos, viewportPx, ref input);
+            ConsumeWheelDetents(mouse, ref input);
+        }
 
+        private static void ReadKeyboard(Keyboard keyboard, ref CameraInput input)
+        {
             input.PanUp = keyboard.wKey.isPressed || keyboard.upArrowKey.isPressed;
             input.PanDown = keyboard.sKey.isPressed || keyboard.downArrowKey.isPressed;
             input.PanLeft = keyboard.aKey.isPressed || keyboard.leftArrowKey.isPressed;
@@ -41,11 +48,18 @@ namespace Murim.View
             input.ZoomInHeld = keyboard.equalsKey.isPressed || keyboard.numpadPlusKey.isPressed;
             input.ZoomOutHeld = keyboard.minusKey.isPressed || keyboard.numpadMinusKey.isPressed;
             input.ResetPressed = keyboard.rKey.wasPressedThisFrame || keyboard.homeKey.wasPressedThisFrame;
+        }
 
+        private static Vector2 ReadCursorPosition(Mouse mouse, RectInt viewportPx, ref CameraInput input)
+        {
             Vector2 mousePos = mouse.position.ReadValue();
             input.CursorU = Clamp01Finite((mousePos.x - viewportPx.x) / viewportPx.width);
             input.CursorV = Clamp01Finite((mousePos.y - viewportPx.y) / viewportPx.height);
+            return mousePos;
+        }
 
+        private void UpdateDrag(Mouse mouse, Vector2 mousePos, RectInt viewportPx, ref CameraInput input)
+        {
             bool anyDragButtonHeld = mouse.rightButton.isPressed || mouse.middleButton.isPressed;
             bool anyDragButtonPressed = mouse.rightButton.wasPressedThisFrame || mouse.middleButton.wasPressedThisFrame;
 
@@ -57,29 +71,36 @@ namespace Murim.View
                     _lastMousePosition = mousePos;
                     input.DragHeld = true;
                 }
-            }
-            else if (!anyDragButtonHeld)
-            {
-                _dragActive = false;
-            }
-            else
-            {
-                input.DragHeld = true;
-                input.DragDeltaU = (mousePos.x - _lastMousePosition.x) / viewportPx.width;
-                input.DragDeltaV = (mousePos.y - _lastMousePosition.y) / viewportPx.height;
-                _lastMousePosition = mousePos;
+
+                return;
             }
 
-            float scrollY = mouse.scroll.ReadValue().y;
-            if (!float.IsNaN(scrollY) && !float.IsInfinity(scrollY))
+            if (!anyDragButtonHeld)
             {
-                _wheelRemainder += scrollY;
-                int detents = (int)_wheelRemainder;
-                if (detents != 0)
-                {
-                    _wheelRemainder -= detents;
-                    input.WheelDetents = detents;
-                }
+                _dragActive = false;
+                return;
+            }
+
+            input.DragHeld = true;
+            input.DragDeltaU = (mousePos.x - _lastMousePosition.x) / viewportPx.width;
+            input.DragDeltaV = (mousePos.y - _lastMousePosition.y) / viewportPx.height;
+            _lastMousePosition = mousePos;
+        }
+
+        private void ConsumeWheelDetents(Mouse mouse, ref CameraInput input)
+        {
+            float scrollY = mouse.scroll.ReadValue().y;
+            if (float.IsNaN(scrollY) || float.IsInfinity(scrollY))
+            {
+                return;
+            }
+
+            _wheelRemainder += scrollY;
+            int detents = (int)_wheelRemainder;
+            if (detents != 0)
+            {
+                _wheelRemainder -= detents;
+                input.WheelDetents = detents;
             }
         }
 
