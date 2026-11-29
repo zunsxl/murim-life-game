@@ -172,12 +172,12 @@ namespace Murim.Tests.Engine.Art
 
                     if (i == 0)
                     {
-                        defaultCapture = DevCapture.CaptureToPngBytes(bootstrap.MainCamera);
+                        defaultCapture = File.ReadAllBytes(filePath);
                         AssertCaptureIsNonBlackAndNonUniform(defaultCapture);
                     }
                     else if (i == 2)
                     {
-                        region002Capture = DevCapture.CaptureToPngBytes(bootstrap.MainCamera);
+                        region002Capture = File.ReadAllBytes(filePath);
                     }
                 }
 
@@ -198,7 +198,7 @@ namespace Murim.Tests.Engine.Art
 
                     if (spec.FileName == "v0.2.0-perimeter-ne-zoom2x.png")
                     {
-                        zoomedNeCapture = DevCapture.CaptureToPngBytes(bootstrap.MainCamera);
+                        zoomedNeCapture = File.ReadAllBytes(filePath);
                     }
                 }
 
