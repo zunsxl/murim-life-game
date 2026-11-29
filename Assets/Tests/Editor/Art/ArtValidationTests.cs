@@ -258,6 +258,11 @@ namespace Murim.Tests.Editor.Art
 
                     if (decodeScanlines)
                     {
+                        Assert.That(
+                            interlace,
+                            Is.EqualTo(0),
+                            $"Unsupported interlaced PNG (interlace={interlace}) in {filePath}; expected non-interlaced.");
+
                         byte[] idat = idatStream.ToArray();
                         InspectScanlines(
                             filePath,

@@ -25,12 +25,14 @@ namespace Murim.Tests.Editor.Build
             ".png", ".jpg", ".jpeg", ".webp", ".tga", ".bmp", ".tif", ".tiff", ".psd", ".exr", ".hdr", ".dds",
         };
 
+        private bool _builtInCurrentRun;
+
         [Test]
         public void T_BLD_05_BuildWindowsReleaseSucceedsWithAll22LayersAndFailsWhenOneLayerMissing()
         {
             Assert.That(BuildScript.FindMissingValleyLayers(), Is.Empty, "All 22 Valley art layers must be present.");
 
-            BuildScript.BuildWindowsRelease();
+            EnsureReleaseBuildForCurrentRun();
 
             Assert.That(File.Exists(BuildScript.OutputExecutablePath), Is.True, "Release executable was not created.");
             Assert.That(File.Exists(BuildScript.BuildReportPath), Is.True, "Build report JSON was not created.");
@@ -89,6 +91,8 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_02_NoReferenceAssetInAssetsAndPackedTexturesComeOnlyFromValleyArt()
         {
+            EnsureReleaseBuildForCurrentRun();
+
             Assert.That(Directory.Exists(ReferenceDirectory), Is.True, "docs/references/ directory missing.");
             var referenceHashes = new Dictionary<string, string>(StringComparer.Ordinal);
             foreach (string refFile in Directory.EnumerateFiles(ReferenceDirectory, "*", SearchOption.AllDirectories))
@@ -117,11 +121,6 @@ namespace Murim.Tests.Editor.Build
                     Assert.Fail(
                         $"Asset file '{assetFile.Replace('\\', '/')}' matches SHA-256 of reference file '{matchingRef}'.");
                 }
-            }
-
-            if (!File.Exists(BuildScript.BuildReportPath) || !File.Exists(BuildScript.OutputExecutablePath))
-            {
-                BuildScript.BuildWindowsRelease();
             }
 
             string reportJson = File.ReadAllText(BuildScript.BuildReportPath);
@@ -166,10 +165,7 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_04_ReleaseBuildMurimViewDllExcludesDevCaptureType()
         {
-            if (!File.Exists(BuiltMurimViewDllPath))
-            {
-                BuildScript.BuildWindowsRelease();
-            }
+            EnsureReleaseBuildForCurrentRun();
 
             Assert.That(File.Exists(BuiltMurimViewDllPath), Is.True, $"Missing built assembly: {BuiltMurimViewDllPath}");
 
@@ -184,6 +180,18 @@ namespace Murim.Tests.Editor.Build
                 definedTypes.Contains("Murim.View.Dev.DevCapture"),
                 Is.False,
                 "Release build must not include Murim.View.Dev.DevCapture.");
+        }
+
+        private void EnsureReleaseBuildForCurrentRun()
+        {
+            if (!_builtInCurrentRun
+                || !File.Exists(BuildScript.OutputExecutablePath)
+                || !File.Exists(BuildScript.BuildReportPath)
+                || !File.Exists(BuiltMurimViewDllPath))
+            {
+                BuildScript.BuildWindowsRelease();
+                _builtInCurrentRun = true;
+            }
         }
 
         private static string ComputeSha256Hex(string filePath)
