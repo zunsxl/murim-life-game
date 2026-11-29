@@ -22,4 +22,4 @@ training grounds, rival schools, mountain valleys, and cultivation.
 
 | Milestone | Version | Status | Summary |
 |---|---|---|---|
-| Initial playable slice | `v0.1.0` | Planned | 1:1 reference map recreation of the natural mountain valley with clamped pan, zoom, and exact-framing reset (specified in `docs/specs/v0.1.0.md`). |
+| Initial playable slice | `v0.1.0` | Released (2026-11-29; manual playtest & `RC-3`–`RC-5` pending) | 1:1 reference map recreation of the natural mountain valley with clamped pan, zoom, and exact-framing reset (specified in `docs/specs/v0.1.0.md`). |
