@@ -12,19 +12,19 @@ namespace Murim.Editor
     public static class BuildScript
     {
         public const string ValleyScenePath = "Assets/Scenes/Valley.unity";
-        public const string ValleyArtDirectory = "Assets/Resources/Art/Valley";
+        public const string WorldArtDirectory = "Assets/Resources/Art/World";
         public const string OutputExecutablePath = "Builds/Windows/MurimLifeGame.exe";
-        public const string BuildReportPath = "artifacts/build/v0.1.0-build-report.json";
+        public const string BuildReportPath = "artifacts/build/v0.2.0-build-report.json";
 
-        public static readonly string[] RequiredValleyLayerFiles = CreateRequiredValleyLayerFiles();
+        public static readonly string[] RequiredWorldTileFiles = CreateRequiredWorldTileFiles();
 
-        private static string[] CreateRequiredValleyLayerFiles()
+        private static string[] CreateRequiredWorldTileFiles()
         {
-            var layers = ValleyLayerTable.Layers;
-            var files = new string[layers.Length];
-            for (int i = 0; i < layers.Length; i++)
+            WorldSpriteEntry[] entries = WorldMapTable.Entries;
+            var files = new string[entries.Length];
+            for (int i = 0; i < entries.Length; i++)
             {
-                files[i] = layers[i].ResourceName + ".png";
+                files[i] = entries[i].ResourceName + ".png";
             }
 
             return files;
@@ -52,13 +52,13 @@ namespace Murim.Editor
             };
         }
 
-        public static List<string> FindMissingValleyLayers()
+        public static List<string> FindMissingWorldTiles()
         {
             var missing = new List<string>();
-            for (int i = 0; i < RequiredValleyLayerFiles.Length; i++)
+            for (int i = 0; i < RequiredWorldTileFiles.Length; i++)
             {
-                string fileName = RequiredValleyLayerFiles[i];
-                string path = Path.Combine(ValleyArtDirectory, fileName);
+                string fileName = RequiredWorldTileFiles[i];
+                string path = Path.Combine(WorldArtDirectory, fileName);
                 if (!File.Exists(path))
                 {
                     missing.Add(fileName);
@@ -96,12 +96,12 @@ namespace Murim.Editor
                 throw new FileNotFoundException($"Required scene missing: {ValleyScenePath}");
             }
 
-            List<string> missingLayers = FindMissingValleyLayers();
-            if (missingLayers.Count > 0)
+            List<string> missingTiles = FindMissingWorldTiles();
+            if (missingTiles.Count > 0)
             {
-                string missingList = string.Join(", ", missingLayers);
-                Debug.LogError($"Build aborted; missing required Valley art layers: {missingList}");
-                throw new InvalidOperationException($"Missing required Valley art layers ({missingLayers.Count}): {missingList}");
+                string missingList = string.Join(", ", missingTiles);
+                Debug.LogError($"Build aborted; missing required World art tiles: {missingList}");
+                throw new InvalidOperationException($"Missing required World art tiles ({missingTiles.Count}): {missingList}");
             }
         }
 

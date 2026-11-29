@@ -6,20 +6,19 @@ using UnityEngine;
 namespace Murim.Editor
 {
     /// <summary>
-    /// Enforces the v0.1.0 Valley sprite import contract (§4.1) for all PNG textures
-    /// under <c>Assets/Resources/Art/Valley/</c>.
+    /// Enforces the v0.2.0 World sprite import contract (§4.1) for all PNG textures
+    /// under <c>Assets/Resources/Art/World/</c>.
     /// </summary>
     public sealed class ArtImportPostprocessor : AssetPostprocessor
     {
-        private const string ValleyArtFolderPrefix = "Assets/Resources/Art/Valley/";
-        private const string BaseTerrainFileName = "art001_base_terrain.png";
+        private const string WorldArtFolderPrefix = "Assets/Resources/Art/World/";
         private const float TargetPixelsPerUnit = 200f;
-        private const int TargetMaxTextureSize = 4096;
+        private const int TargetMaxTextureSize = 16384;
 
         private void OnPreprocessTexture()
         {
             string normalizedPath = assetPath.Replace('\\', '/');
-            if (!IsValleyLayerPng(normalizedPath))
+            if (!IsWorldTilePng(normalizedPath))
             {
                 return;
             }
@@ -30,14 +29,10 @@ namespace Murim.Editor
                 return;
             }
 
-            string fileName = Path.GetFileName(normalizedPath);
-            SpriteMeshType meshType = string.Equals(fileName, BaseTerrainFileName, StringComparison.OrdinalIgnoreCase)
-                ? SpriteMeshType.FullRect
-                : SpriteMeshType.Tight;
-
             ApplyImporterDefaults(importer);
+            ClearStandaloneOverride(importer);
             SyncLegacyMaxTextureSize(importer);
-            ApplySpriteTextureSettings(importer, meshType);
+            ApplySpriteTextureSettings(importer);
         }
 
         private static void ApplyImporterDefaults(TextureImporter importer)
@@ -46,7 +41,7 @@ namespace Murim.Editor
             importer.spriteImportMode = SpriteImportMode.Single;
             importer.spritePixelsPerUnit = TargetPixelsPerUnit;
             importer.sRGBTexture = true;
-            importer.alphaIsTransparency = true;
+            importer.alphaIsTransparency = false;
             importer.mipmapEnabled = true;
             importer.filterMode = FilterMode.Trilinear;
             importer.wrapMode = TextureWrapMode.Clamp;
@@ -62,6 +57,16 @@ namespace Murim.Editor
             importer.SetPlatformTextureSettings(defaultPlatform);
         }
 
+        private static void ClearStandaloneOverride(TextureImporter importer)
+        {
+            TextureImporterPlatformSettings standalone = importer.GetPlatformTextureSettings("Standalone");
+            if (standalone.overridden)
+            {
+                standalone.overridden = false;
+                importer.SetPlatformTextureSettings(standalone);
+            }
+        }
+
         private static void SyncLegacyMaxTextureSize(TextureImporter importer)
         {
             var serializedImporter = new SerializedObject(importer);
@@ -73,7 +78,7 @@ namespace Murim.Editor
             }
         }
 
-        private static void ApplySpriteTextureSettings(TextureImporter importer, SpriteMeshType meshType)
+        private static void ApplySpriteTextureSettings(TextureImporter importer)
         {
             var settings = new TextureImporterSettings();
             importer.ReadTextureSettings(settings);
@@ -81,9 +86,9 @@ namespace Murim.Editor
             settings.spritePixelsPerUnit = TargetPixelsPerUnit;
             settings.spriteAlignment = (int)SpriteAlignment.Center;
             settings.spritePivot = new Vector2(0.5f, 0.5f);
-            settings.spriteMeshType = meshType;
+            settings.spriteMeshType = SpriteMeshType.FullRect;
             settings.sRGBTexture = true;
-            settings.alphaIsTransparency = true;
+            settings.alphaIsTransparency = false;
             settings.mipmapEnabled = true;
             settings.filterMode = FilterMode.Trilinear;
             settings.wrapMode = TextureWrapMode.Clamp;
@@ -93,12 +98,12 @@ namespace Murim.Editor
             importer.SetTextureSettings(settings);
         }
 
-        [MenuItem("Murim/Art/Reimport Valley Art")]
-        public static void ReimportValleyArt()
+        [MenuItem("Murim/Art/Reimport World Art")]
+        public static void ReimportWorldArt()
         {
-            for (int i = 0; i < BuildScript.RequiredValleyLayerFiles.Length; i++)
+            for (int i = 0; i < BuildScript.RequiredWorldTileFiles.Length; i++)
             {
-                string path = ValleyArtFolderPrefix + BuildScript.RequiredValleyLayerFiles[i];
+                string path = WorldArtFolderPrefix + BuildScript.RequiredWorldTileFiles[i];
                 if (File.Exists(path))
                 {
                     AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceUpdate);
@@ -108,9 +113,9 @@ namespace Murim.Editor
             AssetDatabase.SaveAssets();
         }
 
-        private static bool IsValleyLayerPng(string normalizedAssetPath)
+        private static bool IsWorldTilePng(string normalizedAssetPath)
         {
-            return normalizedAssetPath.StartsWith(ValleyArtFolderPrefix, StringComparison.OrdinalIgnoreCase)
+            return normalizedAssetPath.StartsWith(WorldArtFolderPrefix, StringComparison.OrdinalIgnoreCase)
                 && normalizedAssetPath.EndsWith(".png", StringComparison.OrdinalIgnoreCase);
         }
     }
