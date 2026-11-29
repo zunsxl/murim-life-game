@@ -14,85 +14,136 @@ namespace Murim.Core.Camera
         /// </summary>
         public static ViewState Step(in ViewState state, in CameraInput input, in CameraTunables tunables)
         {
-            // Step 1: Sanitize inputs.
-            float dt = SanitizeDeltaSeconds(input.DeltaSeconds);
-            float dragDeltaU = SanitizeFiniteOrZero(input.DragDeltaU);
-            float dragDeltaV = SanitizeFiniteOrZero(input.DragDeltaV);
-            float cursorU = SanitizeCursor(input.CursorU);
-            float cursorV = SanitizeCursor(input.CursorV);
-            int detents = ClampInt(input.WheelDetents, -MaxWheelDetentsPerFrame, MaxWheelDetentsPerFrame);
-
-            // Step 2: Reset takes precedence over all other input this frame.
+            // Reset takes precedence over all other input this frame.
             if (input.ResetPressed)
             {
                 return ViewState.Default;
             }
 
-            float centerX = state.CenterX;
-            float centerY = state.CenterY;
+            float dt = SanitizeDeltaSeconds(input.DeltaSeconds);
+            ViewState next = ApplyWheelZoom(state, input, tunables);
+            next = ApplyKeyboardZoom(next, input, tunables, dt);
+            next = ApplyPan(next, input, tunables, dt);
+            return ClampToBounds(next);
+        }
+
+        private static ViewState ApplyWheelZoom(in ViewState state, in CameraInput input, in CameraTunables tunables)
+        {
+            int detents = ClampInt(input.WheelDetents, -MaxWheelDetentsPerFrame, MaxWheelDetentsPerFrame);
+            if (detents == 0)
+            {
+                return state;
+            }
+
             float zoom = state.Zoom;
-
-            // Step 3: Wheel zoom toward the cursor.
-            if (detents != 0)
+            float zoomFactor = PowInt(tunables.WheelZoomStep, detents);
+            float nextZoom = Clamp(zoom * zoomFactor, 1f, tunables.ZoomMax);
+            if (nextZoom == zoom)
             {
-                float zoomFactor = PowInt(tunables.WheelZoomStep, detents);
-                float nextZoom = Clamp(zoom * zoomFactor, 1f, tunables.ZoomMax);
-                if (nextZoom != zoom)
-                {
-                    float anchorX = centerX + ((cursorU - 0.5f) * ReferenceCanvas.Width / zoom);
-                    float anchorY = centerY + ((cursorV - 0.5f) * ReferenceCanvas.Height / zoom);
-                    float ratio = zoom / nextZoom;
-                    centerX = anchorX + ((centerX - anchorX) * ratio);
-                    centerY = anchorY + ((centerY - anchorY) * ratio);
-                    zoom = nextZoom;
-                }
+                return state;
             }
 
-            // Step 4: Keyboard zoom toward the view center.
+            float cursorU = SanitizeCursor(input.CursorU);
+            float cursorV = SanitizeCursor(input.CursorV);
+            float anchorX = state.CenterX + ((cursorU - 0.5f) * ReferenceCanvas.Width / zoom);
+            float anchorY = state.CenterY + ((cursorV - 0.5f) * ReferenceCanvas.Height / zoom);
+            float ratio = zoom / nextZoom;
+            float centerX = anchorX + ((state.CenterX - anchorX) * ratio);
+            float centerY = anchorY + ((state.CenterY - anchorY) * ratio);
+            return new ViewState(centerX, centerY, nextZoom);
+        }
+
+        private static ViewState ApplyKeyboardZoom(
+            in ViewState state,
+            in CameraInput input,
+            in CameraTunables tunables,
+            float dt)
+        {
             int zoomDir = (input.ZoomInHeld ? 1 : 0) - (input.ZoomOutHeld ? 1 : 0);
-            if (zoomDir != 0 && dt > 0f)
+            if (zoomDir == 0 || dt <= 0f)
             {
-                zoom = Clamp(zoom * (1f + (zoomDir * tunables.KeyZoomRatePerSec * dt)), 1f, tunables.ZoomMax);
+                return state;
             }
 
-            // Step 5: Pan (mouse drag overrides keyboard pan even with zero delta).
+            float nextZoom = Clamp(
+                state.Zoom * (1f + (zoomDir * tunables.KeyZoomRatePerSec * dt)),
+                1f,
+                tunables.ZoomMax);
+            return new ViewState(state.CenterX, state.CenterY, nextZoom);
+        }
+
+        private static ViewState ApplyPan(
+            in ViewState state,
+            in CameraInput input,
+            in CameraTunables tunables,
+            float dt)
+        {
+            // Mouse drag overrides keyboard pan even with zero delta.
             if (input.DragHeld)
             {
-                if (dragDeltaU != 0f)
-                {
-                    centerX -= dragDeltaU * ReferenceCanvas.Width / zoom;
-                }
-
-                if (dragDeltaV != 0f)
-                {
-                    centerY -= dragDeltaV * ReferenceCanvas.Height / zoom;
-                }
+                return ApplyDragPan(state, input);
             }
-            else if (dt > 0f)
+
+            if (dt <= 0f)
             {
-                float axisX = (input.PanRight ? 1f : 0f) - (input.PanLeft ? 1f : 0f);
-                float axisY = (input.PanUp ? 1f : 0f) - (input.PanDown ? 1f : 0f);
-                if (axisX != 0f || axisY != 0f)
-                {
-                    if (axisX != 0f && axisY != 0f)
-                    {
-                        axisX *= DiagonalPanScale;
-                        axisY *= DiagonalPanScale;
-                    }
-
-                    float distance = tunables.KeyPanViewHeightsPerSec * (ReferenceCanvas.Height / zoom) * dt;
-                    centerX += axisX * distance;
-                    centerY += axisY * distance;
-                }
+                return state;
             }
 
-            // Step 6: Clamp center inside reference bounds for current zoom.
-            float maxOffsetX = ReferenceCanvas.HalfWidth * (1f - (1f / zoom));
-            float maxOffsetY = ReferenceCanvas.HalfHeight * (1f - (1f / zoom));
-            centerX = Clamp(centerX, -maxOffsetX, maxOffsetX);
-            centerY = Clamp(centerY, -maxOffsetY, maxOffsetY);
+            return ApplyKeyboardPan(state, input, tunables, dt);
+        }
 
-            return new ViewState(centerX, centerY, zoom);
+        private static ViewState ApplyDragPan(in ViewState state, in CameraInput input)
+        {
+            float dragDeltaU = SanitizeFiniteOrZero(input.DragDeltaU);
+            float dragDeltaV = SanitizeFiniteOrZero(input.DragDeltaV);
+            float centerX = state.CenterX;
+            float centerY = state.CenterY;
+
+            if (dragDeltaU != 0f)
+            {
+                centerX -= dragDeltaU * ReferenceCanvas.Width / state.Zoom;
+            }
+
+            if (dragDeltaV != 0f)
+            {
+                centerY -= dragDeltaV * ReferenceCanvas.Height / state.Zoom;
+            }
+
+            return new ViewState(centerX, centerY, state.Zoom);
+        }
+
+        private static ViewState ApplyKeyboardPan(
+            in ViewState state,
+            in CameraInput input,
+            in CameraTunables tunables,
+            float dt)
+        {
+            float axisX = (input.PanRight ? 1f : 0f) - (input.PanLeft ? 1f : 0f);
+            float axisY = (input.PanUp ? 1f : 0f) - (input.PanDown ? 1f : 0f);
+            if (axisX == 0f && axisY == 0f)
+            {
+                return state;
+            }
+
+            if (axisX != 0f && axisY != 0f)
+            {
+                axisX *= DiagonalPanScale;
+                axisY *= DiagonalPanScale;
+            }
+
+            float distance = tunables.KeyPanViewHeightsPerSec * (ReferenceCanvas.Height / state.Zoom) * dt;
+            float centerX = state.CenterX + (axisX * distance);
+            float centerY = state.CenterY + (axisY * distance);
+            return new ViewState(centerX, centerY, state.Zoom);
+        }
+
+        private static ViewState ClampToBounds(in ViewState state)
+        {
+            float maxOffsetX = ReferenceCanvas.HalfWidth * (1f - (1f / state.Zoom));
+            float maxOffsetY = ReferenceCanvas.HalfHeight * (1f - (1f / state.Zoom));
+            float centerX = Clamp(state.CenterX, -maxOffsetX, maxOffsetX);
+            float centerY = Clamp(state.CenterY, -maxOffsetY, maxOffsetY);
+            return new ViewState(centerX, centerY, state.Zoom);
         }
 
         private static float SanitizeDeltaSeconds(float value)
