@@ -74,31 +74,9 @@ namespace Murim.Core.Camera
                 return false;
             }
 
-            if (!IsInRange(zoomMax, MinZoomMax, MaxZoomMax))
+            if (!TryValidateBaseFields(zoomMax, wheelZoomStep, keyZoomRatePerSec, keyPanViewHeightsPerSec, out reason))
             {
                 tunables = default;
-                reason = "invalid zoomMax";
-                return false;
-            }
-
-            if (!IsInRange(wheelZoomStep, MinWheelZoomStep, MaxWheelZoomStep))
-            {
-                tunables = default;
-                reason = "invalid wheelZoomStep";
-                return false;
-            }
-
-            if (!IsInRange(keyZoomRatePerSec, MinKeyZoomRatePerSec, MaxKeyZoomRatePerSec))
-            {
-                tunables = default;
-                reason = "invalid keyZoomRatePerSec";
-                return false;
-            }
-
-            if (!IsInRange(keyPanViewHeightsPerSec, MinKeyPanViewHeightsPerSec, MaxKeyPanViewHeightsPerSec))
-            {
-                tunables = default;
-                reason = "invalid keyPanViewHeightsPerSec";
                 return false;
             }
 
@@ -118,6 +96,41 @@ namespace Murim.Core.Camera
                 keyZoomRatePerSec,
                 keyPanViewHeightsPerSec,
                 resolvedMargin);
+            reason = string.Empty;
+            return true;
+        }
+
+        private static bool TryValidateBaseFields(
+            float zoomMax,
+            float wheelZoomStep,
+            float keyZoomRatePerSec,
+            float keyPanViewHeightsPerSec,
+            out string reason)
+        {
+            if (!IsInRange(zoomMax, MinZoomMax, MaxZoomMax))
+            {
+                reason = "invalid zoomMax";
+                return false;
+            }
+
+            if (!IsInRange(wheelZoomStep, MinWheelZoomStep, MaxWheelZoomStep))
+            {
+                reason = "invalid wheelZoomStep";
+                return false;
+            }
+
+            if (!IsInRange(keyZoomRatePerSec, MinKeyZoomRatePerSec, MaxKeyZoomRatePerSec))
+            {
+                reason = "invalid keyZoomRatePerSec";
+                return false;
+            }
+
+            if (!IsInRange(keyPanViewHeightsPerSec, MinKeyPanViewHeightsPerSec, MaxKeyPanViewHeightsPerSec))
+            {
+                reason = "invalid keyPanViewHeightsPerSec";
+                return false;
+            }
+
             reason = string.Empty;
             return true;
         }

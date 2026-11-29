@@ -32,20 +32,27 @@ namespace Murim.Tests.Editor.Build
                 ? File.GetLastWriteTimeUtc(BuildScript.OutputExecutablePath)
                 : DateTime.MinValue;
 
-            string firstTilePath = Path.Combine(
-                BuildScript.WorldArtDirectory,
-                BuildScript.RequiredWorldTileFiles[0]);
-            bool movedTemporarily = false;
+            string tileFileName = BuildScript.RequiredWorldTileFiles[0];
+            string sourcePng = Path.Combine(BuildScript.WorldArtDirectory, tileFileName);
+            string sourceMeta = sourcePng + ".meta";
+            bool movedPng = false;
+            bool movedMeta = false;
             string tempDir = Path.Combine(Path.GetTempPath(), "murim-bld-01-" + Guid.NewGuid().ToString("N"));
-            string tempTilePath = Path.Combine(tempDir, BuildScript.RequiredWorldTileFiles[0]);
+            string tempPng = Path.Combine(tempDir, tileFileName);
+            string tempMeta = tempPng + ".meta";
 
             try
             {
-                if (BuildScript.FindMissingWorldTiles().Count == 0 && File.Exists(firstTilePath))
+                if (BuildScript.FindMissingWorldTiles().Count == 0 && File.Exists(sourcePng))
                 {
                     Directory.CreateDirectory(tempDir);
-                    File.Move(firstTilePath, tempTilePath);
-                    movedTemporarily = true;
+                    File.Move(sourcePng, tempPng);
+                    movedPng = true;
+                    if (File.Exists(sourceMeta))
+                    {
+                        File.Move(sourceMeta, tempMeta);
+                        movedMeta = true;
+                    }
                 }
 
                 LogAssert.Expect(LogType.Error, new Regex("Build aborted; missing required World art tiles:"));
@@ -64,9 +71,14 @@ namespace Murim.Tests.Editor.Build
             }
             finally
             {
-                if (movedTemporarily && File.Exists(tempTilePath) && !File.Exists(firstTilePath))
+                if (movedMeta && File.Exists(tempMeta) && !File.Exists(sourceMeta))
                 {
-                    File.Move(tempTilePath, firstTilePath);
+                    File.Move(tempMeta, sourceMeta);
+                }
+
+                if (movedPng && File.Exists(tempPng) && !File.Exists(sourcePng))
+                {
+                    File.Move(tempPng, sourcePng);
                 }
 
                 if (Directory.Exists(tempDir))
