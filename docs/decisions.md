@@ -31,6 +31,12 @@ To waive a specific blocking deterministic gate finding, record an entry here co
 
 ## Version decisions
 
+### v0.2.0 *(World reference handoff; product and technical specs not yet approved)*
+
+| Topic | Decision | Reason | Link |
+|---|---|---|---|
+| Central 3x3 world visual reference approval and publication | All nine region paintings (`REGION_000`–`REGION_008`) are approved visual references, with the selected latest refined landscape as `REGION_000` at (6,6). Publish the unchanged complete handoff ZIP on `v0.2.0-spec`, based on `main`. Newly inferred atlas/layout geometry and engine mapping remain proposed; no runtime asset, product-spec or technical-spec approval is implied. | Owner selected `"Latest refined expanded landscape"`, instructed `"Mark all nine regions approved"`, then requested `"create me a pull-request called v0.2.0-spec off main and upload the original complete package there."` | [Complete reference handoff](references/v0.2.0/README.md) |
+
 ### v0.1.0 *(Spec Draft 4 — awaiting owner approval)*
 
 | Topic | Decision | Reason | Link |
