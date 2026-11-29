@@ -1,0 +1,1122 @@
+{
+  "version": "v001",
+  "targetPR": "https://github.com/zunsxl/murim-life-game/pull/10",
+  "contractCommit": "4bbae4b745a1bfe1c4c239fcca72a4a2bdcf2215",
+  "classification": "Production-target art candidate; not release-approved",
+  "runtimePNGCount": 17,
+  "referencePixelsPasted": false,
+  "runtimeFiles": [
+    {
+      "path": "Assets/Resources/Art/World/art009_region_000.png",
+      "artId": "ART-009",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        4160,
+        2480,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        0.0,
+        0.0
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 12848994,
+      "sha256": "255f497c45d02fd7fde38182bf0acbd31ae0f5b45173e3daa0585433cbcea390"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art010_region_001.png",
+      "artId": "ART-010",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        4160,
+        320,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        0.0,
+        10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13240691,
+      "sha256": "71ab0314ee4b5418dcb6fd5563afaebdb9dc2713a8e05b2971d074d9a84735f4"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art011_region_002.png",
+      "artId": "ART-011",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        8000,
+        320,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        19.2,
+        10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13353607,
+      "sha256": "c82d1b7ebb96d146325983a2bce3afa221384c08b8da7dd2981358cbf99085f7"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art012_region_003.png",
+      "artId": "ART-012",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        8000,
+        2480,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        19.2,
+        0.0
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13287290,
+      "sha256": "0c793816363eeeab182c52fa0e7259323d38144be05391b3f0f64fe389846b6e"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art013_region_004.png",
+      "artId": "ART-013",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        8000,
+        4640,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        19.2,
+        -10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13309560,
+      "sha256": "53430c8b1caf189e5f4b876ffe3125460eeaea44fbdb80e9e0ae5d6b4008af3a"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art014_region_005.png",
+      "artId": "ART-014",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        4160,
+        4640,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        0.0,
+        -10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 12765946,
+      "sha256": "c59520c0f10bec82d2b4d978d595300105730f82f988c068580f57cacf5bd4b1"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art015_region_006.png",
+      "artId": "ART-015",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        320,
+        4640,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        -19.2,
+        -10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13193354,
+      "sha256": "ddaec340267237ffbaca79870dda65bf0259993d0580752e3728f17e1c75e2e9"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art016_region_007.png",
+      "artId": "ART-016",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        320,
+        2480,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        -19.2,
+        0.0
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13479833,
+      "sha256": "f27304f16019bb20327a151a3d59b90e337ba6234919da47f0e88a704571e38d"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art017_region_008.png",
+      "artId": "ART-017",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "masterRect": [
+        320,
+        320,
+        3840,
+        2160
+      ],
+      "worldCenterWU": [
+        -19.2,
+        10.8
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 13747086,
+      "sha256": "53acd7b58a8f0e66d9eb02fa323ed6ecd5ebff02a9deecb9f3a3f81829253679"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_north.png",
+      "artId": "ART-018",
+      "pixels": [
+        11520,
+        320
+      ],
+      "masterRect": [
+        320,
+        0,
+        11520,
+        320
+      ],
+      "worldCenterWU": [
+        0,
+        17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 3809773,
+      "sha256": "c7f9bbe33f4bcdec14a195e8aedc05b39b9f768b9f406350d2646d3861977a15"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_east.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        6480
+      ],
+      "masterRect": [
+        11840,
+        320,
+        320,
+        6480
+      ],
+      "worldCenterWU": [
+        29.6,
+        0
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 2335630,
+      "sha256": "b5d7512419535ed2792d11f9784d19bc25d01bbc8aafceef574aa045764e856c"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_south.png",
+      "artId": "ART-018",
+      "pixels": [
+        11520,
+        320
+      ],
+      "masterRect": [
+        320,
+        6800,
+        11520,
+        320
+      ],
+      "worldCenterWU": [
+        0,
+        -17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 4056502,
+      "sha256": "15e2db31223e85748fa8cc5c37be455a7e40208ae12fb4c6489dbb530f071615"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_west.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        6480
+      ],
+      "masterRect": [
+        0,
+        320,
+        320,
+        6480
+      ],
+      "worldCenterWU": [
+        -29.6,
+        0
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 2392534,
+      "sha256": "19b104fa94ceb0bff8145723ebf623e40160a683f3a445efef3337ec3e404c41"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_nw.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        320
+      ],
+      "masterRect": [
+        0,
+        0,
+        320,
+        320
+      ],
+      "worldCenterWU": [
+        -29.6,
+        17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 94726,
+      "sha256": "d89ae3aa2907795e98c54fbe0e7adbdf9f72f9484269505bf621092928a66d06"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_ne.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        320
+      ],
+      "masterRect": [
+        11840,
+        0,
+        320,
+        320
+      ],
+      "worldCenterWU": [
+        29.6,
+        17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 88546,
+      "sha256": "69d18e7ca67126b6896aaa363ddc65742271915343e6256d635250cc85ec252c"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_se.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        320
+      ],
+      "masterRect": [
+        11840,
+        6800,
+        320,
+        320
+      ],
+      "worldCenterWU": [
+        29.6,
+        -17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 99721,
+      "sha256": "163dcab5dbdb0aae76af0457f7fa20935cc5f254e6e4ff92b201b3d9fe93b43d"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_sw.png",
+      "artId": "ART-018",
+      "pixels": [
+        320,
+        320
+      ],
+      "masterRect": [
+        0,
+        6800,
+        320,
+        320
+      ],
+      "worldCenterWU": [
+        -29.6,
+        -17
+      ],
+      "mode": "RGB",
+      "bitDepth": 8,
+      "interlace": 0,
+      "sRGB": true,
+      "bytes": 94288,
+      "sha256": "146cb3360e4218e73d892bba8a10b4fab545210fb9e0c991bf150e8bfe7f7a69"
+    }
+  ],
+  "provenance": [
+    {
+      "artId": "ART-009",
+      "region": "REGION_000",
+      "grid": [
+        6,
+        6
+      ],
+      "name": "Starting valley",
+      "generatedSource": "authoring/region_000_generated.png",
+      "sourceSHA256": "6683b79f41112386b159302737fa0e28e21a940ded17b321bc7b3d8050d523cb",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-010",
+      "region": "REGION_001",
+      "grid": [
+        6,
+        5
+      ],
+      "name": "Northern woodland",
+      "generatedSource": "authoring/region_001_generated.png",
+      "sourceSHA256": "0745e7566c4544007f453a3ae511a7eae1110c5476e07e2e6d4d303c4b18a485",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-011",
+      "region": "REGION_002",
+      "grid": [
+        7,
+        5
+      ],
+      "name": "Northeastern headwaters",
+      "generatedSource": "authoring/region_002_generated.png",
+      "sourceSHA256": "19fc9ea73f35caadf97a5048441c253e90bb49f5525a133ba306476d8b7c2dd3",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-012",
+      "region": "REGION_003",
+      "grid": [
+        7,
+        6
+      ],
+      "name": "Eastern slopes",
+      "generatedSource": "authoring/region_003_generated.png",
+      "sourceSHA256": "7f9ddf25deaec09cbc91995546c743b9e8c0c332945d004ebe17b7e5c2e06894",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-013",
+      "region": "REGION_004",
+      "grid": [
+        7,
+        7
+      ],
+      "name": "Southeastern fern woods",
+      "generatedSource": "authoring/region_004_generated.png",
+      "sourceSHA256": "51e3d367e8c79a4ebd820a9a75971ad65553ee31e20a740db5bdc89fbca79cb3",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-014",
+      "region": "REGION_005",
+      "grid": [
+        6,
+        7
+      ],
+      "name": "Southern river meadow",
+      "generatedSource": "authoring/region_005_generated.png",
+      "sourceSHA256": "bb50641ae2981fa1b12df3148b35acbe1080231b6017e3676c1a2cce382c0ec1",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-015",
+      "region": "REGION_006",
+      "grid": [
+        5,
+        7
+      ],
+      "name": "Southwestern flood meadow",
+      "generatedSource": "authoring/region_006_generated.png",
+      "sourceSHA256": "bc4796357ba1cd115f0169cc8bb274718c6f81d09b15217374fdbab9bfbb6440",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-016",
+      "region": "REGION_007",
+      "grid": [
+        5,
+        6
+      ],
+      "name": "Western woodland",
+      "generatedSource": "authoring/region_007_generated.png",
+      "sourceSHA256": "0a31dd60edee4913f992fc9a98157a1736c04284928edf4bb621afe9132ac31f",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-017",
+      "region": "REGION_008",
+      "grid": [
+        5,
+        5
+      ],
+      "name": "Northwestern ridge",
+      "generatedSource": "authoring/region_008_generated.png",
+      "sourceSHA256": "e1823706e8c6dda87acca3aa1076e83b430c8e904c8ead9f4fe3a3fdef3f030b",
+      "nativeGeneratedPixels": [
+        1559,
+        1009
+      ],
+      "generatedContextCoreFraction": [
+        0.806949806949807,
+        0.7017151379567487
+      ],
+      "deliveryPixels": [
+        3840,
+        2160
+      ],
+      "processing": "Geometry-only registration to composition guide, weighted overlap assembly, cubic resampling to delivery canvas. No reference pixel colors pasted."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_001",
+      "generatedSource": "authoring/outer_001_generated.png",
+      "sourceSHA256": "e1745e2fd79d3cb652a0fa46efdb8f9947970fb5917e4c769273d2a275207209",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_002",
+      "generatedSource": "authoring/outer_002_generated.png",
+      "sourceSHA256": "bc22721f67950c2cd32e28e5e89a95edb3d47d1726999774199b453e535c8438",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_003",
+      "generatedSource": "authoring/outer_003_generated.png",
+      "sourceSHA256": "8e931edfd81e05bcc0a8e8ee6fafd85134ceec1b5182aa7f380d05b79884fb98",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_004",
+      "generatedSource": "authoring/outer_004_generated.png",
+      "sourceSHA256": "5ea330e2529390cb71f0c507230a2c68d9426b3fd466fb13f1ebe9a0da567016",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_005",
+      "generatedSource": "authoring/outer_005_generated.png",
+      "sourceSHA256": "ffc5d56a7b836d5d9249be57d67793da574c48416ba17d8cf0ac6dd554c6ffd2",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_006",
+      "generatedSource": "authoring/outer_006_generated.png",
+      "sourceSHA256": "f8ffa582474994bc2d9e948d8c1fc6a2016112554027999c67c07cee46eabb93",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_007",
+      "generatedSource": "authoring/outer_007_generated.png",
+      "sourceSHA256": "0169103d261f0730eb92cbbe0d5df6c654c1e22f5d0c070f5a66e2985cb460b9",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "contextRegion": "REGION_008",
+      "generatedSource": "authoring/outer_008_generated.png",
+      "sourceSHA256": "0697518d7d069ef37c871aa12f6f27dffc4b9ef4c41b850e174391694c971bc4",
+      "nativeGeneratedPixels": [
+        1558,
+        1009
+      ],
+      "processing": "New exterior outpainting. Only exterior pixels used; replaces mirrored context. Core paintings remain unchanged."
+    },
+    {
+      "artId": "ART-018",
+      "generatedSource": "authoring/mist_2A_generated.png",
+      "sourceSHA256": "e37888143b13764e2741e3fc9a5c79305caaccc5a6f74419ce9c24a7ed2b0891",
+      "nativeGeneratedPixels": [
+        1536,
+        1024
+      ],
+      "processing": "New opaque mist painted into new regional context outside the core only; continuous field split into 4 bands and 4 corners."
+    }
+  ],
+  "seamChecks": [
+    {
+      "join": "(5,5) E to (6,5) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.143055438995361,
+        4.078240871429443,
+        2.857407331466675
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,5) S to (5,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        6.159375190734863,
+        6.168489456176758,
+        4.179947853088379
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,5) E to (7,5) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.845370292663574,
+        4.5009260177612305,
+        2.4837963581085205
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,5) S to (6,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.96875,
+        5.907031059265137,
+        4.05078125
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(7,5) S to (7,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.7049479484558105,
+        5.485677242279053,
+        3.4119791984558105
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,6) E to (6,6) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.011111259460449,
+        4.060647964477539,
+        2.646296262741089
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,6) S to (5,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.7830729484558105,
+        5.452083110809326,
+        3.0171875953674316
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,6) E to (7,6) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.445833206176758,
+        4.305092811584473,
+        2.493055582046509
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,6) S to (6,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.311718940734863,
+        4.977343559265137,
+        3.1539063453674316
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(7,6) S to (7,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.13671875,
+        4.80859375,
+        2.515885353088379
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,7) E to (6,7) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.855092525482178,
+        4.678240776062012,
+        3.0870370864868164
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,7) E to (7,7) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.090277671813965,
+        3.915740728378296,
+        2.053703784942627
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (5,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (5,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (6,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (6,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,6)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,6)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (7,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (7,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "nw to north",
+      "meanAbsoluteDifferencePerChannel": [
+        1.665624976158142,
+        2.153125047683716,
+        2.121875047683716
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "ne to north",
+      "meanAbsoluteDifferencePerChannel": [
+        1.821874976158142,
+        1.7000000476837158,
+        1.125
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "sw to south",
+      "meanAbsoluteDifferencePerChannel": [
+        0.706250011920929,
+        0.75,
+        0.5
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "se to south",
+      "meanAbsoluteDifferencePerChannel": [
+        2.7750000953674316,
+        2.6312499046325684,
+        1.584375023841858
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "nw to west",
+      "meanAbsoluteDifferencePerChannel": [
+        3.4124999046325684,
+        3.643749952316284,
+        2.950000047683716
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "sw to west",
+      "meanAbsoluteDifferencePerChannel": [
+        2.862499952316284,
+        2.549999952316284,
+        1.9249999523162842
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "ne to east",
+      "meanAbsoluteDifferencePerChannel": [
+        1.962499976158142,
+        1.6906249523162842,
+        0.5406249761581421
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "se to east",
+      "meanAbsoluteDifferencePerChannel": [
+        3.3687500953674316,
+        3.168750047683716,
+        2.043750047683716
+      ],
+      "limit": 16,
+      "passed": true
+    }
+  ],
+  "scopeLimits": [
+    "Generated source paintings are below 4K; files are resampled to the exact contract dimensions, not native 4K renders.",
+    "Perceptual fidelity and maximum-zoom sharpness require owner review.",
+    "This art set has not been integrated or captured in Unity; ARCH-001/002/003 engine work is separate.",
+    "Unity importer metadata and build acceptance are not validated by the raster checks."
+  ],
+  "coordinateFrame": {
+    "regionCanvasCU": [
+      1920,
+      1080
+    ],
+    "pixelsPerCU": 2,
+    "corePixels": [
+      11520,
+      6480
+    ],
+    "mistPixels": 320,
+    "masterPixels": [
+      12160,
+      7120
+    ]
+  },
+  "corePreservationCheck": [
+    {
+      "file": "art009_region_000.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art010_region_001.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art011_region_002.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art012_region_003.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art013_region_004.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art014_region_005.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art015_region_006.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art016_region_007.png",
+      "unchangedDuringExteriorCorrection": true
+    },
+    {
+      "file": "art017_region_008.png",
+      "unchangedDuringExteriorCorrection": true
+    }
+  ],
+  "artifactClasses": {
+    "Assets/Resources/Art/World/*.png": "production-target candidate; format-ready, visual and Unity acceptance pending",
+    "authoring/*": "editable/generated source raster art; non-shipping",
+    "review/*": "review/reference evidence; non-shipping"
+  },
+  "perimeterCorrection": "Eight new exterior outpaintings replaced reflected context. Only new exterior pixels were used. The nine core PNG files remain byte-identical to the assembled candidate before exterior repair. An 18px exterior edge-color transition uses only the new core art; no approved reference colors were pasted."
+}

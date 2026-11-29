@@ -13,11 +13,11 @@ namespace Murim.Tests.Engine
     public sealed class CameraConfigLoaderTests
     {
         [Test]
-        public void T_ENG_07_CameraConfigLoaderValidatesAndFallsBackWithoutPathLeak()
+        public void T_ENG_07_ConfigLoading_ValidatesV2V1AndFallsBackWithoutPathLeak()
         {
             // T-ENG-07
             string shippedDir = Path.Combine(Application.streamingAssetsPath, "Data");
-            AssertLoadSuccess(shippedDir);
+            AssertLoadSuccess(shippedDir, CameraTunables.Default);
 
             string tempDir = Path.Combine(Path.GetTempPath(), "murim-cfg-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(tempDir);
@@ -26,9 +26,31 @@ namespace Murim.Tests.Engine
             {
                 string configPath = Path.Combine(tempDir, "camera.json");
 
-                // Shipped file copy.
+                // Shipped v2 file copy.
                 File.Copy(Path.Combine(shippedDir, "camera.json"), configPath, true);
-                AssertLoadSuccess(tempDir);
+                AssertLoadSuccess(tempDir, CameraTunables.Default);
+
+                // Non-default schemaVersion 2 file (perimeterMistMarginCu: 80.0).
+                File.WriteAllText(
+                    configPath,
+                    "{\"schemaVersion\":2,\"zoomMax\":2.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8,\"perimeterMistMarginCu\":80.0}",
+                    Encoding.UTF8);
+                Assert.That(
+                    CameraTunables.TryCreate(2, 2.0f, 1.1f, 1.0f, 0.8f, 80.0f, out CameraTunables expectedV2Custom, out _),
+                    Is.True);
+                AssertLoadSuccess(tempDir, expectedV2Custom);
+
+                // Valid non-default v0.1.0 schemaVersion 1 file (zoomMax: 3.0, without perimeterMistMarginCu).
+                File.WriteAllText(
+                    configPath,
+                    "{\"schemaVersion\":1,\"zoomMax\":3.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8}",
+                    Encoding.UTF8);
+                Assert.That(
+                    CameraTunables.TryCreate(1, 3.0f, 1.1f, 1.0f, 0.8f, float.NaN, out CameraTunables expectedV1Compat, out _),
+                    Is.True);
+                CameraTunables loadedV1 = AssertLoadSuccess(tempDir, expectedV1Compat);
+                Assert.That(loadedV1.ZoomMax, Is.EqualTo(3.0f));
+                Assert.That(loadedV1.PerimeterMistMarginCu, Is.EqualTo(120.0f));
 
                 // Missing file.
                 File.Delete(configPath);
@@ -50,26 +72,40 @@ namespace Murim.Tests.Engine
                 File.WriteAllBytes(configPath, new byte[65537]);
                 AssertFallbackWithReason(tempDir, "too large");
 
-                // schemaVersion 2.
+                // schemaVersion 3.
                 File.WriteAllText(
                     configPath,
-                    "{\"schemaVersion\":2,\"zoomMax\":2.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8}",
+                    "{\"schemaVersion\":3,\"zoomMax\":2.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8,\"perimeterMistMarginCu\":120.0}",
                     Encoding.UTF8);
                 AssertFallbackWithReason(tempDir, "unsupported schemaVersion");
 
                 // zoomMax 9.
                 File.WriteAllText(
                     configPath,
-                    "{\"schemaVersion\":1,\"zoomMax\":9.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8}",
+                    "{\"schemaVersion\":2,\"zoomMax\":9.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8,\"perimeterMistMarginCu\":120.0}",
                     Encoding.UTF8);
                 AssertFallbackWithReason(tempDir, "invalid zoomMax");
 
                 // Missing wheelZoomStep.
                 File.WriteAllText(
                     configPath,
-                    "{\"schemaVersion\":1,\"zoomMax\":2.0,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8}",
+                    "{\"schemaVersion\":2,\"zoomMax\":2.0,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8,\"perimeterMistMarginCu\":120.0}",
                     Encoding.UTF8);
                 AssertFallbackWithReason(tempDir, "invalid wheelZoomStep");
+
+                // Out-of-range perimeterMistMarginCu: 200.
+                File.WriteAllText(
+                    configPath,
+                    "{\"schemaVersion\":2,\"zoomMax\":2.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8,\"perimeterMistMarginCu\":200.0}",
+                    Encoding.UTF8);
+                AssertFallbackWithReason(tempDir, "invalid perimeterMistMarginCu");
+
+                // schemaVersion 2 missing perimeterMistMarginCu.
+                File.WriteAllText(
+                    configPath,
+                    "{\"schemaVersion\":2,\"zoomMax\":2.0,\"wheelZoomStep\":1.1,\"keyZoomRatePerSec\":1.0,\"keyPanViewHeightsPerSec\":0.8}",
+                    Encoding.UTF8);
+                AssertFallbackWithReason(tempDir, "invalid perimeterMistMarginCu");
             }
             finally
             {
@@ -80,7 +116,7 @@ namespace Murim.Tests.Engine
             }
         }
 
-        private static void AssertLoadSuccess(string dataDirectory)
+        private static CameraTunables AssertLoadSuccess(string dataDirectory, CameraTunables expected)
         {
             var warnings = new List<string>();
             Application.LogCallback handler = (condition, _, type) =>
@@ -95,8 +131,9 @@ namespace Murim.Tests.Engine
             try
             {
                 CameraTunables tunables = CameraConfigLoader.Load(dataDirectory);
-                Assert.That(tunables, Is.EqualTo(CameraTunables.Default));
+                Assert.That(tunables, Is.EqualTo(expected));
                 Assert.That(warnings.Count, Is.EqualTo(0));
+                return tunables;
             }
             finally
             {

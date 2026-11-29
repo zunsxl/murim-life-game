@@ -7,13 +7,14 @@ namespace Murim.View
 {
     /// <summary>
     /// Scene entrypoint on the sole root GameObject <c>Valley</c>.
-    /// Creates both URP Base cameras, camera rig, lifecycle handlers, and the 22 Valley layer sprites in <see cref="Awake"/>.
+    /// Creates both URP Base cameras, camera rig, lifecycle handlers, and the 17 World sprites in <see cref="Awake"/>.
     /// </summary>
     public sealed class ValleyBootstrap : MonoBehaviour
     {
         private const int DefaultLayerIndex = 0;
         private const string UnlitMaterialResourcePath = "Materials/ValleySpriteUnlit";
-        private const string ValleyArtResourcePrefix = "Art/Valley/";
+        private const string WorldArtResourcePrefix = "Art/World/";
+        private static readonly Color32 MainCameraClearColor = new Color32(218, 204, 163, 255);
 
         public Camera BarsCamera { get; private set; }
         public Camera MainCamera { get; private set; }
@@ -46,7 +47,7 @@ namespace Murim.View
             devCapture.Initialize(MainCamera, CameraRig);
 #endif
 
-            BuildValleyLayers();
+            BuildWorldTiles();
         }
 
         private Camera CreateBarsCamera()
@@ -83,7 +84,7 @@ namespace Murim.View
             camera.orthographic = true;
             camera.orthographicSize = ReferenceCanvas.HalfHeight / ReferenceCanvas.PixelsPerWorldUnit;
             camera.clearFlags = CameraClearFlags.SolidColor;
-            camera.backgroundColor = Color.black;
+            camera.backgroundColor = MainCameraClearColor;
             camera.cullingMask = 1 << DefaultLayerIndex;
 
             UniversalAdditionalCameraData urpData = camera.GetUniversalAdditionalCameraData();
@@ -94,32 +95,32 @@ namespace Murim.View
             return camera;
         }
 
-        private void BuildValleyLayers()
+        private void BuildWorldTiles()
         {
             Material sharedMaterial = Resources.Load<Material>(UnlitMaterialResourcePath);
-            for (int i = 0; i < ValleyLayerTable.Layers.Length; i++)
+            for (int i = 0; i < WorldMapTable.Entries.Length; i++)
             {
-                (string _, string resourceName, int sortingOrder) = ValleyLayerTable.Layers[i];
-                Sprite sprite = Resources.Load<Sprite>(ValleyArtResourcePrefix + resourceName);
+                WorldSpriteEntry entry = WorldMapTable.Entries[i];
+                Sprite sprite = Resources.Load<Sprite>(WorldArtResourcePrefix + entry.ResourceName);
                 if (sprite == null)
                 {
-                    Debug.LogWarning($"Valley layer missing: {resourceName}");
+                    Debug.LogWarning($"World tile missing: {entry.ResourceName}");
                     continue;
                 }
 
-                var layerGo = new GameObject(resourceName);
-                layerGo.transform.SetParent(transform, false);
-                layerGo.transform.localPosition = Vector3.zero;
-                layerGo.transform.localRotation = Quaternion.identity;
-                layerGo.transform.localScale = Vector3.one;
-                layerGo.layer = DefaultLayerIndex;
+                var tileGo = new GameObject(entry.ResourceName);
+                tileGo.transform.SetParent(transform, false);
+                tileGo.transform.localPosition = new Vector3(entry.CenterXWu, entry.CenterYWu, 0f);
+                tileGo.transform.localRotation = Quaternion.identity;
+                tileGo.transform.localScale = Vector3.one;
+                tileGo.layer = DefaultLayerIndex;
 
-                var renderer = layerGo.AddComponent<SpriteRenderer>();
+                var renderer = tileGo.AddComponent<SpriteRenderer>();
                 renderer.sprite = sprite;
                 renderer.sharedMaterial = sharedMaterial;
                 renderer.color = Color.white;
                 renderer.sortingLayerID = 0;
-                renderer.sortingOrder = sortingOrder;
+                renderer.sortingOrder = entry.SortingOrder;
             }
         }
     }

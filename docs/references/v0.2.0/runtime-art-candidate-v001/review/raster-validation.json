@@ -1,0 +1,333 @@
+{
+  "files": 17,
+  "format": "PASS: RGB, 8-bit, sRGB, non-interlaced, no alpha/tRNS",
+  "dimensions": "PASS",
+  "sizeLimitBytes": 33554432,
+  "fileSizes": "PASS",
+  "zeroMistOverlap": "PASS by disjoint master rectangles; mist density zero in all core pixels",
+  "joins": [
+    {
+      "join": "(5,5) E to (6,5) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.143055438995361,
+        4.078240871429443,
+        2.857407331466675
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,5) S to (5,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        6.159375190734863,
+        6.168489456176758,
+        4.179947853088379
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,5) E to (7,5) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.845370292663574,
+        4.5009260177612305,
+        2.4837963581085205
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,5) S to (6,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.96875,
+        5.907031059265137,
+        4.05078125
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(7,5) S to (7,6) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.7049479484558105,
+        5.485677242279053,
+        3.4119791984558105
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,6) E to (6,6) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.011111259460449,
+        4.060647964477539,
+        2.646296262741089
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,6) S to (5,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.7830729484558105,
+        5.452083110809326,
+        3.0171875953674316
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,6) E to (7,6) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.445833206176758,
+        4.305092811584473,
+        2.493055582046509
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,6) S to (6,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.311718940734863,
+        4.977343559265137,
+        3.1539063453674316
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(7,6) S to (7,7) N",
+      "meanAbsoluteDifferencePerChannel": [
+        5.13671875,
+        4.80859375,
+        2.515885353088379
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(5,7) E to (6,7) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.855092525482178,
+        4.678240776062012,
+        3.0870370864868164
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "(6,7) E to (7,7) W",
+      "meanAbsoluteDifferencePerChannel": [
+        4.090277671813965,
+        3.915740728378296,
+        2.053703784942627
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (5,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (5,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (6,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (6,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,6)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,6)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "north to (7,5)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "south to (7,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "west to (5,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "east to (7,7)",
+      "meanAbsoluteDifferencePerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "nw to north",
+      "meanAbsoluteDifferencePerChannel": [
+        1.665624976158142,
+        2.153125047683716,
+        2.121875047683716
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "ne to north",
+      "meanAbsoluteDifferencePerChannel": [
+        1.821874976158142,
+        1.7000000476837158,
+        1.125
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "sw to south",
+      "meanAbsoluteDifferencePerChannel": [
+        0.706250011920929,
+        0.75,
+        0.5
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "se to south",
+      "meanAbsoluteDifferencePerChannel": [
+        2.7750000953674316,
+        2.6312499046325684,
+        1.584375023841858
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "nw to west",
+      "meanAbsoluteDifferencePerChannel": [
+        3.4124999046325684,
+        3.643749952316284,
+        2.950000047683716
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "sw to west",
+      "meanAbsoluteDifferencePerChannel": [
+        2.862499952316284,
+        2.549999952316284,
+        1.9249999523162842
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "ne to east",
+      "meanAbsoluteDifferencePerChannel": [
+        1.962499976158142,
+        1.6906249523162842,
+        0.5406249761581421
+      ],
+      "limit": 16,
+      "passed": true
+    },
+    {
+      "join": "se to east",
+      "meanAbsoluteDifferencePerChannel": [
+        3.3687500953674316,
+        3.168750047683716,
+        2.043750047683716
+      ],
+      "limit": 16,
+      "passed": true
+    }
+  ],
+  "maxSeamChannelMAD": 6.168489456176758,
+  "nativeSourceResolution": "BELOW 4K; resampled delivery",
+  "UnityValidation": "NOT RUN; not integrated"
+}

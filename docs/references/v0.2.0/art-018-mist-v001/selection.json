@@ -1,0 +1,162 @@
+{
+  "asset": "ART-018",
+  "version": "v001",
+  "selectedOption": "2A",
+  "selectedDirection": "Warm golden-ivory low mountain mist veil",
+  "ownerDecision": "I pick 2A.",
+  "publicationAuthorization": "Upload my decision on the PR and upload it.",
+  "approvalScope": "Final visual direction selected after comparison mockup review. Not final combined spec approval, engine asset acceptance or release approval.",
+  "classification": "Non-shipping illustrative reference art",
+  "sourceComment": "https://github.com/zunsxl/murim-life-game/pull/10#issuecomment-7249620152",
+  "generationTool": "built-in image_gen",
+  "views": [
+    {
+      "name": "north-default",
+      "worldPixelViewport": [
+        1672,
+        -96,
+        1672,
+        941
+      ],
+      "label": "North edge / one-region framing"
+    },
+    {
+      "name": "ne-default",
+      "worldPixelViewport": [
+        3440,
+        -96,
+        1672,
+        941
+      ],
+      "label": "NE corner / one-region framing"
+    },
+    {
+      "name": "north-close",
+      "worldPixelViewport": [
+        2090,
+        -96,
+        836,
+        471
+      ],
+      "label": "North edge / illustrative 2x close-up"
+    },
+    {
+      "name": "ne-close",
+      "worldPixelViewport": [
+        4276,
+        -96,
+        836,
+        471
+      ],
+      "label": "NE corner / illustrative 2x close-up"
+    }
+  ],
+  "selectedOptionMetadata": {
+    "id": "2A",
+    "title": "Warm golden-ivory wisps",
+    "sourceFile": "ART-018_2A_mist-only_v001.png",
+    "sourceSize": [
+      1536,
+      1024
+    ],
+    "sourceAlphaRange": [
+      0,
+      254
+    ],
+    "sourceSHA256": "4254162a661e82741d7dd4f38843f953526d97a672f883e01008b64d01dabae0",
+    "northBandReferenceSize": [
+      1672,
+      256
+    ],
+    "cornerReferenceSize": [
+      1928,
+      1197
+    ],
+    "cornerInteriorExclusion": [
+      0,
+      256,
+      1672,
+      941
+    ],
+    "technicalStatus": "Reference mockup dimensions only, not a runtime delivery contract."
+  },
+  "verification": [
+    {
+      "option": "2A",
+      "view": "north-default",
+      "interiorPixelsExact": true,
+      "mistAlphaInsideWorld": 0
+    },
+    {
+      "option": "2A",
+      "view": "ne-default",
+      "interiorPixelsExact": true,
+      "mistAlphaInsideWorld": 0
+    },
+    {
+      "option": "2A",
+      "view": "north-close",
+      "interiorPixelsExact": true,
+      "mistAlphaInsideWorld": 0
+    },
+    {
+      "option": "2A",
+      "view": "ne-close",
+      "interiorPixelsExact": true,
+      "mistAlphaInsideWorld": 0
+    }
+  ],
+  "limits": [
+    "The existing landscape is unchanged in the full-resolution context views.",
+    "2x close-up is illustrative, not a calibrated engine maximum.",
+    "Boundary reference dimensions are not a technical delivery contract.",
+    "Only north and NE layouts are demonstrated; these are not eight completed production elements."
+  ],
+  "files": [
+    {
+      "path": "ART-018_2A_comparison_v001.png",
+      "sha256": "2001e33e5afc7a5b25bc0bdab10f8501195f78f4f8794ffdd393c51ce13c0d73",
+      "bytes": 3392220
+    },
+    {
+      "path": "ART-018_2A_mist-only_v001.png",
+      "sha256": "4254162a661e82741d7dd4f38843f953526d97a672f883e01008b64d01dabae0",
+      "bytes": 1940890
+    },
+    {
+      "path": "ART-018_2A_ne-close_review_v001.png",
+      "sha256": "e58b763140fa5bc4a258eb0bf53fb0c9960066d3f164832badf0522fc9710fd3",
+      "bytes": 741979
+    },
+    {
+      "path": "ART-018_2A_NE-corner_mockup_v001.png",
+      "sha256": "ade7956d25dd4884b8ef36bc6406647afd03b4a055753b0a2364476578559df4",
+      "bytes": 812301
+    },
+    {
+      "path": "ART-018_2A_ne-default_review_v001.png",
+      "sha256": "f97c265bfa16039b12df8bcef30b308eb414ff44412a2d8c68c8de542dc22f0b",
+      "bytes": 3223814
+    },
+    {
+      "path": "ART-018_2A_north-band_mockup_v001.png",
+      "sha256": "e16d660916c1a573d22e6049d82ef78afc46d021d92d20b68636f7708f4f61bc",
+      "bytes": 461345
+    },
+    {
+      "path": "ART-018_2A_north-close_review_v001.png",
+      "sha256": "a1646489a78f9a63cefff8cddf482a66f1123cc993edff7b82f65baadb531cd4",
+      "bytes": 769674
+    },
+    {
+      "path": "ART-018_2A_north-default_review_v001.png",
+      "sha256": "19796131cb0f79f0a88995376b92274487779914afd5adc581874a1f3234d795",
+      "bytes": 3272425
+    },
+    {
+      "path": "ART-018_options-comparison_v001.png",
+      "sha256": "2d10cf1b41d1642bed84a9b53c579d8d26ec0384deeff9821db7a369c9758d5d",
+      "bytes": 4269643
+    }
+  ]
+}

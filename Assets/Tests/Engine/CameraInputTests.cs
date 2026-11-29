@@ -26,12 +26,22 @@ namespace Murim.Tests.Engine
         [Test]
         public void T_ENG_05_InputControlsPanDragScrollZoomAndResetMatchSpec()
         {
-            // T-ENG-05 (F-05, CE-1, CE-2, CE-3, CE-4, RC-7)
+            // T-ENG-05 (F-04, CE-1, CE-2, CE-3, CE-4, RC-7)
             var reader = new CameraInputReader();
             CameraTunables tunables = CameraTunables.Default;
             var zoomedState = new ViewState(0f, 0f, 2f);
 
-            // Pan keys (each moves 43.2 cu for dt = 0.1 at zoom 2).
+            // Immediate pan at z = 1 (each moves 86.4 cu for dt = 0.1).
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.wKey, 0f, 86.4f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.upArrowKey, 0f, 86.4f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.sKey, 0f, -86.4f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.downArrowKey, 0f, -86.4f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.aKey, -86.4f, 0f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.leftArrowKey, -86.4f, 0f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.dKey, 86.4f, 0f);
+            AssertKeyPan(reader, tunables, ViewState.Default, _keyboard.rightArrowKey, 86.4f, 0f);
+
+            // Pan keys at z = 2 (each moves 43.2 cu for dt = 0.1).
             AssertKeyPan(reader, tunables, zoomedState, _keyboard.wKey, 0f, 43.2f);
             AssertKeyPan(reader, tunables, zoomedState, _keyboard.upArrowKey, 0f, 43.2f);
             AssertKeyPan(reader, tunables, zoomedState, _keyboard.sKey, 0f, -43.2f);
@@ -41,9 +51,11 @@ namespace Murim.Tests.Engine
             AssertKeyPan(reader, tunables, zoomedState, _keyboard.dKey, 43.2f, 0f);
             AssertKeyPan(reader, tunables, zoomedState, _keyboard.rightArrowKey, 43.2f, 0f);
 
-            // Right-drag and middle-drag by a quarter of the viewport width.
-            AssertMouseDrag(reader, tunables, zoomedState, _mouse.rightButton);
-            AssertMouseDrag(reader, tunables, zoomedState, _mouse.middleButton);
+            // Right-drag and middle-drag by a quarter of the viewport width at z = 1 (-480 cu) and z = 2 (-240 cu).
+            AssertMouseDrag(reader, tunables, ViewState.Default, _mouse.rightButton, -480f);
+            AssertMouseDrag(reader, tunables, ViewState.Default, _mouse.middleButton, -480f);
+            AssertMouseDrag(reader, tunables, zoomedState, _mouse.rightButton, -240f);
+            AssertMouseDrag(reader, tunables, zoomedState, _mouse.middleButton, -240f);
 
             // Cursor movement to each window edge with no button held changes nothing.
             Vector2[] edges =
@@ -61,16 +73,26 @@ namespace Murim.Tests.Engine
                 Assert.That(next, Is.EqualTo(zoomedState));
             }
 
-            // Scroll one detent (1.0) from Default gives zoom 1.1; fractional scroll accumulates.
+            // Scroll +1.0 detent from Default (fractional +0.5 + +0.5) gives zoom 1.1.
             Set(_mouse.position, new Vector2(960f, 540f));
             Set(_mouse.scroll, new Vector2(0f, 0.5f));
-            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScroll1);
-            Assert.That(halfScroll1.WheelDetents, Is.EqualTo(0));
-            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScroll2);
-            Assert.That(halfScroll2.WheelDetents, Is.EqualTo(1));
+            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScrollIn1);
+            Assert.That(halfScrollIn1.WheelDetents, Is.EqualTo(0));
+            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScrollIn2);
+            Assert.That(halfScrollIn2.WheelDetents, Is.EqualTo(1));
             Set(_mouse.scroll, Vector2.zero);
-            ViewState afterScroll = CameraRules.Step(in ViewState.Default, in halfScroll2, in tunables);
-            Assert.That(afterScroll.Zoom, Is.EqualTo(1.1f).Within(0.001f));
+            ViewState afterScrollIn = CameraRules.Step(in ViewState.Default, in halfScrollIn2, in tunables);
+            Assert.That(afterScrollIn.Zoom, Is.EqualTo(1.1f).Within(0.001f));
+
+            // Scroll -1.0 detent from (0, 0, 2) (fractional -0.5 + -0.5) lowers zoom to 2.0 / 1.1.
+            Set(_mouse.scroll, new Vector2(0f, -0.5f));
+            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScrollOut1);
+            Assert.That(halfScrollOut1.WheelDetents, Is.EqualTo(0));
+            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput halfScrollOut2);
+            Assert.That(halfScrollOut2.WheelDetents, Is.EqualTo(-1));
+            Set(_mouse.scroll, Vector2.zero);
+            ViewState afterScrollOut = CameraRules.Step(in zoomedState, in halfScrollOut2, in tunables);
+            Assert.That(afterScrollOut.Zoom, Is.EqualTo(2.0f / 1.1f).Within(0.001f));
 
             // Keyboard zoom in keys (=, Shift + =, Numpad +) raise zoom; zoom out keys (-, Numpad -) lower zoom.
             AssertZoomKey(reader, tunables, new ViewState(0f, 0f, 1.5f), _keyboard.equalsKey, false, true);
@@ -79,20 +101,24 @@ namespace Murim.Tests.Engine
             AssertZoomKey(reader, tunables, new ViewState(0f, 0f, 1.5f), _keyboard.minusKey, false, false);
             AssertZoomKey(reader, tunables, new ViewState(0f, 0f, 1.5f), _keyboard.numpadMinusKey, false, false);
 
-            // R and Home reset to exact (0, 0, 1).
-            AssertResetKey(reader, tunables, zoomedState, _keyboard.rKey);
-            AssertResetKey(reader, tunables, zoomedState, _keyboard.homeKey);
+            // R and Home reset to exact (0, 0, 1) from outer perimeter and outer region positions.
+            var nePerimeter = new ViewState(2040f, 1200f, 1f);
+            var swRegion = new ViewState(-1920f, -1080f, 2f);
+            AssertResetKey(reader, tunables, nePerimeter, _keyboard.rKey);
+            AssertResetKey(reader, tunables, nePerimeter, _keyboard.homeKey);
+            AssertResetKey(reader, tunables, swRegion, _keyboard.rKey);
+            AssertResetKey(reader, tunables, swRegion, _keyboard.homeKey);
         }
 
         [Test]
         public void T_ENG_06_ConflictingInputsFocusLossDragInterruptionAndEmptyViewport()
         {
-            // T-ENG-06 (EC-3, EC-5, RC-7, RC-8)
+            // T-ENG-06 (EC-5, EC-6, RC-7, RC-8)
             var reader = new CameraInputReader();
             CameraTunables tunables = CameraTunables.Default;
             var zoomed = new ViewState(0f, 0f, 2f);
 
-            // (a) Hold A and D -> no movement.
+            // (a) Hold A and D -> no movement; hold = and - -> no zoom change.
             Press(_keyboard.aKey);
             Press(_keyboard.dKey);
             reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput inputA);
@@ -100,6 +126,15 @@ namespace Murim.Tests.Engine
             Assert.That(stateA, Is.EqualTo(zoomed));
             Release(_keyboard.aKey);
             Release(_keyboard.dKey);
+
+            var midZoom = new ViewState(0f, 0f, 1.5f);
+            Press(_keyboard.equalsKey);
+            Press(_keyboard.minusKey);
+            reader.Read(true, Viewport1920x1080, 0.1f, out CameraInput inputZoomCancel);
+            ViewState stateZoomCancel = CameraRules.Step(in midZoom, in inputZoomCancel, in tunables);
+            Assert.That(stateZoomCancel, Is.EqualTo(midZoom));
+            Release(_keyboard.equalsKey);
+            Release(_keyboard.minusKey);
 
             // (b) Hold D and right button with still cursor, then release button, then release D.
             Set(_mouse.position, new Vector2(960f, 540f));
@@ -215,7 +250,8 @@ namespace Murim.Tests.Engine
             CameraInputReader reader,
             CameraTunables tunables,
             ViewState start,
-            ButtonControl button)
+            ButtonControl button,
+            float expectedCenterX)
         {
             Set(_mouse.position, new Vector2(500f, 540f));
             Press(button);
@@ -229,7 +265,7 @@ namespace Murim.Tests.Engine
             Release(button);
             reader.Read(true, Viewport1920x1080, 0.1f, out _);
 
-            Assert.That(state2.CenterX, Is.EqualTo(-240f).Within(0.001f));
+            Assert.That(state2.CenterX, Is.EqualTo(expectedCenterX).Within(0.001f));
             Assert.That(state2.CenterY, Is.EqualTo(0f).Within(0.001f));
         }
 

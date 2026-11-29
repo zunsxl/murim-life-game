@@ -1,0 +1,17 @@
+## Gate: Art Quality
+- Target: docs/specs/v0.2.0-technical.md
+- Decision: PASS (exit code 0)
+- Findings: Critical=0, High=0, Medium=0, Low=0
+
+AQ-1 PASS: Art delivery contract parsed; 17 contracted deliverables.
+AQ-2 PASS: Supplied file presence, naming, and path containment; 17 present, 0 issues.
+AQ-3 PASS: PNG validity, dimensions, bit depth, and channels; 17 checked, 0 errors.
+AQ-4 PASS: Pixel, alpha, sprite, and seamless texture contract rules; 17 checked, 0 errors/warnings.
+AQ-5 PASS: No 3D model files; 0 found.
+AQ-6 SKIP: No fonts supplied.
+AQ-7 SKIP: No Unity .meta files present, and --require-meta not set.
+AQ-8 PASS: Sourcing hygiene and ART_README coverage; 0 critical issues, 0 credit warnings.
+
+Command: python quality-gates/run_gates.py art-quality --spec docs/specs/v0.2.0-technical.md
+This is the deterministic raster/credit gate, not Unity integration or release acceptance.
+Independent raster-validation.json checks all 32 touching-edge joins; the gate alone is not evidence of those joins.

@@ -23,6 +23,7 @@ namespace Murim.View
             public float wheelZoomStep = float.NaN;
             public float keyZoomRatePerSec = float.NaN;
             public float keyPanViewHeightsPerSec = float.NaN;
+            public float perimeterMistMarginCu = float.NaN;
         }
 
         /// <summary>
@@ -47,6 +48,7 @@ namespace Murim.View
                     dto.wheelZoomStep,
                     dto.keyZoomRatePerSec,
                     dto.keyPanViewHeightsPerSec,
+                    dto.perimeterMistMarginCu,
                     out CameraTunables tunables,
                     out string validationReason))
             {
