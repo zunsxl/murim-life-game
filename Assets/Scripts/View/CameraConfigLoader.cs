@@ -31,59 +31,14 @@ namespace Murim.View
         /// </summary>
         public static CameraTunables Load(string dataDirectory)
         {
-            if (string.IsNullOrWhiteSpace(dataDirectory))
+            if (!TryReadConfigText(dataDirectory, out string jsonText, out string readReason))
             {
-                return WarnFallback("missing");
+                return WarnFallback(readReason);
             }
 
-            string filePath = Path.Combine(dataDirectory, ConfigFileName);
-            string jsonText;
-            try
+            if (!TryParseConfigDto(jsonText, out CameraConfigDto dto, out string parseReason))
             {
-                if (!File.Exists(filePath))
-                {
-                    return WarnFallback("missing");
-                }
-
-                var fileInfo = new FileInfo(filePath);
-                if (fileInfo.Length > MaxConfigBytes)
-                {
-                    return WarnFallback("too large");
-                }
-
-                jsonText = File.ReadAllText(filePath, Encoding.UTF8);
-            }
-            catch (IOException)
-            {
-                return WarnFallback("unreadable");
-            }
-            catch (UnauthorizedAccessException)
-            {
-                return WarnFallback("unreadable");
-            }
-            catch (SecurityException)
-            {
-                return WarnFallback("unreadable");
-            }
-
-            if (string.IsNullOrWhiteSpace(jsonText))
-            {
-                return WarnFallback("malformed");
-            }
-
-            CameraConfigDto dto;
-            try
-            {
-                dto = JsonUtility.FromJson<CameraConfigDto>(jsonText);
-            }
-            catch (ArgumentException)
-            {
-                return WarnFallback("malformed");
-            }
-
-            if (dto == null)
-            {
-                return WarnFallback("malformed");
+                return WarnFallback(parseReason);
             }
 
             if (!CameraTunables.TryCreate(
@@ -93,12 +48,89 @@ namespace Murim.View
                     dto.keyZoomRatePerSec,
                     dto.keyPanViewHeightsPerSec,
                     out CameraTunables tunables,
-                    out string reason))
+                    out string validationReason))
             {
-                return WarnFallback(reason);
+                return WarnFallback(validationReason);
             }
 
             return tunables;
+        }
+
+        private static bool TryReadConfigText(string dataDirectory, out string jsonText, out string reason)
+        {
+            jsonText = null;
+            reason = null;
+
+            if (string.IsNullOrWhiteSpace(dataDirectory))
+            {
+                reason = "missing";
+                return false;
+            }
+
+            string filePath = Path.Combine(dataDirectory, ConfigFileName);
+            try
+            {
+                if (!File.Exists(filePath))
+                {
+                    reason = "missing";
+                    return false;
+                }
+
+                var fileInfo = new FileInfo(filePath);
+                if (fileInfo.Length > MaxConfigBytes)
+                {
+                    reason = "too large";
+                    return false;
+                }
+
+                jsonText = File.ReadAllText(filePath, Encoding.UTF8);
+                return true;
+            }
+            catch (IOException)
+            {
+                reason = "unreadable";
+                return false;
+            }
+            catch (UnauthorizedAccessException)
+            {
+                reason = "unreadable";
+                return false;
+            }
+            catch (SecurityException)
+            {
+                reason = "unreadable";
+                return false;
+            }
+        }
+
+        private static bool TryParseConfigDto(string jsonText, out CameraConfigDto dto, out string reason)
+        {
+            dto = null;
+            reason = null;
+
+            if (string.IsNullOrWhiteSpace(jsonText))
+            {
+                reason = "malformed";
+                return false;
+            }
+
+            try
+            {
+                dto = JsonUtility.FromJson<CameraConfigDto>(jsonText);
+            }
+            catch (ArgumentException)
+            {
+                reason = "malformed";
+                return false;
+            }
+
+            if (dto == null)
+            {
+                reason = "malformed";
+                return false;
+            }
+
+            return true;
         }
 
         private static CameraTunables WarnFallback(string reason)
