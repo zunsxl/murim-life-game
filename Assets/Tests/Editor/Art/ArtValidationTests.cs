@@ -49,6 +49,7 @@ namespace Murim.Tests.Editor.Art
         [Test]
         public void T_ART_01_ValleyFolderContainsExactlyThe22SpecPngFilesAndMetas()
         {
+            // T-ART-01
             Assert.That(Directory.Exists(ValleyArtDirectory), Is.True, "Valley art directory is missing.");
             Assert.That(
                 Directory.GetDirectories(ValleyArtDirectory),
@@ -87,6 +88,7 @@ namespace Murim.Tests.Editor.Art
         [Test]
         public void T_ART_02_All22PngHeadersSizesAndTextureImporterSettingsMatchSpec()
         {
+            // T-ART-02
             for (int i = 0; i < ExpectedPngFiles.Length; i++)
             {
                 string fileName = ExpectedPngFiles[i];
@@ -135,6 +137,7 @@ namespace Murim.Tests.Editor.Art
         [Test]
         public void T_ART_03_PngPixelFormatsAndAlphaChannelsMatchSpec()
         {
+            // T-ART-03
             var failures = new List<string>();
             for (int i = 0; i < ExpectedPngFiles.Length; i++)
             {
