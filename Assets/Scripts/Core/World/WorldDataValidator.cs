@@ -468,6 +468,37 @@ namespace Murim.Core.World
             List<BarrierLoop> blockingLoops,
             List<string> violations)
         {
+            ValidateOccluderIdentityAndAnchor(in occ, in regionRect, regionIndex, occIndex, ids, violations);
+            ValidateCutout(occ.BaseCutout, region.AtlasWidthPx, region.AtlasHeightPx, regionIndex, occIndex, "BaseCutout", violations);
+            cutouts.Add(new CutoutEntry(occ.BaseCutout, occIndex, "BaseCutout"));
+
+            if (occ.HasCanopy)
+            {
+                ValidateCutout(occ.CanopyCutout, region.AtlasWidthPx, region.AtlasHeightPx, regionIndex, occIndex, "CanopyCutout", violations);
+                cutouts.Add(new CutoutEntry(occ.CanopyCutout, occIndex, "CanopyCutout"));
+            }
+
+            if (occ.Mode == OcclusionMode.Fade)
+            {
+                ValidateFadeOccluder(in occ, regionIndex, occIndex, violations);
+            }
+
+            if (occ.HasFootprint)
+            {
+                ValidateOccluderFootprint(in occ, regionIndex, occIndex, violations);
+            }
+
+            ValidateAnchorClearOfBarriers(in occ, regionIndex, occIndex, blockingLoops, violations);
+        }
+
+        private static void ValidateOccluderIdentityAndAnchor(
+            in OccluderDef occ,
+            in RectCu regionRect,
+            int regionIndex,
+            int occIndex,
+            HashSet<string> ids,
+            List<string> violations)
+        {
             if (string.IsNullOrWhiteSpace(occ.Id))
             {
                 violations.Add(string.Format(
@@ -516,80 +547,87 @@ namespace Murim.Core.World
                     occ.HasCanopy,
                     occ.Mode));
             }
+        }
 
-            ValidateCutout(occ.BaseCutout, region.AtlasWidthPx, region.AtlasHeightPx, regionIndex, occIndex, "BaseCutout", violations);
-            cutouts.Add(new CutoutEntry(occ.BaseCutout, occIndex, "BaseCutout"));
-
-            if (occ.HasCanopy)
+        private static void ValidateFadeOccluder(
+            in OccluderDef occ,
+            int regionIndex,
+            int occIndex,
+            List<string> violations)
+        {
+            if (occ.CanopyCutout.WidthPx / WorldScale.PixelsPerCu > MaxCanopyWidthCu)
             {
-                ValidateCutout(occ.CanopyCutout, region.AtlasWidthPx, region.AtlasHeightPx, regionIndex, occIndex, "CanopyCutout", violations);
-                cutouts.Add(new CutoutEntry(occ.CanopyCutout, occIndex, "CanopyCutout"));
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] canopy width exceeds {2} cu",
+                    regionIndex,
+                    occIndex,
+                    MaxCanopyWidthCu));
             }
 
-            if (occ.Mode == OcclusionMode.Fade)
+            if (occ.FadeRect.IsEmpty)
             {
-                if (occ.CanopyCutout.WidthPx / WorldScale.PixelsPerCu > MaxCanopyWidthCu)
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] canopy width exceeds {2} cu",
-                        regionIndex,
-                        occIndex,
-                        MaxCanopyWidthCu));
-                }
-
-                if (occ.FadeRect.IsEmpty)
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] FadeRect is empty",
-                        regionIndex,
-                        occIndex));
-                }
-
-                RectCu fadeRect = occ.FadeRect;
-                if (occ.HasCanopy && !occ.CanopyCutout.WorldRect.Contains(in fadeRect))
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] FadeRect lies outside CanopyCutout.WorldRect",
-                        regionIndex,
-                        occIndex));
-                }
-
-                if (occ.FadeRect.MaxY <= occ.AnchorY)
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] FadeRect.MaxY must exceed AnchorY",
-                        regionIndex,
-                        occIndex));
-                }
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] FadeRect is empty",
+                    regionIndex,
+                    occIndex));
             }
 
-            if (occ.HasFootprint)
+            RectCu fadeRect = occ.FadeRect;
+            if (occ.HasCanopy && !occ.CanopyCutout.WorldRect.Contains(in fadeRect))
             {
-                if (occ.Footprint.Radius <= 0f)
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] Footprint.Radius must be > 0",
-                        regionIndex,
-                        occIndex));
-                }
-
-                RectCu baseExpanded = occ.BaseCutout.WorldRect.Expand(OccluderFootprintMarginCu);
-                if (!baseExpanded.Contains(occ.Footprint.Ax, occ.Footprint.Ay)
-                    || !baseExpanded.Contains(occ.Footprint.Bx, occ.Footprint.By))
-                {
-                    violations.Add(string.Format(
-                        CultureInfo.InvariantCulture,
-                        "region {0} occluder[{1}] Footprint outside BaseCutout.WorldRect expanded by 8 cu",
-                        regionIndex,
-                        occIndex));
-                }
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] FadeRect lies outside CanopyCutout.WorldRect",
+                    regionIndex,
+                    occIndex));
             }
 
+            if (occ.FadeRect.MaxY <= occ.AnchorY)
+            {
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] FadeRect.MaxY must exceed AnchorY",
+                    regionIndex,
+                    occIndex));
+            }
+        }
+
+        private static void ValidateOccluderFootprint(
+            in OccluderDef occ,
+            int regionIndex,
+            int occIndex,
+            List<string> violations)
+        {
+            if (occ.Footprint.Radius <= 0f)
+            {
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] Footprint.Radius must be > 0",
+                    regionIndex,
+                    occIndex));
+            }
+
+            RectCu baseExpanded = occ.BaseCutout.WorldRect.Expand(OccluderFootprintMarginCu);
+            if (!baseExpanded.Contains(occ.Footprint.Ax, occ.Footprint.Ay)
+                || !baseExpanded.Contains(occ.Footprint.Bx, occ.Footprint.By))
+            {
+                violations.Add(string.Format(
+                    CultureInfo.InvariantCulture,
+                    "region {0} occluder[{1}] Footprint outside BaseCutout.WorldRect expanded by 8 cu",
+                    regionIndex,
+                    occIndex));
+            }
+        }
+
+        private static void ValidateAnchorClearOfBarriers(
+            in OccluderDef occ,
+            int regionIndex,
+            int occIndex,
+            List<BarrierLoop> blockingLoops,
+            List<string> violations)
+        {
             for (int b = 0; b < blockingLoops.Count; b++)
             {
                 if (BarrierLoop.IsPointStrictlyInside(blockingLoops[b].Xy, occ.AnchorX, occ.AnchorY))

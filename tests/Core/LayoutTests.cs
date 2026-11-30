@@ -137,62 +137,75 @@ namespace Murim.Core.Tests
             for (int i = 0; i < region.Probes.Length; i++)
             {
                 MovementProbe probe = region.Probes[i];
-                Assert.That(
-                    collision.FindFreePoint(probe.Ax, probe.Ay, radius, out float x, out float y),
-                    Is.True,
-                    $"Probe {probe.Label} start has no free point");
-
                 if (probe.ExpectPass)
                 {
                     passCount++;
-                    bool arrived = false;
-                    for (int step = 0; step < MaxPassProbeSteps; step++)
-                    {
-                        float distToGoal = Distance(x, y, probe.Bx, probe.By);
-                        if (distToGoal <= ProbeArrivalToleranceCu)
-                        {
-                            arrived = true;
-                            break;
-                        }
-
-                        float stepLen = distToGoal < ProbeStepCu ? distToGoal : ProbeStepCu;
-                        float dx = (probe.Bx - x) / distToGoal * stepLen;
-                        float dy = (probe.By - y) / distToGoal * stepLen;
-                        collision.MoveAndSlide(x, y, dx, dy, radius, out x, out y);
-
-                        if (Distance(x, y, probe.Bx, probe.By) <= ProbeArrivalToleranceCu)
-                        {
-                            arrived = true;
-                            break;
-                        }
-                    }
-
-                    Assert.That(arrived, Is.True, $"Pass probe '{probe.Label}' did not reach ({probe.Bx}, {probe.By}); stopped at ({x}, {y})");
                 }
                 else
                 {
                     blockedCount++;
-                    float totalDist = Distance(probe.Ax, probe.Ay, probe.Bx, probe.By);
-                    Assert.That(totalDist, Is.GreaterThan(0.01f), $"Blocked probe '{probe.Label}' has zero span");
-
-                    float dirX = (probe.Bx - probe.Ax) / totalDist;
-                    float dirY = (probe.By - probe.Ay) / totalDist;
-                    int steps = (int)MathF.Ceiling(1.5f * totalDist / ProbeStepCu);
-
-                    for (int step = 0; step < steps; step++)
-                    {
-                        collision.MoveAndSlide(x, y, dirX * ProbeStepCu, dirY * ProbeStepCu, radius, out x, out y);
-                        float distToB = Distance(x, y, probe.Bx, probe.By);
-                        Assert.That(
-                            distToB,
-                            Is.GreaterThanOrEqualTo(ProbeArrivalToleranceCu),
-                            $"Blocked probe '{probe.Label}' came within {distToB} cu of blocked target");
-                    }
                 }
+
+                VerifyProbe(collision, in probe, region.RegionIndex);
             }
 
             Assert.That(passCount, Is.GreaterThanOrEqualTo(2));
             Assert.That(blockedCount, Is.GreaterThanOrEqualTo(2));
+        }
+
+        private static void VerifyProbe(CollisionWorld collision, in MovementProbe probe, int regionIndex)
+        {
+            const float radius = WorldScale.FigureRadiusCu;
+            Assert.That(
+                collision.FindFreePoint(probe.Ax, probe.Ay, radius, out float x, out float y),
+                Is.True,
+                $"REGION_00{regionIndex} probe '{probe.Label}' start ({probe.Ax}, {probe.Ay}) has no free point");
+
+            if (probe.ExpectPass)
+            {
+                bool arrived = false;
+                for (int step = 0; step < MaxPassProbeSteps; step++)
+                {
+                    float distToGoal = Distance(x, y, probe.Bx, probe.By);
+                    if (distToGoal <= ProbeArrivalToleranceCu)
+                    {
+                        arrived = true;
+                        break;
+                    }
+
+                    float stepLen = distToGoal < ProbeStepCu ? distToGoal : ProbeStepCu;
+                    float dx = (probe.Bx - x) / distToGoal * stepLen;
+                    float dy = (probe.By - y) / distToGoal * stepLen;
+                    collision.MoveAndSlide(x, y, dx, dy, radius, out x, out y);
+
+                    if (Distance(x, y, probe.Bx, probe.By) <= ProbeArrivalToleranceCu)
+                    {
+                        arrived = true;
+                        break;
+                    }
+                }
+
+                Assert.That(arrived, Is.True, $"REGION_00{regionIndex} pass probe '{probe.Label}' did not reach ({probe.Bx}, {probe.By}); stopped at ({x}, {y})");
+            }
+            else
+            {
+                float totalDist = Distance(probe.Ax, probe.Ay, probe.Bx, probe.By);
+                Assert.That(totalDist, Is.GreaterThan(0.01f), $"REGION_00{regionIndex} blocked probe '{probe.Label}' has zero span");
+
+                float dirX = (probe.Bx - probe.Ax) / totalDist;
+                float dirY = (probe.By - probe.Ay) / totalDist;
+                int steps = (int)MathF.Ceiling(1.5f * totalDist / ProbeStepCu);
+
+                for (int step = 0; step < steps; step++)
+                {
+                    collision.MoveAndSlide(x, y, dirX * ProbeStepCu, dirY * ProbeStepCu, radius, out x, out y);
+                    float distToB = Distance(x, y, probe.Bx, probe.By);
+                    Assert.That(
+                        distToB,
+                        Is.GreaterThanOrEqualTo(ProbeArrivalToleranceCu),
+                        $"REGION_00{regionIndex} blocked probe '{probe.Label}' came within {distToB} cu of blocked target");
+                }
+            }
         }
 
         private static bool TryFindOccluder(RegionData region, string id, out OccluderDef found)
