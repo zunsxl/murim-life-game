@@ -157,7 +157,7 @@ namespace Murim.Core.Tests
             Assert.That(py, Is.GreaterThan(0f));
 
             // Example 4: world edge clamp.
-            var emptyCol = new CollisionWorld(WorldData.Shipped);
+            var emptyCol = new CollisionWorld(new WorldData(CloneShippedRegions()));
             emptyCol.MoveAndSlide(2870f, 0f, 30f, 0f, r, out float x4, out float y4);
             Assert.That(x4, Is.EqualTo(2873f));
             Assert.That(y4, Is.EqualTo(0f));
@@ -306,7 +306,7 @@ namespace Murim.Core.Tests
             Assert.That(order.FigureOrder(0f), Is.EqualTo(8010));
             Assert.That(order.FigureOrder(-60f), Is.EqualTo(8014));
 
-            var emptyOrder = new DepthOrder(WorldData.Shipped);
+            var emptyOrder = new DepthOrder(new WorldData(CloneShippedRegions()));
             Assert.That(emptyOrder.Count, Is.EqualTo(0));
             Assert.That(emptyOrder.FigureOrder(0f), Is.EqualTo(7998));
             Assert.That(emptyOrder.IndexOf(0, 0), Is.EqualTo(-1));
@@ -457,7 +457,6 @@ namespace Murim.Core.Tests
 
                 RegionData region = WorldData.Shipped.Regions[i];
                 Assert.That(region.RegionIndex, Is.EqualTo(i));
-                Assert.That(region.Derived, Is.False);
                 Assert.That(region.GroundResource, Is.EqualTo("ground_region_00" + i.ToString(CultureInfo.InvariantCulture)));
                 Assert.That(region.OccluderAtlasResource, Is.EqualTo("occluders_region_00" + i.ToString(CultureInfo.InvariantCulture)));
             }
@@ -845,7 +844,18 @@ namespace Murim.Core.Tests
             var copy = new RegionData[WorldData.RegionCount];
             for (int i = 0; i < WorldData.RegionCount; i++)
             {
-                copy[i] = WorldData.Shipped.Regions[i];
+                string suffix = "00" + i.ToString(CultureInfo.InvariantCulture);
+                copy[i] = new RegionData(
+                    i,
+                    false,
+                    "ground_region_" + suffix,
+                    "occluders_region_" + suffix,
+                    0,
+                    0,
+                    Array.Empty<OccluderDef>(),
+                    Array.Empty<Capsule>(),
+                    Array.Empty<BarrierLoop>(),
+                    Array.Empty<MovementProbe>());
             }
 
             return copy;
