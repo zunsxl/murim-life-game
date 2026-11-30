@@ -1,0 +1,137 @@
+{
+  "totalContractRuntimePngs": 26,
+  "deliveredM1PackagePngs": 12,
+  "pendingRuntimePngs": 14,
+  "assets": [
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_000.png",
+      "status": "Delivered M1 candidate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_001.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_002.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_003.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_004.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_005.png",
+      "status": "Delivered M1 candidate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_006.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_007.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-019",
+      "file": "Assets/Resources/Art/Ground/ground_region_008.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_000.png",
+      "status": "Delivered M1 candidate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_001.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_002.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_003.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_004.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_005.png",
+      "status": "Delivered M1 candidate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_006.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_007.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-020",
+      "file": "Assets/Resources/Art/Occluders/occluders_region_008.png",
+      "status": "Pending PT-10 gate"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_north.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_east.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_south.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_west.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_nw.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_ne.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_se.png",
+      "status": "Reused unchanged"
+    },
+    {
+      "artId": "ART-018",
+      "file": "Assets/Resources/Art/World/art018_mist_sw.png",
+      "status": "Reused unchanged"
+    }
+  ]
+}

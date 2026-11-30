@@ -1,0 +1,157 @@
+{
+  "canvasDimensions": [
+    18432,
+    10368
+  ],
+  "allNineRegionalCropsMatchCanvas": true,
+  "foundationJoins": [
+    {
+      "a": 8,
+      "b": 1,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 2.3529128086419755
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 3.540605709876543
+    },
+    {
+      "a": 7,
+      "b": 0,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 2.7135416666666665
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 3.3079668209876543
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 2.6409143518518516
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 3.458429783950617
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 3.37109375
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 3.485134548611111
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.6813151041666665
+    },
+    {
+      "a": 7,
+      "b": 6,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.5879991319444446
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 3.02783203125
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.615017361111111
+    }
+  ],
+  "allFoundationJoinsWithin16": true,
+  "m1AuthoringJoins": [
+    {
+      "a": 8,
+      "b": 1,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 2.3529128086419755
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 3.540605709876543
+    },
+    {
+      "a": 7,
+      "b": 0,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 17.164255401234566
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 24.380787037037038
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 12.87644675925926
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "axis": "east-west",
+      "meanAbsoluteChannelDifference": 13.502121913580247
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 3.37109375
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 20.33648003472222
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.6813151041666665
+    },
+    {
+      "a": 7,
+      "b": 6,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.5879991319444446
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 5.674153645833333
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "axis": "north-south",
+      "meanAbsoluteChannelDifference": 2.615017361111111
+    }
+  ],
+  "note": "Only 000/005 are exported runtime regions. M1-to-outer authoring joins still contain pre-extraction neighboring objects; final cross-region ownership and scale are reviewed when those regions are derived."
+}

@@ -1,0 +1,76 @@
+v0.3.0 M1 ART HANDOFF — production candidate, pending Unity integration and PT-10
+
+Contract: https://github.com/zunsxl/murim-life-game/pull/13
+Contract baseline: 1fd3f63f52094c7b2f985d4fea2e1bb2f30128d7
+
+Delivered runtime art
+  ART-019: ground_region_000.png and ground_region_005.png, RGB8, 6144 x 3456.
+  ART-020: occluders_region_000.png and occluders_region_005.png, RGBA8, 4096 x 2048.
+  Region 000 has 14 occluders / 23 cutouts. Region 005 has 7 occluders / 12 cutouts.
+  Combined: 14 Fade objects with persistent bases and separate canopies; 7 Solid objects.
+  ART-018: all eight existing mist PNGs remain byte-for-byte unchanged.
+
+Registration and source
+  Both required extraction manifests accompany the atlases in this directory.
+  All master coordinates use the contract's 18432 x 10368 top-left canvas.
+  Atlas Y uses the contract's bottom-left convention. Positions are not manually retuned.
+  The hero pine anchor is (-35.9375, -4.0625) cu; painted height is 129.375 cu.
+  Four rear-grove Fade units have anchors within the specified rear-bamboo landmark box.
+  Bamboo split boundaries follow narrow alpha gaps between culm groups.
+
+  The authoring canvas is supplied as registered regional master crops, with a canvas
+  manifest. M1 crops are recomposed from their clean ground stratum and registered
+  occluder layers. The seven outer source paintings remain pre-extraction authoring
+  material: their final scale calibration, underpainting, occluder segmentation, and
+  runtime derivatives follow the M1 gate. Do not import these source paintings into
+  Assets or substitute them for missing runtime plates.
+
+  Built-in ImageGen authored the paintings, cutouts, hidden terrain, and seam repairs.
+  The full landscape detail pass uses 144 overlapping crops, typically generated near
+  1672 x 941 and normalized to 1728 x 972 around a 1536 x 864 core. This is a detailed
+  multi-crop source pass, not a single low-resolution image enlarged to the final canvas.
+  Deterministic processing registers the source paintings, calibrates object scale,
+  separates woody bases from foliage, packs cutouts, and losslessly encodes PNGs.
+  Source prompts and processing provenance are recorded separately. Native generated
+  source images and the monolithic source canvas are included in the local source package.
+
+  The southern ground edge uses generated transition paintings and a 128-pixel color
+  correction approaching the existing mist edge. The correction affects only new ground;
+  the reused mist files are not edited. southern-mist-join.png is an offline review image.
+
+Offline validation
+  m1-asset-validation.json records 274 checks, all passing at delivery.
+  Checks cover RGB/RGBA type, dimensions, static non-interlaced sRGB PNG encoding, the
+  48 MiB cap, exact source-layer pixels in atlases, cutout bounds/alignment, transparent
+  padding, inter-rect gaps, opaque interiors, anchor contact, canopy width and FadeRect
+  coverage, region ownership, rear-grove anchor count, ford sample luminance, the M1
+  shared ground edge, and unchanged mist Git blob hashes.
+  Shared 000-south / 005-north mean absolute channel difference: 5.6742 (limit 16).
+  Ford luminance locations are artwork samples for the implementer, not executed walk
+  probes or collision results. See the report for the precise sample coordinates/ratios.
+
+Required next step and completion boundary
+  ARCH-005 must integrate these candidates, derive Region000/Region005 metadata and
+  collision/probes, and run the actual Core/Unity art suites and self-contained PT-10.
+  No Unity import, walking, depth-sorting, camera, build, or playtest result is claimed here.
+  Review full and 35%-canopy previews, native texture detail, human scale, grounding,
+  hidden terrain, collision alignment, the shared seam, and the southern mist join.
+  The owner's earlier composition/production authorization is not PT-10 approval of
+  these newly generated assets. The remaining 14 runtime PNGs and seven extraction
+  manifests are still required after that gate. The complete 26-file contract is open.
+
+Repository integration notes
+  No game code, gameplay data, Unity metadata, project settings, or ART-018 files changed.
+  Existing legacy ART-009 through ART-017 resources remain until the implementer's
+  specified retirement/migration work. The 12-file parity check in the offline report
+  describes the delivered M1 package, not the unmodified legacy repository resource tree.
+  Technical Writer impact: record the four new production candidates and source credits
+  in Assets/Art/ART_README.md; that general documentation is outside the Designer role.
+
+Canvas verification
+  All nine archived regional source crops exactly match the assembled 18432 x 10368
+  authoring canvas. All twelve joins in the continuous detail foundation are within
+  the 16-channel-difference limit. See master-validation.json for measurements.
+  3 M1-to-outer authoring joins exceed that limit after M1 layer revisions;
+  these are pre-extraction source boundaries, not additional delivered runtime joins.
+  Their neighboring source layers and scale still require reconciliation at full rollout.

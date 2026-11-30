@@ -1,0 +1,189 @@
+{
+  "regionIndex": 5,
+  "atlasWidthPx": 4096,
+  "atlasHeightPx": 2048,
+  "occluders": [
+    {
+      "id": "region005_pine_meadow",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        11104,
+        8492
+      ],
+      "base": {
+        "atlasX": 2132,
+        "atlasY": 1524,
+        "widthPx": 596,
+        "heightPx": 524,
+        "masterX0": 10792,
+        "masterY0": 7976
+      },
+      "canopy": {
+        "atlasX": 1584,
+        "atlasY": 1040,
+        "widthPx": 888,
+        "heightPx": 416,
+        "masterX0": 10668,
+        "masterY0": 7888
+      },
+      "fadeRectMasterPx": [
+        10674,
+        7896,
+        11550,
+        8298
+      ]
+    },
+    {
+      "id": "region005_pine_southwest",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        7344,
+        10048
+      ],
+      "base": {
+        "atlasX": 2732,
+        "atlasY": 1612,
+        "widthPx": 676,
+        "heightPx": 436,
+        "masterX0": 6968,
+        "masterY0": 9620
+      },
+      "canopy": {
+        "atlasX": 856,
+        "atlasY": 672,
+        "widthPx": 1020,
+        "heightPx": 356,
+        "masterX0": 6832,
+        "masterY0": 9528
+      },
+      "fadeRectMasterPx": [
+        6838,
+        9536,
+        7844,
+        9863
+      ]
+    },
+    {
+      "id": "region005_pine_southeast",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        10664,
+        9760
+      ],
+      "base": {
+        "atlasX": 1584,
+        "atlasY": 1520,
+        "widthPx": 544,
+        "heightPx": 528,
+        "masterX0": 10416,
+        "masterY0": 9240
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 628,
+        "widthPx": 852,
+        "heightPx": 400,
+        "masterX0": 10256,
+        "masterY0": 9176
+      },
+      "fadeRectMasterPx": [
+        10263,
+        9183,
+        11103,
+        9571
+      ]
+    },
+    {
+      "id": "region005_flower_south",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        9784,
+        10288
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 1460,
+        "widthPx": 792,
+        "heightPx": 588,
+        "masterX0": 9388,
+        "masterY0": 9708
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1032,
+        "widthPx": 792,
+        "heightPx": 424,
+        "masterX0": 9388,
+        "masterY0": 9668
+      },
+      "fadeRectMasterPx": [
+        9393,
+        9673,
+        10175,
+        10088
+      ]
+    },
+    {
+      "id": "region005_flower_east",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12024,
+        8864
+      ],
+      "base": {
+        "atlasX": 796,
+        "atlasY": 1468,
+        "widthPx": 784,
+        "heightPx": 580,
+        "masterX0": 11632,
+        "masterY0": 8296
+      },
+      "canopy": {
+        "atlasX": 796,
+        "atlasY": 1036,
+        "widthPx": 784,
+        "heightPx": 420,
+        "masterX0": 11632,
+        "masterY0": 8256
+      },
+      "fadeRectMasterPx": [
+        11638,
+        8261,
+        12410,
+        8669
+      ]
+    },
+    {
+      "id": "region005_crag_meadow",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        10224,
+        9064
+      ],
+      "base": {
+        "atlasX": 2476,
+        "atlasY": 1048,
+        "widthPx": 1088,
+        "heightPx": 408,
+        "masterX0": 9680,
+        "masterY0": 8712
+      }
+    },
+    {
+      "id": "region005_fern_east",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        11824,
+        8976
+      ],
+      "base": {
+        "atlasX": 1880,
+        "atlasY": 908,
+        "widthPx": 160,
+        "heightPx": 120,
+        "masterX0": 11744,
+        "masterY0": 8864
+      }
+    }
+  ]
+}

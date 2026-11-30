@@ -1,0 +1,147 @@
+{
+  "canvasWidthPx": 18432,
+  "canvasHeightPx": 10368,
+  "pixelsPerWorldCu": 3.2,
+  "coordinateOrigin": "top-left",
+  "layout": [
+    [
+      8,
+      1,
+      2
+    ],
+    [
+      7,
+      0,
+      3
+    ],
+    [
+      6,
+      5,
+      4
+    ]
+  ],
+  "status": "M1 authoring candidate; seven outer source regions await layered extraction and final scale review",
+  "runtimeRegionsDelivered": [
+    0,
+    5
+  ],
+  "runtimeRegionsPendingPT10": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "tiles": [
+    {
+      "regionIndex": 8,
+      "file": "region_008_master.png",
+      "masterX0": 0,
+      "masterY0": 0,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "e563076561d6b0235a8c515b72e9a86fbb1a592de4aed6dd14553263453c4267",
+      "sha256": "87352661366d87eb2dfcd23f1953b880577cae687313e26b5ebde304f36ce24a",
+      "bytes": 31475577
+    },
+    {
+      "regionIndex": 1,
+      "file": "region_001_master.png",
+      "masterX0": 6144,
+      "masterY0": 0,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "78b9d6b0b6311741223693e3e94d5d0120da895ee04cff5a5caeda773537ec18",
+      "sha256": "00db0674cc03ddd27e3880f65d71c8438b38f4569c8e7c9e1e61b4ae46751812",
+      "bytes": 31314456
+    },
+    {
+      "regionIndex": 2,
+      "file": "region_002_master.png",
+      "masterX0": 12288,
+      "masterY0": 0,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "bdd07361fdae7b904818b441c555d07f6f2807921e685e1d1bfc884348bb6314",
+      "sha256": "f69746822b2f3cd03a259377fe1ad456472761e75dbed73d0c6bb5410c14f1c0",
+      "bytes": 32340023
+    },
+    {
+      "regionIndex": 7,
+      "file": "region_007_master.png",
+      "masterX0": 0,
+      "masterY0": 3456,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "57c73752b9d2df3c0af3d9e41f74be2a85894031eeb810c29668b2f0568a8b07",
+      "sha256": "c3554b466591100aed83e19046b324778b92240d1db48aadbd3760543498146d",
+      "bytes": 31963640
+    },
+    {
+      "regionIndex": 0,
+      "file": "region_000_master.png",
+      "masterX0": 6144,
+      "masterY0": 3456,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "M1 layered candidate",
+      "pixelHash": "c22b70f756741ec2e3902074728634f3fdf8924c77db6cb2c057105b2f2d837c",
+      "sha256": "f9b60101a56f225ddfe76d39a9a190c733c8a901d862cf806fd09336475c7acb",
+      "bytes": 32325520
+    },
+    {
+      "regionIndex": 3,
+      "file": "region_003_master.png",
+      "masterX0": 12288,
+      "masterY0": 3456,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "4895605c3534b9d32836196557c147323fd773daed40124cc62163d86f9fd309",
+      "sha256": "f5d0663bad06963d6ab8b57dc69cf6c23135c191b8ae3e3dd2078059339230a5",
+      "bytes": 31067777
+    },
+    {
+      "regionIndex": 6,
+      "file": "region_006_master.png",
+      "masterX0": 0,
+      "masterY0": 6912,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "48ac813fe002f092715e14060927b2e261e22b4f3affebe70272effc721bc040",
+      "sha256": "abcec254272fb0428708c7875164a6d12667ebe9fc973984d9929bbddd58d547",
+      "bytes": 30949252
+    },
+    {
+      "regionIndex": 5,
+      "file": "region_005_master.png",
+      "masterX0": 6144,
+      "masterY0": 6912,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "M1 layered candidate",
+      "pixelHash": "107d6fa3891af6e2ebe913550a02eb0fb6ccac54274c17376ab8be3050f44f1c",
+      "sha256": "ba81c6a1f5ded58a9caf5fd7f71ba93cd3066a1ff9c54e291715e82ea9b1f25a",
+      "bytes": 30394716
+    },
+    {
+      "regionIndex": 4,
+      "file": "region_004_master.png",
+      "masterX0": 12288,
+      "masterY0": 6912,
+      "widthPx": 6144,
+      "heightPx": 3456,
+      "state": "Pre-extraction source",
+      "pixelHash": "c5d6cac32ca8b17b64759558feb98a57e692957862c4229fef96f175c61f7c13",
+      "sha256": "621668349f15b143e163530c6a8ff72e5ec006c8e9605eac87984ae565bc1f8b",
+      "bytes": 30282556
+    }
+  ]
+}
