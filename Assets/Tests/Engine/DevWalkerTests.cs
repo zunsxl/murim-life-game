@@ -9,6 +9,7 @@ using Murim.View.Dev;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
@@ -281,50 +282,50 @@ namespace Murim.Tests.Engine
             Assert.That(prevB, Is.EqualTo(1f));
 
             // Walk east into the overlap zone [-20, 20] (at x = 0, [fx-8, fx+8] = [-8, 8] is inside both).
-            Press(_keyboard.dKey);
+            SetKeys(Key.D);
             float deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 0f && Time.realtimeSinceStartup < deadline)
             {
+                float frameDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
                 yield return null;
-                float clampedDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
-                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, clampedDt);
+                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, frameDt);
             }
 
-            Release(_keyboard.dKey);
+            SetKeys();
             Assert.That(walker.X, Is.GreaterThanOrEqualTo(0f));
 
             // Settle at overlap center until both canopies reach 0.35.
             deadline = Time.realtimeSinceStartup + 5f;
             while ((prevA > 0.3505f || prevB > 0.3505f) && Time.realtimeSinceStartup < deadline)
             {
+                float frameDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
                 yield return null;
-                float clampedDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
-                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, clampedDt);
+                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, frameDt);
             }
 
             Assert.That(canopyA.color.a, Is.EqualTo(0.35f).Within(0.001f));
             Assert.That(canopyB.color.a, Is.EqualTo(0.35f).Within(0.001f));
 
             // Walk east out past x = 55 ([fx-8, fx+8] = [47, 63] > 40, clear of both).
-            Press(_keyboard.dKey);
+            SetKeys(Key.D);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 55f && Time.realtimeSinceStartup < deadline)
             {
+                float frameDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
                 yield return null;
-                float clampedDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
-                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, clampedDt);
+                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, frameDt);
             }
 
-            Release(_keyboard.dKey);
+            SetKeys();
             Assert.That(walker.X, Is.GreaterThanOrEqualTo(55f));
 
             // Wait until both canopies ease back to exact 1.0.
             deadline = Time.realtimeSinceStartup + 5f;
             while ((prevA < 0.9995f || prevB < 0.9995f) && Time.realtimeSinceStartup < deadline)
             {
+                float frameDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
                 yield return null;
-                float clampedDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
-                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, clampedDt);
+                SampleFadeStep(canopyA, canopyB, canopyFar, baseA, baseB, baseFar, ref prevA, ref prevB, maxRate, frameDt);
             }
 
             Assert.That(canopyA.color.a, Is.EqualTo(1f));
@@ -394,14 +395,14 @@ namespace Murim.Tests.Engine
             float startX = walker.X;
             float elapsedDt = 0f;
             float deadline = Time.realtimeSinceStartup + 5f;
-            Press(_keyboard.dKey);
+            SetKeys(Key.D);
             while (elapsedDt < 0.15f && walker.X < 25f && Time.realtimeSinceStartup < deadline)
             {
-                yield return null;
                 elapsedDt += Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
+                yield return null;
             }
 
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(elapsedDt, Is.GreaterThan(0f));
             Assert.That(walker.X - startX, Is.EqualTo(80f * elapsedDt).Within(0.15f));
@@ -411,21 +412,19 @@ namespace Murim.Tests.Engine
             // Opposing keys A + D cancel to zero movement.
             float xBeforeCancel = walker.X;
             float yBeforeCancel = walker.Y;
-            Press(_keyboard.aKey);
-            Press(_keyboard.dKey);
+            SetKeys(Key.A, Key.D);
             for (int f = 0; f < 5; f++)
             {
                 yield return null;
             }
 
-            Release(_keyboard.aKey);
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(walker.X, Is.EqualTo(xBeforeCancel).Within(0.0001f));
             Assert.That(walker.Y, Is.EqualTo(yBeforeCancel).Within(0.0001f));
 
             // Walk east into boulder (60, 0) r 20, then hold D + W to slide around it without penetrating.
-            Press(_keyboard.dKey);
+            SetKeys(Key.D);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 32.9f && Time.realtimeSinceStartup < deadline)
             {
@@ -444,7 +443,7 @@ namespace Murim.Tests.Engine
 
             Assert.That(walker.X, Is.LessThanOrEqualTo(33.01f));
 
-            Press(_keyboard.wKey);
+            SetKeys(Key.D, Key.W);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 85f && Time.realtimeSinceStartup < deadline)
             {
@@ -453,8 +452,7 @@ namespace Murim.Tests.Engine
                 Assert.That(dist, Is.GreaterThanOrEqualTo(26.99f));
             }
 
-            Release(_keyboard.wKey);
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(walker.X, Is.GreaterThan(60f));
             Assert.That(walker.Y, Is.GreaterThan(0f));
@@ -462,7 +460,7 @@ namespace Murim.Tests.Engine
             // Walk east into deep shoreline [150, 350] x [-120, 120] and slide along shore with D + W without penetrating.
             walker.SpawnAt(130f, 0f);
             yield return null;
-            Press(_keyboard.dKey);
+            SetKeys(Key.D);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 142.9f && Time.realtimeSinceStartup < deadline)
             {
@@ -471,7 +469,7 @@ namespace Murim.Tests.Engine
             }
 
             Assert.That(walker.X, Is.LessThanOrEqualTo(150f));
-            Press(_keyboard.wKey);
+            SetKeys(Key.D, Key.W);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.Y < 80f && Time.realtimeSinceStartup < deadline)
             {
@@ -479,8 +477,7 @@ namespace Murim.Tests.Engine
                 Assert.That(collisionWorld.IsInsideLoop(walker.X, walker.Y), Is.False);
             }
 
-            Release(_keyboard.wKey);
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(walker.Y, Is.GreaterThan(40f));
 
@@ -489,17 +486,15 @@ namespace Murim.Tests.Engine
             yield return null;
             float sprintStartX = walker.X;
             float sprintDt = 0f;
-            Press(_keyboard.dKey);
-            Press(_keyboard.leftShiftKey);
+            SetKeys(Key.D, Key.LeftShift);
             deadline = Time.realtimeSinceStartup + 5f;
             while (sprintDt < 0.25f && walker.X < -100f && Time.realtimeSinceStartup < deadline)
             {
-                yield return null;
                 sprintDt += Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
+                yield return null;
             }
 
-            Release(_keyboard.leftShiftKey);
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(sprintDt, Is.GreaterThan(0f));
             Assert.That(walker.X - sprintStartX, Is.EqualTo(320f * sprintDt).Within(0.25f));
@@ -507,8 +502,7 @@ namespace Murim.Tests.Engine
             // Walk to East world edge: clamps at 2880 - 7 = 2873 while camera stays within perimeter bounds.
             walker.SpawnAt(2820f, 0f);
             yield return null;
-            Press(_keyboard.dKey);
-            Press(_keyboard.leftShiftKey);
+            SetKeys(Key.D, Key.LeftShift);
             deadline = Time.realtimeSinceStartup + 5f;
             while (walker.X < 2872.9f && Time.realtimeSinceStartup < deadline)
             {
@@ -520,8 +514,7 @@ namespace Murim.Tests.Engine
                 yield return null;
             }
 
-            Release(_keyboard.leftShiftKey);
-            Release(_keyboard.dKey);
+            SetKeys();
             yield return null;
             Assert.That(walker.X, Is.EqualTo(2880f - WorldScale.FigureRadiusCu).Within(0.01f));
             WorldBounds.ComputeMaxCenterOffset(
@@ -717,11 +710,17 @@ namespace Murim.Tests.Engine
             Assert.That(emptyMesh.vertexCount, Is.EqualTo(0));
         }
 
+        private void SetKeys(params Key[] keys)
+        {
+            InputSystem.QueueStateEvent(_keyboard, new KeyboardState(keys));
+            InputSystem.Update();
+        }
+
         private IEnumerator PressAndReleaseKey(UnityEngine.InputSystem.Controls.KeyControl key)
         {
-            Press(key);
+            SetKeys(key.keyCode);
             yield return null;
-            Release(key);
+            SetKeys();
             yield return null;
         }
 
