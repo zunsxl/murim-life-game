@@ -57,6 +57,13 @@ namespace Murim.View
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             Dev.DevCapture devCapture = gameObject.AddComponent<Dev.DevCapture>();
             devCapture.Initialize(MainCamera, CameraRig);
+
+            var collisionWorld = new CollisionWorld(WorldData);
+            Dev.DevWalker devWalker = gameObject.AddComponent<Dev.DevWalker>();
+            devWalker.Initialize(collisionWorld, BuiltWorld.DepthOrder, CanopyFader, CameraRig);
+
+            Dev.DevCollisionOverlay devCollisionOverlay = gameObject.AddComponent<Dev.DevCollisionOverlay>();
+            devCollisionOverlay.Initialize(WorldData);
 #endif
         }
 
