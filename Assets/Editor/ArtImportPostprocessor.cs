@@ -6,19 +6,66 @@ using UnityEngine;
 namespace Murim.Editor
 {
     /// <summary>
-    /// Enforces the v0.2.0 World sprite import contract (§4.1) for all PNG textures
-    /// under <c>Assets/Resources/Art/World/</c>.
+    /// Enforces the v0.3.0 import contracts (§3.3, §4) for PNG textures under
+    /// <c>Assets/Resources/Art/World/</c>, <c>Ground/</c>, and <c>Occluders/</c>.
     /// </summary>
     public sealed class ArtImportPostprocessor : AssetPostprocessor
     {
-        private const string WorldArtFolderPrefix = "Assets/Resources/Art/World/";
-        private const float TargetPixelsPerUnit = 200f;
-        private const int TargetMaxTextureSize = 16384;
+        private readonly struct FolderProfile
+        {
+            public string FolderPrefix { get; }
+            public TextureImporterType TextureType { get; }
+            public bool IsSprite { get; }
+            public float PixelsPerUnit { get; }
+            public bool AlphaIsTransparency { get; }
+            public int MaxTextureSize { get; }
+
+            public FolderProfile(
+                string folderPrefix,
+                TextureImporterType textureType,
+                bool isSprite,
+                float pixelsPerUnit,
+                bool alphaIsTransparency,
+                int maxTextureSize)
+            {
+                FolderPrefix = folderPrefix;
+                TextureType = textureType;
+                IsSprite = isSprite;
+                PixelsPerUnit = pixelsPerUnit;
+                AlphaIsTransparency = alphaIsTransparency;
+                MaxTextureSize = maxTextureSize;
+            }
+        }
+
+        private static readonly FolderProfile[] Profiles =
+        {
+            new FolderProfile(
+                "Assets/Resources/Art/World/",
+                TextureImporterType.Sprite,
+                true,
+                200f,
+                false,
+                16384),
+            new FolderProfile(
+                "Assets/Resources/Art/Ground/",
+                TextureImporterType.Sprite,
+                true,
+                320f,
+                false,
+                8192),
+            new FolderProfile(
+                "Assets/Resources/Art/Occluders/",
+                TextureImporterType.Default,
+                false,
+                0f,
+                true,
+                8192),
+        };
 
         private void OnPreprocessTexture()
         {
             string normalizedPath = assetPath.Replace('\\', '/');
-            if (!IsWorldTilePng(normalizedPath))
+            if (!TryGetProfile(normalizedPath, out FolderProfile profile))
             {
                 return;
             }
@@ -29,29 +76,51 @@ namespace Murim.Editor
                 return;
             }
 
-            ApplyImporterDefaults(importer);
+            ApplyImporterDefaults(importer, in profile);
             ClearStandaloneOverride(importer);
-            SyncLegacyMaxTextureSize(importer);
-            ApplySpriteTextureSettings(importer);
+            SyncLegacyMaxTextureSize(importer, profile.MaxTextureSize);
+            ApplyTextureSettings(importer, in profile);
         }
 
-        private static void ApplyImporterDefaults(TextureImporter importer)
+        private static bool TryGetProfile(string normalizedAssetPath, out FolderProfile matched)
         {
-            importer.textureType = TextureImporterType.Sprite;
-            importer.spriteImportMode = SpriteImportMode.Single;
-            importer.spritePixelsPerUnit = TargetPixelsPerUnit;
+            if (normalizedAssetPath.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
+            {
+                for (int i = 0; i < Profiles.Length; i++)
+                {
+                    if (normalizedAssetPath.StartsWith(Profiles[i].FolderPrefix, StringComparison.OrdinalIgnoreCase))
+                    {
+                        matched = Profiles[i];
+                        return true;
+                    }
+                }
+            }
+
+            matched = default;
+            return false;
+        }
+
+        private static void ApplyImporterDefaults(TextureImporter importer, in FolderProfile profile)
+        {
+            importer.textureType = profile.TextureType;
+            if (profile.IsSprite)
+            {
+                importer.spriteImportMode = SpriteImportMode.Single;
+                importer.spritePixelsPerUnit = profile.PixelsPerUnit;
+            }
+
             importer.sRGBTexture = true;
-            importer.alphaIsTransparency = false;
+            importer.alphaIsTransparency = profile.AlphaIsTransparency;
             importer.mipmapEnabled = true;
             importer.filterMode = FilterMode.Trilinear;
             importer.wrapMode = TextureWrapMode.Clamp;
-            importer.maxTextureSize = TargetMaxTextureSize;
+            importer.maxTextureSize = profile.MaxTextureSize;
             importer.textureCompression = TextureImporterCompression.CompressedHQ;
             importer.isReadable = false;
             importer.crunchedCompression = false;
 
             TextureImporterPlatformSettings defaultPlatform = importer.GetDefaultPlatformTextureSettings();
-            defaultPlatform.maxTextureSize = TargetMaxTextureSize;
+            defaultPlatform.maxTextureSize = profile.MaxTextureSize;
             defaultPlatform.textureCompression = TextureImporterCompression.CompressedHQ;
             defaultPlatform.crunchedCompression = false;
             importer.SetPlatformTextureSettings(defaultPlatform);
@@ -67,28 +136,33 @@ namespace Murim.Editor
             }
         }
 
-        private static void SyncLegacyMaxTextureSize(TextureImporter importer)
+        private static void SyncLegacyMaxTextureSize(TextureImporter importer, int maxTextureSize)
         {
             var serializedImporter = new SerializedObject(importer);
             SerializedProperty legacyMaxSizeProp = serializedImporter.FindProperty("m_MaxTextureSize");
-            if (legacyMaxSizeProp != null && legacyMaxSizeProp.intValue != TargetMaxTextureSize)
+            if (legacyMaxSizeProp != null && legacyMaxSizeProp.intValue != maxTextureSize)
             {
-                legacyMaxSizeProp.intValue = TargetMaxTextureSize;
+                legacyMaxSizeProp.intValue = maxTextureSize;
                 serializedImporter.ApplyModifiedPropertiesWithoutUndo();
             }
         }
 
-        private static void ApplySpriteTextureSettings(TextureImporter importer)
+        private static void ApplyTextureSettings(TextureImporter importer, in FolderProfile profile)
         {
             var settings = new TextureImporterSettings();
             importer.ReadTextureSettings(settings);
-            settings.spriteMode = (int)SpriteImportMode.Single;
-            settings.spritePixelsPerUnit = TargetPixelsPerUnit;
-            settings.spriteAlignment = (int)SpriteAlignment.Center;
-            settings.spritePivot = new Vector2(0.5f, 0.5f);
-            settings.spriteMeshType = SpriteMeshType.FullRect;
+
+            if (profile.IsSprite)
+            {
+                settings.spriteMode = (int)SpriteImportMode.Single;
+                settings.spritePixelsPerUnit = profile.PixelsPerUnit;
+                settings.spriteAlignment = (int)SpriteAlignment.Center;
+                settings.spritePivot = new Vector2(0.5f, 0.5f);
+                settings.spriteMeshType = SpriteMeshType.FullRect;
+            }
+
             settings.sRGBTexture = true;
-            settings.alphaIsTransparency = false;
+            settings.alphaIsTransparency = profile.AlphaIsTransparency;
             settings.mipmapEnabled = true;
             settings.filterMode = FilterMode.Trilinear;
             settings.wrapMode = TextureWrapMode.Clamp;
@@ -101,9 +175,9 @@ namespace Murim.Editor
         [MenuItem("Murim/Art/Reimport World Art")]
         public static void ReimportWorldArt()
         {
-            for (int i = 0; i < BuildScript.RequiredWorldTileFiles.Length; i++)
+            for (int i = 0; i < BuildScript.RequiredArtFiles.Length; i++)
             {
-                string path = WorldArtFolderPrefix + BuildScript.RequiredWorldTileFiles[i];
+                string path = BuildScript.RequiredArtFiles[i];
                 if (File.Exists(path))
                 {
                     AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceUpdate);
@@ -111,12 +185,6 @@ namespace Murim.Editor
             }
 
             AssetDatabase.SaveAssets();
-        }
-
-        private static bool IsWorldTilePng(string normalizedAssetPath)
-        {
-            return normalizedAssetPath.StartsWith(WorldArtFolderPrefix, StringComparison.OrdinalIgnoreCase)
-                && normalizedAssetPath.EndsWith(".png", StringComparison.OrdinalIgnoreCase);
         }
     }
 }

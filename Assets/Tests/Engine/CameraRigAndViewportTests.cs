@@ -62,23 +62,23 @@ namespace Murim.Tests.Engine
             Camera mainCamera = bootstrap.MainCamera;
             rig.enabled = false;
 
-            rig.SetState(new ViewState(2520f, 1470f, 2f));
-            Assert.That(mainCamera.transform.position.x, Is.EqualTo(25.2f).Within(0.001f));
-            Assert.That(mainCamera.transform.position.y, Is.EqualTo(14.7f).Within(0.001f));
+            rig.SetState(new ViewState(2680f, 1560f, 3f));
+            Assert.That(mainCamera.transform.position.x, Is.EqualTo(26.8f).Within(0.001f));
+            Assert.That(mainCamera.transform.position.y, Is.EqualTo(15.6f).Within(0.001f));
             Assert.That(mainCamera.transform.position.z, Is.EqualTo(-10f).Within(0.001f));
-            Assert.That(mainCamera.orthographicSize, Is.EqualTo(2.7f).Within(0.001f));
+            Assert.That(mainCamera.orthographicSize, Is.EqualTo(1.8f).Within(0.001f));
             Assert.That(mainCamera.transform.rotation, Is.EqualTo(Quaternion.identity));
 
-            InputSystem.QueueStateEvent(_keyboard, new KeyboardState(Key.A, Key.S, Key.Minus));
+            InputSystem.QueueStateEvent(_keyboard, new KeyboardState(Key.A, Key.Minus));
             yield return null;
 
             var viewport = new RectInt(0, 0, 1920, 1080);
             for (int frame = 0; frame < 60; frame++)
             {
-                rig.InputReader.Read(true, viewport, 1f / 60f, out CameraInput input);
+                rig.InputReader.Read(true, viewport, 0.1f, out CameraInput input);
                 if (frame == 0)
                 {
-                    Assert.That(input.PanLeft && input.PanDown && input.ZoomOutHeld, Is.True);
+                    Assert.That(input.PanLeft && input.ZoomOutHeld, Is.True);
                 }
 
                 rig.StepAndApply(in input);
@@ -98,9 +98,10 @@ namespace Murim.Tests.Engine
             InputSystem.QueueStateEvent(_keyboard, new KeyboardState());
             yield return null;
 
-            Assert.That(rig.State.Zoom, Is.LessThan(2f));
-            Assert.That(rig.State.CenterX, Is.LessThan(2520f));
-            Assert.That(rig.State.CenterY, Is.LessThan(1470f));
+            Assert.That(rig.State.Zoom, Is.EqualTo(1f));
+            Assert.That(mainCamera.orthographicSize, Is.EqualTo(5.4f).Within(0.001f));
+            Assert.That(rig.State.CenterX, Is.LessThan(2680f));
+            Assert.That(rig.State.CenterY, Is.LessThan(1560f));
         }
 
         [UnityTest]
@@ -197,7 +198,7 @@ namespace Murim.Tests.Engine
                 Rect expectedRect = mainCamera.rect;
                 Assert.That(expectedRect, Is.Not.EqualTo(new Rect(0f, 0f, 1f, 1f)));
 
-                string capturePath = Path.Combine("artifacts", "capture", "v0.2.0-default-1920x1080.png");
+                string capturePath = Path.Combine("artifacts", "capture", "v0.3.0-default-1920x1080.png");
                 DevCapture.CaptureToFile(mainCamera, capturePath);
                 Assert.That(File.Exists(capturePath), Is.True);
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);
@@ -216,7 +217,8 @@ namespace Murim.Tests.Engine
                     yield return null;
                 }
 
-                Assert.That(rig.State, Is.EqualTo(ViewState.Default));
+                ViewState launchView = rig.Tunables.LaunchView;
+                Assert.That(rig.State, Is.EqualTo(launchView));
                 rig.enabled = false;
                 mainCamera.targetTexture = nonSixteenNineRt;
                 letterbox.SyncViewport(1920, 1200);
@@ -226,9 +228,9 @@ namespace Murim.Tests.Engine
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);
                 Assert.That(capture2, Is.EqualTo(capture1));
 
-                rig.SetState(new ViewState(1920f, 1080f, 1.5f));
+                rig.SetState(new ViewState(1920f, 1080f, 2f));
                 yield return null;
-                Assert.That(rig.State, Is.Not.EqualTo(ViewState.Default));
+                Assert.That(rig.State, Is.Not.EqualTo(launchView));
 
                 Press(_keyboard.rKey);
                 yield return null;
@@ -237,7 +239,7 @@ namespace Murim.Tests.Engine
                 rig.StepAndApply(in resetInput);
                 Release(_keyboard.rKey);
                 yield return null;
-                Assert.That(rig.State, Is.EqualTo(ViewState.Default));
+                Assert.That(rig.State, Is.EqualTo(launchView));
 
                 byte[] capture3 = DevCapture.CaptureToPngBytes(mainCamera);
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);

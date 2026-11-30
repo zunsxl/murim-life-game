@@ -61,3 +61,15 @@ Owner-authorized new image generation for PR #10, following the approved 3×3 re
 Source paths above are relative to [the authoring handoff](../../docs/references/v0.2.0/runtime-art-candidate-v001/README.txt). [Manifest](../../docs/references/v0.2.0/runtime-art-candidate-v001/manifest.json) records per-file SHA-256, source hashes, native sizes and processing; [prompts](../../docs/references/v0.2.0/runtime-art-candidate-v001/generation-prompts.json) record generation instructions.
 
 The generator returned sub-4K paintings (regional contexts about 1559×1009). The delivered region PNGs are resampled to 3840×2160, not native 4K paintings. Dimension and seam checks do not establish maximum-zoom sharpness or exact reference fidelity. Unity importer, integration, release-build and owner visual/playtest acceptance remain pending. ARCH-002 owns retirement of the old Valley set; this art-only delivery does not remove assets still used by the current game.
+
+## v0.3.0 layered world art (`ART-018`–`ART-020`)
+
+In `v0.3.0`, the nine `v0.2.0` region canvases (`art009_region_000.png`–`art017_region_008.png`) were retired from `Assets/Resources/Art/World/` to non-shipping macro geography references under `docs/references/v0.3.0/geography/region_000.png`–`region_008.png`. Shipping runtime art consists of 26 PNGs: the 8 unchanged `ART-018` perimeter mist sprites (`Assets/Resources/Art/World/art018_*.png`), 9 `ART-019` derived continuous regional ground plates (`Assets/Resources/Art/Ground/ground_region_000.png`–`008.png`), and 9 `ART-020` derived regional occluder cutout atlases (`Assets/Resources/Art/Occluders/occluders_region_000.png`–`008.png`).
+
+All `ART-019` and `ART-020` files were derived from the owner-authorized `18432 × 10368` continuous 3×3 master composition (`320` px/wu) using built-in OpenAI image generation for ground cleanup/underpainting and transparent subject extraction, plus C#/System.Drawing registered cropping, padding, atlas packing, and lossless RGB8/RGBA8 sRGB PNG encoding. No third-party asset packs or separate third-party licenses are claimed; sourcing and licensing acceptance remain the owner's decision.
+
+| Art ID | Exact runtime file | Source & Provenance | Status |
+|---|---|---|---|
+| ART-018 | `Assets/Resources/Art/World/art018_mist_*.png` (8 files) | Reused byte-identical from `v0.2.0` (`OD3`) | v0.3.0 shipping |
+| ART-019 | `Assets/Resources/Art/Ground/ground_region_000.png`–`ground_region_008.png` (9 files) | Derived `6144 × 3456` RGB8 ground plates from the 3×3 master; built-in OpenAI image generation + System.Drawing registration ([provenance](../../docs/references/v0.3.0/master/full-source-provenance.json)) | v0.3.0 shipping |
+| ART-020 | `Assets/Resources/Art/Occluders/occluders_region_000.png`–`occluders_region_008.png` (9 files) | Derived RGBA8 occluder atlases (418 occluders / 583 cutouts); built-in OpenAI image generation + System.Drawing atlas packing ([handoff](../../docs/references/v0.3.0/master/FULL-HANDOFF.txt), [provenance](../../docs/references/v0.3.0/master/full-source-provenance.json)) | v0.3.0 shipping |

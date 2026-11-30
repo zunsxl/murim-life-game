@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 15916a8eb2fc9a043b27d172913c5e33
+guid: 77b4c4adb1bafe4428fefc1d67cfaf15
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 930050699934923075
-    second: art014_region_005_0
+      213: -553622903608306179
+    second: ground_region_005_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -34,7 +34,7 @@ TextureImporter:
   cubemapConvolution: 0
   seamlessCubemap: 0
   textureFormat: 1
-  maxTextureSize: 16384
+  maxTextureSize: 8192
   textureSettings:
     serializedVersion: 2
     filterMode: 2
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 200
+  spritePixelsToUnits: 320
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: art014_region_005_0
+      name: ground_region_005_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 3840
-        height: 2160
+        width: 6144
+        height: 3456
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34979b81f2438ec00800000000000000
-      internalID: 930050699934923075
+      spriteID: df518e207e22158f0800000000000000
+      internalID: -553622903608306179
       vertices: []
       indices: 
       edges: []

@@ -17,14 +17,38 @@ namespace Murim.Core.Camera
             // Reset takes precedence over all other input this frame.
             if (input.ResetPressed)
             {
-                return ViewState.Default;
+                return tunables.LaunchView;
             }
 
             float dt = SanitizeDeltaSeconds(input.DeltaSeconds);
             ViewState next = ApplyWheelZoom(state, input, tunables);
             next = ApplyKeyboardZoom(next, input, tunables, dt);
             next = ApplyPan(next, input, tunables, dt);
-            return ClampToBounds(next, tunables);
+            return Clamp(in next, in tunables);
+        }
+
+        /// <summary>
+        /// Sanitizes and clamps <paramref name="state"/> to valid zoom and 3x3 perimeter bounds.
+        /// </summary>
+        public static ViewState Clamp(in ViewState state, in CameraTunables tunables)
+        {
+            float zoom = float.IsNaN(state.Zoom) || float.IsInfinity(state.Zoom)
+                ? tunables.ZoomDefault
+                : state.Zoom;
+            zoom = ClampFloat(zoom, 1f, tunables.ZoomMax);
+
+            float centerX = SanitizeFiniteOrZero(state.CenterX);
+            float centerY = SanitizeFiniteOrZero(state.CenterY);
+
+            WorldBounds.ComputeMaxCenterOffset(
+                zoom,
+                tunables.PerimeterMistMarginCu,
+                out float maxOffsetX,
+                out float maxOffsetY);
+
+            centerX = ClampFloat(centerX, -maxOffsetX, maxOffsetX);
+            centerY = ClampFloat(centerY, -maxOffsetY, maxOffsetY);
+            return new ViewState(centerX, centerY, zoom);
         }
 
         private static ViewState ApplyWheelZoom(in ViewState state, in CameraInput input, in CameraTunables tunables)
@@ -37,7 +61,7 @@ namespace Murim.Core.Camera
 
             float zoom = state.Zoom;
             float zoomFactor = PowInt(tunables.WheelZoomStep, detents);
-            float nextZoom = Clamp(zoom * zoomFactor, 1f, tunables.ZoomMax);
+            float nextZoom = ClampFloat(zoom * zoomFactor, 1f, tunables.ZoomMax);
             if (nextZoom == zoom)
             {
                 return state;
@@ -65,7 +89,7 @@ namespace Murim.Core.Camera
                 return state;
             }
 
-            float nextZoom = Clamp(
+            float nextZoom = ClampFloat(
                 state.Zoom * (1f + (zoomDir * tunables.KeyZoomRatePerSec * dt)),
                 1f,
                 tunables.ZoomMax);
@@ -137,18 +161,6 @@ namespace Murim.Core.Camera
             return new ViewState(centerX, centerY, state.Zoom);
         }
 
-        private static ViewState ClampToBounds(in ViewState state, in CameraTunables tunables)
-        {
-            WorldBounds.ComputeMaxCenterOffset(
-                state.Zoom,
-                tunables.PerimeterMistMarginCu,
-                out float maxOffsetX,
-                out float maxOffsetY);
-            float centerX = Clamp(state.CenterX, -maxOffsetX, maxOffsetX);
-            float centerY = Clamp(state.CenterY, -maxOffsetY, maxOffsetY);
-            return new ViewState(centerX, centerY, state.Zoom);
-        }
-
         private static float SanitizeDeltaSeconds(float value)
         {
             if (float.IsNaN(value) || float.IsInfinity(value))
@@ -156,7 +168,7 @@ namespace Murim.Core.Camera
                 return 0f;
             }
 
-            return Clamp(value, 0f, MaxDeltaSeconds);
+            return ClampFloat(value, 0f, MaxDeltaSeconds);
         }
 
         private static float SanitizeFiniteOrZero(float value)
@@ -176,7 +188,7 @@ namespace Murim.Core.Camera
                 return 0.5f;
             }
 
-            return Clamp(value, 0f, 1f);
+            return ClampFloat(value, 0f, 1f);
         }
 
         private static float PowInt(float baseValue, int exponent)
@@ -200,7 +212,7 @@ namespace Murim.Core.Camera
             return result;
         }
 
-        private static float Clamp(float value, float min, float max)
+        private static float ClampFloat(float value, float min, float max)
         {
             if (value < min)
             {

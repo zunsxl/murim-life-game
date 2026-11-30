@@ -1,6 +1,7 @@
 {
-  "schemaVersion": 2,
-  "zoomMax": 2.0,
+  "schemaVersion": 3,
+  "zoomMax": 3.0,
+  "zoomDefault": 1.5,
   "wheelZoomStep": 1.10,
   "keyZoomRatePerSec": 1.0,
   "keyPanViewHeightsPerSec": 0.8,
