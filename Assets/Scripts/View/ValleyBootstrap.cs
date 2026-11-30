@@ -1,5 +1,6 @@
 using System.IO;
 using Murim.Core.Camera;
+using Murim.Core.World;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
@@ -7,20 +8,25 @@ namespace Murim.View
 {
     /// <summary>
     /// Scene entrypoint on the sole root GameObject <c>Valley</c>.
-    /// Creates both URP Base cameras, camera rig, lifecycle handlers, and the 17 World sprites in <see cref="Awake"/>.
+    /// Creates both URP Base cameras, camera rig, lifecycle handlers, and the derived world sprites in <see cref="Awake"/>.
     /// </summary>
     public sealed class ValleyBootstrap : MonoBehaviour
     {
         private const int DefaultLayerIndex = 0;
-        private const string UnlitMaterialResourcePath = "Materials/ValleySpriteUnlit";
-        private const string WorldArtResourcePrefix = "Art/World/";
         private static readonly Color32 MainCameraClearColor = new Color32(218, 204, 163, 255);
+
+        public static WorldData DataOverride { get; set; }
+        public static ArtLoader ArtLoaderOverride { get; set; }
 
         public Camera BarsCamera { get; private set; }
         public Camera MainCamera { get; private set; }
         public LetterboxViewport LetterboxViewport { get; private set; }
         public CameraRig CameraRig { get; private set; }
         public QuitOnEscape QuitOnEscape { get; private set; }
+        public WorldData WorldData { get; private set; }
+        public BuiltWorld BuiltWorld { get; private set; }
+        public CanopyFader CanopyFader { get; private set; }
+        public OcclusionTunables OcclusionTunables { get; private set; }
 
         private void Awake()
         {
@@ -30,6 +36,7 @@ namespace Murim.View
 
             string dataDirectory = Path.Combine(Application.streamingAssetsPath, "Data");
             CameraTunables tunables = CameraConfigLoader.Load(dataDirectory);
+            OcclusionTunables = OcclusionConfigLoader.Load(dataDirectory);
 
             BarsCamera = CreateBarsCamera();
             MainCamera = CreateMainCamera();
@@ -42,12 +49,20 @@ namespace Murim.View
 
             QuitOnEscape = gameObject.AddComponent<QuitOnEscape>();
 
+            WorldData = DataOverride ?? WorldData.Shipped;
+            ArtLoader artLoader = ArtLoaderOverride ?? ArtLoader.FromResources;
+            BuiltWorld = WorldBuilder.Build(transform, WorldData, artLoader);
+            CanopyFader = new CanopyFader(BuiltWorld, OcclusionTunables);
+
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             Dev.DevCapture devCapture = gameObject.AddComponent<Dev.DevCapture>();
             devCapture.Initialize(MainCamera, CameraRig);
 #endif
+        }
 
-            BuildWorldTiles();
+        private void OnDestroy()
+        {
+            BuiltWorld?.DestroyCreatedSprites();
         }
 
         private Camera CreateBarsCamera()
@@ -93,35 +108,6 @@ namespace Murim.View
             urpData.antialiasing = AntialiasingMode.None;
 
             return camera;
-        }
-
-        private void BuildWorldTiles()
-        {
-            Material sharedMaterial = Resources.Load<Material>(UnlitMaterialResourcePath);
-            for (int i = 0; i < WorldMapTable.Entries.Length; i++)
-            {
-                WorldSpriteEntry entry = WorldMapTable.Entries[i];
-                Sprite sprite = Resources.Load<Sprite>(WorldArtResourcePrefix + entry.ResourceName);
-                if (sprite == null)
-                {
-                    Debug.LogWarning($"World tile missing: {entry.ResourceName}");
-                    continue;
-                }
-
-                var tileGo = new GameObject(entry.ResourceName);
-                tileGo.transform.SetParent(transform, false);
-                tileGo.transform.localPosition = new Vector3(entry.CenterXWu, entry.CenterYWu, 0f);
-                tileGo.transform.localRotation = Quaternion.identity;
-                tileGo.transform.localScale = Vector3.one;
-                tileGo.layer = DefaultLayerIndex;
-
-                var renderer = tileGo.AddComponent<SpriteRenderer>();
-                renderer.sprite = sprite;
-                renderer.sharedMaterial = sharedMaterial;
-                renderer.color = Color.white;
-                renderer.sortingLayerID = 0;
-                renderer.sortingOrder = entry.SortingOrder;
-            }
         }
     }
 }
