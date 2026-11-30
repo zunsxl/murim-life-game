@@ -35,6 +35,8 @@ namespace Murim.View.Dev
         private Mesh _mesh;
         private Texture2D _whiteTexture;
 
+        public static bool? FocusOverrideForTests { get; set; }
+
         public bool IsBuilt => _built;
         public bool IsVisible => _visible;
         public Mesh OverlayMesh => _mesh;
@@ -50,7 +52,8 @@ namespace Murim.View.Dev
 
         private void Update()
         {
-            if (!Application.isFocused)
+            bool isFocused = FocusOverrideForTests ?? Application.isFocused;
+            if (!isFocused)
             {
                 return;
             }

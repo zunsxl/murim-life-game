@@ -29,11 +29,15 @@ namespace Murim.Tests.Engine
         {
             base.Setup();
             _keyboard = InputSystem.AddDevice<Keyboard>();
+            DevWalker.FocusOverrideForTests = true;
+            DevCollisionOverlay.FocusOverrideForTests = true;
         }
 
         [UnityTearDown]
         public IEnumerator TearDownValleyScene()
         {
+            DevWalker.FocusOverrideForTests = null;
+            DevCollisionOverlay.FocusOverrideForTests = null;
             if (_activeLogCallback != null)
             {
                 Application.logMessageReceived -= _activeLogCallback;
@@ -160,7 +164,8 @@ namespace Murim.Tests.Engine
             Assert.That(walker.FigureRenderer.sortingOrder, Is.LessThan(depthOrder.BaseOrder(treeOrderIdx)));
             walker.SpawnAt(0f, -0.01f);
             Assert.That(walker.FigureRenderer.sortingOrder, Is.GreaterThan(depthOrder.CanopyOrder(treeOrderIdx)));
-            Assert.That(walker.FigureRenderer.sortingOrder, Is.LessThan(depthOrder.BaseOrder(rockOrderIdx)));
+            // -0.01f is also south of rock (AnchorY 10f).
+            Assert.That(walker.FigureRenderer.sortingOrder, Is.GreaterThan(depthOrder.BaseOrder(rockOrderIdx)));
 
             // 2. South of tree (fy = -15 < AnchorY 0): chest (0, 5) shows pure figure (#EDE6D6) and canopy restores.
             walker.SpawnAt(0f, -15f);

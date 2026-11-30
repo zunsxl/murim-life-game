@@ -53,6 +53,8 @@ namespace Murim.View.Dev
         private Texture2D _shadowTexture;
         private Sprite _shadowSprite;
 
+        public static bool? FocusOverrideForTests { get; set; }
+
         public bool IsActive => _active;
         public float X => _x;
         public float Y => _y;
@@ -110,8 +112,9 @@ namespace Murim.View.Dev
             }
 
             float dt = ClampDeltaSeconds(Time.unscaledDeltaTime);
+            bool isFocused = FocusOverrideForTests ?? Application.isFocused;
 
-            if (!Application.isFocused)
+            if (!isFocused)
             {
                 if (_active)
                 {
