@@ -81,7 +81,7 @@ namespace Murim.Tests.Engine
             Assert.That(mainCamera, Is.Not.Null);
             Assert.That(mainCamera.depth, Is.EqualTo(0f));
             Assert.That(mainCamera.orthographic, Is.True);
-            Assert.That(mainCamera.orthographicSize, Is.EqualTo(5.4f).Within(0.0001f));
+            Assert.That(mainCamera.orthographicSize, Is.EqualTo(3.6f).Within(0.0001f));
             Assert.That(mainCamera.transform.position.x, Is.EqualTo(0f).Within(0.0001f));
             Assert.That(mainCamera.transform.position.y, Is.EqualTo(0f).Within(0.0001f));
             Assert.That(mainCamera.transform.position.z, Is.EqualTo(-10f).Within(0.0001f));
