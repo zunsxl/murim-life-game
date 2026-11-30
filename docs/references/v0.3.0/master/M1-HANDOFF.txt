@@ -1,3 +1,5 @@
+HISTORICAL M1 SNAPSHOT — superseded by FULL-HANDOFF.txt and full-asset-validation.json for current art status. All nine regions are now delivered; pending-art notes below describe the earlier milestone.
+
 v0.3.0 M1 ART HANDOFF — production candidate, pending Unity integration and PT-10
 
 Contract: https://github.com/zunsxl/murim-life-game/pull/13

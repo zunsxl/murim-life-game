@@ -1,0 +1,18 @@
+FULL NINE-REGION ART HANDOFF — v0.3.0 / PR13
+
+Art production is complete: 26 runtime PNGs (9 RGB 6144x3456 ground plates, 9 RGBA atlases, 8 byte-identical reused mist files) and 9 nonshipping extraction manifests.
+418 registered occluders: 165 Fade and 253 Solid, represented by 583 packed cutouts.
+
+Verification: 4173 offline asset checks passed, zero failures. All 12 ground boundaries pass the <=16 channel-difference requirement (maximum 0.272569). All 5 shallow-water samples pass 1.15x contrast. All 9 regional source crops exactly reconstruct the 18432x10368 full authoring canvas. Source and runtime art are now complete in every region.
+
+Coordinate contract: master origin top-left, 18432x10368; worldCu = (-2880+masterX/3.2,1620-masterY/3.2). Atlas coordinates in sidecars are Unity bottom-left. Ground PNGs are RGB8 without transparency; atlas PNGs RGBA8. Set AlphaIsTransparency=true only on atlases, as specified. Cutouts have aligned rects, transparent inner padding, atlas gaps, root contact and local canopy fade bounds verified.
+
+All occluders are drawn globally by anchorMasterPx.y; owners retain complete cross-region silhouettes. Continuous geological terrain stays in ground. Separate crags/boulders and standing flora stay opaque; tree/bamboo bases remain opaque while canopy parts fade to 0.35. The review previews demonstrate full and faded compositions, including neighboring overhangs.
+
+User production direction: "I need you to work on all of them until they are complete. Spawn sub-agents if you have to. Complete them now." This supersedes the earlier art-production sequencing hold for the remaining seven regions. It does not claim PT-10 execution, approve a release, or waive engine/collision/visual acceptance.
+
+No Unity/Core/build/playtest suites were run. Implementer still authors compiled region metadata, collision footprints/barriers and movement probes, import settings and integration per ARCH-005/006. Existing legacy ART-009–017 retirement remains implementation work; package parity refers to the26-file delivery, not all legacy files currently present in the repository. Technical Writer should update Assets/Art/ART_README.md source credits using full-source-provenance.json. Game code, Unity metadata and spec requirements are untouched by this art delivery.
+
+Source: regional master PNGs and master-canvas.manifest.json publish the full canvas without a >100 MB Git blob. The downloadable source package contains source/master-full.png, source/registered-layers.json and each transparent layer plus native generated images/prompts/process scripts. Absolute original processing paths in historical logs identify generation provenance; portable current layer paths are in registered-layers.json.
+
+Earlier M1 documents and checks are historical. This handoff, full-asset-validation.json, contract-inventory.json and master-canvas.manifest.json supersede their pending-art status.

@@ -20,20 +20,19 @@
       4
     ]
   ],
-  "status": "M1 authoring candidate; seven outer source regions await layered extraction and final scale review",
+  "status": "All nine production art regions complete; engine integration and acceptance separate",
   "runtimeRegionsDelivered": [
     0,
-    5
-  ],
-  "runtimeRegionsPendingPT10": [
     1,
     2,
     3,
     4,
+    5,
     6,
     7,
     8
   ],
+  "runtimeRegionsPending": [],
   "tiles": [
     {
       "regionIndex": 8,
@@ -42,10 +41,10 @@
       "masterY0": 0,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "e563076561d6b0235a8c515b72e9a86fbb1a592de4aed6dd14553263453c4267",
-      "sha256": "87352661366d87eb2dfcd23f1953b880577cae687313e26b5ebde304f36ce24a",
-      "bytes": 31475577
+      "state": "Complete layered art",
+      "pixelHash": "4574e3f6f2ae7fd918e8fe194c4e4ef759b00fabf4ab3ef6eb71fc1e965a9623",
+      "sha256": "73c4dd41a711660a4ecfc4065ca6738d26a379320a26ed33aa8b0434e6577836",
+      "bytes": 32806244
     },
     {
       "regionIndex": 1,
@@ -54,10 +53,10 @@
       "masterY0": 0,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "78b9d6b0b6311741223693e3e94d5d0120da895ee04cff5a5caeda773537ec18",
-      "sha256": "00db0674cc03ddd27e3880f65d71c8438b38f4569c8e7c9e1e61b4ae46751812",
-      "bytes": 31314456
+      "state": "Complete layered art",
+      "pixelHash": "3f5118991c427e77e3b525fe2dc08ac2769d266b8447bfffd92276f7ed717c16",
+      "sha256": "72e3660fce17acb1577b075f9a0e96ab49f5445ee9acb2d5b930445f52702160",
+      "bytes": 34105619
     },
     {
       "regionIndex": 2,
@@ -66,10 +65,10 @@
       "masterY0": 0,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "bdd07361fdae7b904818b441c555d07f6f2807921e685e1d1bfc884348bb6314",
-      "sha256": "f69746822b2f3cd03a259377fe1ad456472761e75dbed73d0c6bb5410c14f1c0",
-      "bytes": 32340023
+      "state": "Complete layered art",
+      "pixelHash": "b229d57a93b30b3b1ac7fa6402d4c22437c5725c22e499ecd4597b47cc8a43f7",
+      "sha256": "5a2cfbbae2f2cee6fc4e2319fd5cad90ad4e723a9b12a48799e2b784d9281236",
+      "bytes": 33729971
     },
     {
       "regionIndex": 7,
@@ -78,10 +77,10 @@
       "masterY0": 3456,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "57c73752b9d2df3c0af3d9e41f74be2a85894031eeb810c29668b2f0568a8b07",
-      "sha256": "c3554b466591100aed83e19046b324778b92240d1db48aadbd3760543498146d",
-      "bytes": 31963640
+      "state": "Complete layered art",
+      "pixelHash": "acab9e4754c527d924178fdbb656b8ea79b432eeb6e950e66a6c578a7643e835",
+      "sha256": "4cd73c0d4853a0ebe051eca25c2ec73c859eaf363a077bdafa8df7a06b275338",
+      "bytes": 25385513
     },
     {
       "regionIndex": 0,
@@ -90,10 +89,10 @@
       "masterY0": 3456,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "M1 layered candidate",
-      "pixelHash": "c22b70f756741ec2e3902074728634f3fdf8924c77db6cb2c057105b2f2d837c",
-      "sha256": "f9b60101a56f225ddfe76d39a9a190c733c8a901d862cf806fd09336475c7acb",
-      "bytes": 32325520
+      "state": "Complete layered art",
+      "pixelHash": "b651f1fbf3c59a3debc141bdde73c06dd3fc6746e240ed66eaadcfa06ce17abb",
+      "sha256": "236e127948cc7978af50094e4837de1546561b3cfcd22fee8c656866d1f56f07",
+      "bytes": 32638867
     },
     {
       "regionIndex": 3,
@@ -102,10 +101,10 @@
       "masterY0": 3456,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "4895605c3534b9d32836196557c147323fd773daed40124cc62163d86f9fd309",
-      "sha256": "f5d0663bad06963d6ab8b57dc69cf6c23135c191b8ae3e3dd2078059339230a5",
-      "bytes": 31067777
+      "state": "Complete layered art",
+      "pixelHash": "11d2b0ba7f75fa240a5fd0e0665c503c3cd58298d230899767be48bc3cf507d7",
+      "sha256": "98800f1dd146904b388ab948de9f960d0d176643b9470bef3fc2eac14f50b768",
+      "bytes": 24022444
     },
     {
       "regionIndex": 6,
@@ -114,10 +113,10 @@
       "masterY0": 6912,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "48ac813fe002f092715e14060927b2e261e22b4f3affebe70272effc721bc040",
-      "sha256": "abcec254272fb0428708c7875164a6d12667ebe9fc973984d9929bbddd58d547",
-      "bytes": 30949252
+      "state": "Complete layered art",
+      "pixelHash": "a6a6a8aebf92e7bfc1a09d3ae20fac33e06d7a8ab6e3ac16654726f15dc092b4",
+      "sha256": "371de2dcbc69c67fd59091db12c9c3bd8d2a85a0c325348a6af075974f1000c4",
+      "bytes": 24509358
     },
     {
       "regionIndex": 5,
@@ -126,10 +125,10 @@
       "masterY0": 6912,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "M1 layered candidate",
-      "pixelHash": "107d6fa3891af6e2ebe913550a02eb0fb6ccac54274c17376ab8be3050f44f1c",
-      "sha256": "ba81c6a1f5ded58a9caf5fd7f71ba93cd3066a1ff9c54e291715e82ea9b1f25a",
-      "bytes": 30394716
+      "state": "Complete layered art",
+      "pixelHash": "a4f7014b16587c904c2b36e69c2e34d023efb223381b6e63d6a9bb58f8ce12e2",
+      "sha256": "ef84b5c2d11aec5ca887116b9c4f7cd5efc4f052f0d595745623e12d53204b37",
+      "bytes": 29190045
     },
     {
       "regionIndex": 4,
@@ -138,10 +137,13 @@
       "masterY0": 6912,
       "widthPx": 6144,
       "heightPx": 3456,
-      "state": "Pre-extraction source",
-      "pixelHash": "c5d6cac32ca8b17b64759558feb98a57e692957862c4229fef96f175c61f7c13",
-      "sha256": "621668349f15b143e163530c6a8ff72e5ec006c8e9605eac87984ae565bc1f8b",
-      "bytes": 30282556
+      "state": "Complete layered art",
+      "pixelHash": "3ee6bf889423f9adb88316b1b58e2e7f7442e9ed5014164f8d536e7949f905da",
+      "sha256": "e71b67e3dacfbc3201059337fd205344ce77f7d12da8a823cdea29ba1fb26a93",
+      "bytes": 29170772
     }
-  ]
+  ],
+  "fullCanvasArchivePath": "source/master-full.png",
+  "fullCanvasSha256": "9351cc71543c3ddb23038d89bfae15b4a182afc7234170b0c7afce43b4385d72",
+  "registeredLayersArchivePath": "source/registered-layers.json"
 }

@@ -1,137 +1,288 @@
 {
-  "totalContractRuntimePngs": 26,
-  "deliveredM1PackagePngs": 12,
-  "pendingRuntimePngs": 14,
-  "assets": [
+  "status": "Art delivery complete for all nine runtime regions",
+  "runtimePngCount": 26,
+  "manifestCount": 9,
+  "runtimeFiles": [
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_000.png",
-      "status": "Delivered M1 candidate"
+      "path": "Assets/Resources/Art/Ground/ground_region_000.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 30454950,
+      "sha256": "fa2f58807fba734bfcea23f7ae4752cff4259e14f0dd1251e7d922225a3c2185"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_001.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_001.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 29574383,
+      "sha256": "ffa643eae8bf8441999cd38d951bb3f24ad55a243eec03b966e59bb0a25581af"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_002.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_002.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 30552497,
+      "sha256": "203d0fdd90586d64314e0c3a979ee684923250a30b9e14fb670c3a9afdb8c722"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_003.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_003.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 19564426,
+      "sha256": "0a9eee558b05bbfdd832d754ebd228ee73e37f4f139de45c8efd7beb3a25715a"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_004.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_004.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 19055051,
+      "sha256": "b9e5c0d819538cb3c586edb577a070859198851707f764abc9f59a7d1d9dedee"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_005.png",
-      "status": "Delivered M1 candidate"
+      "path": "Assets/Resources/Art/Ground/ground_region_005.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 27978288,
+      "sha256": "fac0371c801a3a7b8f79a869f57521896070f490939ceec1d548027f905ff1b9"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_006.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_006.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 23387549,
+      "sha256": "d44275df39c33229ea667485635a7030bdf5634ea7ba44a2776a2a8882114cfb"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_007.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_007.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 22002743,
+      "sha256": "5f1b25bd7975e218a0fe00f8f3cd2ea74b2f948723dceaa7a4cf73ebcdb099e8"
     },
     {
-      "artId": "ART-019",
-      "file": "Assets/Resources/Art/Ground/ground_region_008.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Ground/ground_region_008.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 30835064,
+      "sha256": "e44ec55bbda36d95058bdba395cb5c750bd78a2f0de92a5282a8af32e425263b"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_000.png",
-      "status": "Delivered M1 candidate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_000.png",
+      "width": 4096,
+      "height": 2048,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 7529980,
+      "sha256": "0287f1f6928b88d75ab5896c2c4391f7ec40b52781487fd397d13c6e46280632"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_001.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_001.png",
+      "width": 8192,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 14705760,
+      "sha256": "48db38a05d04e8a84b4de2b659b17b33a2b1b522fdf90ad08341e67f7d6acbb3"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_002.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_002.png",
+      "width": 4096,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 12741981,
+      "sha256": "0cb1c2567fee1fec12098bbb40754b9b031a8d1880c516668cb696b4ae4e039a"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_003.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_003.png",
+      "width": 4096,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 6023254,
+      "sha256": "e6ea1c925c880069c683ab83042b77eb3a3f65e85656e64cb5d4167ddfbd7e9f"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_004.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_004.png",
+      "width": 8192,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 10856760,
+      "sha256": "30edc380ea3441d54d0dcd39c2d7705788a030507c820608b3ff1c733beb7c6a"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_005.png",
-      "status": "Delivered M1 candidate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_005.png",
+      "width": 4096,
+      "height": 2048,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 3165874,
+      "sha256": "2fb683800a42963937c1b223f8f7de69983f92a739a15c6f3a236ee1f70bf8d6"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_006.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_006.png",
+      "width": 2048,
+      "height": 2048,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 2200552,
+      "sha256": "80963f45ab069f86a9dd9adf98e463fb50e2beb2a4dad965c9635912bc27e285"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_007.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_007.png",
+      "width": 4096,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 6826075,
+      "sha256": "dc28823b7ab62e7a959d5640dc0e87cb0a521bb0208ebffc53da0f8b3575ce9a"
     },
     {
-      "artId": "ART-020",
-      "file": "Assets/Resources/Art/Occluders/occluders_region_008.png",
-      "status": "Pending PT-10 gate"
+      "path": "Assets/Resources/Art/Occluders/occluders_region_008.png",
+      "width": 4096,
+      "height": 4096,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 6223687,
+      "sha256": "f7e05f0acd55309a4e79db24f052f4ce0d94594fba5d678b3b1677ed64bae48d"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_north.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_east.png",
+      "bytes": 2335630,
+      "sha256": "b5d7512419535ed2792d11f9784d19bc25d01bbc8aafceef574aa045764e856c",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_east.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_ne.png",
+      "bytes": 88546,
+      "sha256": "69d18e7ca67126b6896aaa363ddc65742271915343e6256d635250cc85ec252c",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_south.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_north.png",
+      "bytes": 3809773,
+      "sha256": "c7f9bbe33f4bcdec14a195e8aedc05b39b9f768b9f406350d2646d3861977a15",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_west.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_nw.png",
+      "bytes": 94726,
+      "sha256": "d89ae3aa2907795e98c54fbe0e7adbdf9f72f9484269505bf621092928a66d06",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_nw.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_se.png",
+      "bytes": 99721,
+      "sha256": "163dcab5dbdb0aae76af0457f7fa20935cc5f254e6e4ff92b201b3d9fe93b43d",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_ne.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_south.png",
+      "bytes": 4056502,
+      "sha256": "15e2db31223e85748fa8cc5c37be455a7e40208ae12fb4c6489dbb530f071615",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_se.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_sw.png",
+      "bytes": 94288,
+      "sha256": "146cb3360e4218e73d892bba8a10b4fab545210fb9e0c991bf150e8bfe7f7a69",
+      "disposition": "Unchanged ART-018"
     },
     {
-      "artId": "ART-018",
-      "file": "Assets/Resources/Art/World/art018_mist_sw.png",
-      "status": "Reused unchanged"
+      "path": "Assets/Resources/Art/World/art018_mist_west.png",
+      "bytes": 2392534,
+      "sha256": "19b104fa94ceb0bff8145723ebf623e40160a683f3a445efef3337ec3e404c41",
+      "disposition": "Unchanged ART-018"
     }
+  ],
+  "regions": [
+    {
+      "regionIndex": 0,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 14
+    },
+    {
+      "regionIndex": 1,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 55
+    },
+    {
+      "regionIndex": 2,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 46
+    },
+    {
+      "regionIndex": 3,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 42
+    },
+    {
+      "regionIndex": 4,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 199
+    },
+    {
+      "regionIndex": 5,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 7
+    },
+    {
+      "regionIndex": 6,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 17
+    },
+    {
+      "regionIndex": 7,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 24
+    },
+    {
+      "regionIndex": 8,
+      "ground": "complete",
+      "occluderAtlas": "complete",
+      "extractionManifest": "complete",
+      "occluderCount": 14
+    }
+  ],
+  "notExecuted": [
+    "Unity import and PlayMode",
+    "Core collision and movement probes",
+    "Build/release verification",
+    "Owner visual/playtest acceptance"
   ]
 }
