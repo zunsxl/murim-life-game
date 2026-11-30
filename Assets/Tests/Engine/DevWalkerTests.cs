@@ -321,7 +321,7 @@ namespace Murim.Tests.Engine
 
             // Wait until both canopies ease back to exact 1.0.
             deadline = Time.realtimeSinceStartup + 5f;
-            while ((prevA < 0.9995f || prevB < 0.9995f) && Time.realtimeSinceStartup < deadline)
+            while ((prevA < 1f || prevB < 1f) && Time.realtimeSinceStartup < deadline)
             {
                 float frameDt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
                 yield return null;
@@ -718,9 +718,9 @@ namespace Murim.Tests.Engine
 
         private IEnumerator PressAndReleaseKey(UnityEngine.InputSystem.Controls.KeyControl key)
         {
-            SetKeys(key.keyCode);
+            Press(key);
             yield return null;
-            SetKeys();
+            Release(key);
             yield return null;
         }
 
