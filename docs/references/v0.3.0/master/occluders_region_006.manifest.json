@@ -1,0 +1,335 @@
+{
+  "regionIndex": 6,
+  "atlasWidthPx": 2048,
+  "atlasHeightPx": 2048,
+  "occluders": [
+    {
+      "id": "region006_boulder_eastbank",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        4960,
+        8443
+      ],
+      "base": {
+        "atlasX": 1680,
+        "atlasY": 948,
+        "widthPx": 272,
+        "heightPx": 192,
+        "masterX0": 4824,
+        "masterY0": 8256
+      }
+    },
+    {
+      "id": "region006_boulder_midriver",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        3093,
+        8853
+      ],
+      "base": {
+        "atlasX": 1380,
+        "atlasY": 944,
+        "widthPx": 296,
+        "heightPx": 196,
+        "masterX0": 2944,
+        "masterY0": 8664
+      }
+    },
+    {
+      "id": "region006_boulder_north",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        2720,
+        7765
+      ],
+      "base": {
+        "atlasX": 212,
+        "atlasY": 656,
+        "widthPx": 216,
+        "heightPx": 160,
+        "masterX0": 2612,
+        "masterY0": 7612
+      }
+    },
+    {
+      "id": "region006_boulder_northwest",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        1280,
+        8240
+      ],
+      "base": {
+        "atlasX": 1008,
+        "atlasY": 924,
+        "widthPx": 368,
+        "heightPx": 216,
+        "masterX0": 1096,
+        "masterY0": 8036
+      }
+    },
+    {
+      "id": "region006_boulder_south",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        4027,
+        9680
+      ],
+      "base": {
+        "atlasX": 504,
+        "atlasY": 912,
+        "widthPx": 500,
+        "heightPx": 228,
+        "masterX0": 3776,
+        "masterY0": 9460
+      }
+    },
+    {
+      "id": "region006_boulder_southwest",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        891,
+        9904
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 652,
+        "widthPx": 208,
+        "heightPx": 164,
+        "masterX0": 788,
+        "masterY0": 9748
+      }
+    },
+    {
+      "id": "region006_fern_island",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        3493,
+        8853
+      ],
+      "base": {
+        "atlasX": 1228,
+        "atlasY": 704,
+        "widthPx": 164,
+        "heightPx": 112,
+        "masterX0": 3420,
+        "masterY0": 8752
+      }
+    },
+    {
+      "id": "region006_fern_meadow",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        2651,
+        8656
+      ],
+      "base": {
+        "atlasX": 432,
+        "atlasY": 692,
+        "widthPx": 132,
+        "heightPx": 124,
+        "masterX0": 2584,
+        "masterY0": 8548
+      }
+    },
+    {
+      "id": "region006_fern_north",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        2293,
+        7696
+      ],
+      "base": {
+        "atlasX": 764,
+        "atlasY": 696,
+        "widthPx": 116,
+        "heightPx": 120,
+        "masterX0": 2244,
+        "masterY0": 7584
+      }
+    },
+    {
+      "id": "region006_fern_northeast",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        4693,
+        7808
+      ],
+      "base": {
+        "atlasX": 884,
+        "atlasY": 700,
+        "widthPx": 140,
+        "heightPx": 116,
+        "masterX0": 4620,
+        "masterY0": 7704
+      }
+    },
+    {
+      "id": "region006_fern_south",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        1664,
+        10261
+      ],
+      "base": {
+        "atlasX": 1396,
+        "atlasY": 704,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 1596,
+        "masterY0": 10160
+      }
+    },
+    {
+      "id": "region006_fern_southwest",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        384,
+        9653
+      ],
+      "base": {
+        "atlasX": 568,
+        "atlasY": 696,
+        "widthPx": 192,
+        "heightPx": 120,
+        "masterX0": 292,
+        "masterY0": 9540
+      }
+    },
+    {
+      "id": "region006_flower_north",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        1371,
+        7707
+      ],
+      "base": {
+        "atlasX": 1636,
+        "atlasY": 1612,
+        "widthPx": 400,
+        "heightPx": 436,
+        "masterX0": 1180,
+        "masterY0": 7288
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 820,
+        "widthPx": 500,
+        "heightPx": 320,
+        "masterX0": 1128,
+        "masterY0": 7256
+      },
+      "fadeRectMasterPx": [
+        1132,
+        7264,
+        1621,
+        7569
+      ]
+    },
+    {
+      "id": "region006_flower_shrub_south",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        4992,
+        9573
+      ],
+      "base": {
+        "atlasX": 1028,
+        "atlasY": 704,
+        "widthPx": 196,
+        "heightPx": 112,
+        "masterX0": 4896,
+        "masterY0": 9472
+      }
+    },
+    {
+      "id": "region006_pine_east",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        5952,
+        8085
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 1544,
+        "widthPx": 576,
+        "heightPx": 504,
+        "masterX0": 5672,
+        "masterY0": 7604
+      },
+      "canopy": {
+        "atlasX": 660,
+        "atlasY": 1176,
+        "widthPx": 688,
+        "heightPx": 364,
+        "masterX0": 5616,
+        "masterY0": 7568
+      },
+      "fadeRectMasterPx": [
+        5623,
+        7575,
+        6297,
+        7928
+      ]
+    },
+    {
+      "id": "region006_pine_southwest",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        400,
+        9461
+      ],
+      "base": {
+        "atlasX": 1144,
+        "atlasY": 1608,
+        "widthPx": 488,
+        "heightPx": 440,
+        "masterX0": 172,
+        "masterY0": 9036
+      },
+      "canopy": {
+        "atlasX": 1352,
+        "atlasY": 1208,
+        "widthPx": 604,
+        "heightPx": 332,
+        "masterX0": 100,
+        "masterY0": 8984
+      },
+      "fadeRectMasterPx": [
+        106,
+        8990,
+        699,
+        9312
+      ]
+    },
+    {
+      "id": "region006_pine_west",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        560,
+        7995
+      ],
+      "base": {
+        "atlasX": 580,
+        "atlasY": 1584,
+        "widthPx": 560,
+        "heightPx": 464,
+        "masterX0": 244,
+        "masterY0": 7552
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1144,
+        "widthPx": 656,
+        "heightPx": 396,
+        "masterX0": 232,
+        "masterY0": 7428
+      },
+      "fadeRectMasterPx": [
+        237,
+        7435,
+        884,
+        7820
+      ]
+    }
+  ]
+}

@@ -5,11 +5,14 @@ namespace Murim.Core.Camera
     /// </summary>
     public readonly struct CameraTunables
     {
-        public const int CurrentSchemaVersion = 2;
+        public const int CurrentSchemaVersion = 3;
 
-        public const float DefaultZoomMax = 2.0f;
+        public const float DefaultZoomMax = 3.0f;
         public const float MinZoomMax = 1.0f;
         public const float MaxZoomMax = 4.0f;
+
+        public const float DefaultZoomDefault = 1.5f;
+        public const float MinZoomDefault = 1.0f;
 
         public const float DefaultWheelZoomStep = 1.10f;
         public const float MinWheelZoomStep = 1.01f;
@@ -29,25 +32,31 @@ namespace Murim.Core.Camera
 
         public static readonly CameraTunables Default = new CameraTunables(
             DefaultZoomMax,
+            DefaultZoomDefault,
             DefaultWheelZoomStep,
             DefaultKeyZoomRatePerSec,
             DefaultKeyPanViewHeightsPerSec,
             DefaultPerimeterMistMarginCu);
 
         public float ZoomMax { get; }
+        public float ZoomDefault { get; }
         public float WheelZoomStep { get; }
         public float KeyZoomRatePerSec { get; }
         public float KeyPanViewHeightsPerSec { get; }
         public float PerimeterMistMarginCu { get; }
 
+        public ViewState LaunchView => new ViewState(0f, 0f, ZoomDefault);
+
         private CameraTunables(
             float zoomMax,
+            float zoomDefault,
             float wheelZoomStep,
             float keyZoomRatePerSec,
             float keyPanViewHeightsPerSec,
             float perimeterMistMarginCu)
         {
             ZoomMax = zoomMax;
+            ZoomDefault = zoomDefault;
             WheelZoomStep = wheelZoomStep;
             KeyZoomRatePerSec = keyZoomRatePerSec;
             KeyPanViewHeightsPerSec = keyPanViewHeightsPerSec;
@@ -58,31 +67,47 @@ namespace Murim.Core.Camera
         /// Validates schema version and inclusive ranges, returning a failure reason naming the offending field.
         /// </summary>
         public static bool TryCreate(
-            int schemaVersion,
-            float zoomMax,
-            float wheelZoomStep,
-            float keyZoomRatePerSec,
-            float keyPanViewHeightsPerSec,
-            float perimeterMistMarginCu,
+            in CameraTunablesFields fields,
             out CameraTunables tunables,
             out string reason)
         {
-            if (schemaVersion != 1 && schemaVersion != CurrentSchemaVersion)
+            if (fields.SchemaVersion != 1 && fields.SchemaVersion != 2 && fields.SchemaVersion != CurrentSchemaVersion)
             {
                 tunables = default;
                 reason = "unsupported schemaVersion";
                 return false;
             }
 
-            if (!TryValidateBaseFields(zoomMax, wheelZoomStep, keyZoomRatePerSec, keyPanViewHeightsPerSec, out reason))
+            if (!TryValidateBaseFields(
+                    fields.ZoomMax,
+                    fields.WheelZoomStep,
+                    fields.KeyZoomRatePerSec,
+                    fields.KeyPanViewHeightsPerSec,
+                    out reason))
             {
                 tunables = default;
                 return false;
             }
 
+            // Versions 1 and 2 ignore ZoomDefault and resolve it to min(1.5, zoomMax).
+            float resolvedZoomDefault = fields.SchemaVersion == CurrentSchemaVersion
+                ? fields.ZoomDefault
+                : (fields.ZoomMax < DefaultZoomDefault ? fields.ZoomMax : DefaultZoomDefault);
+
+            if (fields.SchemaVersion == CurrentSchemaVersion &&
+                !IsInRange(resolvedZoomDefault, MinZoomDefault, fields.ZoomMax))
+            {
+                tunables = default;
+                reason = "invalid zoomDefault";
+                return false;
+            }
+
             // v0.1.0 schemaVersion 1 ignores perimeterMistMarginCu and defaults to 120.0f.
-            float resolvedMargin = schemaVersion == 1 ? DefaultPerimeterMistMarginCu : perimeterMistMarginCu;
-            if (schemaVersion == CurrentSchemaVersion &&
+            float resolvedMargin = fields.SchemaVersion == 1
+                ? DefaultPerimeterMistMarginCu
+                : fields.PerimeterMistMarginCu;
+
+            if (fields.SchemaVersion != 1 &&
                 !IsInRange(resolvedMargin, MinPerimeterMistMarginCu, MaxPerimeterMistMarginCu))
             {
                 tunables = default;
@@ -91,10 +116,11 @@ namespace Murim.Core.Camera
             }
 
             tunables = new CameraTunables(
-                zoomMax,
-                wheelZoomStep,
-                keyZoomRatePerSec,
-                keyPanViewHeightsPerSec,
+                fields.ZoomMax,
+                resolvedZoomDefault,
+                fields.WheelZoomStep,
+                fields.KeyZoomRatePerSec,
+                fields.KeyPanViewHeightsPerSec,
                 resolvedMargin);
             reason = string.Empty;
             return true;

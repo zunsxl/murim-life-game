@@ -1,0 +1,3220 @@
+{
+  "scope": "Offline M1 asset checks; not Unity T-CORE/T-ART or PT-10 execution",
+  "checks": [
+    {
+      "name": "Assets\\Resources\\Art\\Ground\\ground_region_000.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "ground_region_000.png PNG contract",
+      "pass": true,
+      "detail": {
+        "chunks": [
+          "IHDR",
+          "sRGB",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 30535666,
+        "colorType": 2
+      }
+    },
+    {
+      "name": "ground_region_000.png dimensions",
+      "pass": true,
+      "detail": [
+        6144,
+        3456
+      ]
+    },
+    {
+      "name": "Assets\\Resources\\Art\\Ground\\ground_region_005.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "ground_region_005.png PNG contract",
+      "pass": true,
+      "detail": {
+        "chunks": [
+          "IHDR",
+          "sRGB",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 29437248,
+        "colorType": 2
+      }
+    },
+    {
+      "name": "ground_region_005.png dimensions",
+      "pass": true,
+      "detail": [
+        6144,
+        3456
+      ]
+    },
+    {
+      "name": "Assets\\Resources\\Art\\Occluders\\occluders_region_000.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "occluders_region_000.png PNG contract",
+      "pass": true,
+      "detail": {
+        "chunks": [
+          "IHDR",
+          "sRGB",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 7258819,
+        "colorType": 6
+      }
+    },
+    {
+      "name": "Assets\\Resources\\Art\\Occluders\\occluders_region_005.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "occluders_region_005.png PNG contract",
+      "pass": true,
+      "detail": {
+        "chunks": [
+          "IHDR",
+          "sRGB",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IDAT",
+          "IEND"
+        ],
+        "bytes": 3058953,
+        "colorType": 6
+      }
+    },
+    {
+      "name": "docs\\references\\v0.3.0\\master\\region_000_master.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "docs\\references\\v0.3.0\\master\\region_005_master.png lossless encoding",
+      "pass": true,
+      "detail": "Decoded pixel hash before/after encoding"
+    },
+    {
+      "name": "000 atlas dimensions",
+      "pass": true,
+      "detail": [
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "region000_pine_hero ownership",
+      "pass": true,
+      "detail": [
+        -35.9375,
+        -4.0625
+      ]
+    },
+    {
+      "name": "region000_pine_hero base alignment",
+      "pass": true,
+      "detail": [
+        3056,
+        1224,
+        356,
+        360,
+        8904,
+        4844
+      ]
+    },
+    {
+      "name": "region000_pine_hero base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_pine_hero base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_pine_hero base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_pine_hero base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_pine_hero base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_pine_hero canopy alignment",
+      "pass": true,
+      "detail": [
+        844,
+        1636,
+        588,
+        292,
+        8788,
+        4776
+      ]
+    },
+    {
+      "name": "region000_pine_hero canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_pine_hero canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_pine_hero canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_pine_hero canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_pine_hero canopy local width",
+      "pass": true,
+      "detail": 588
+    },
+    {
+      "name": "region000_pine_hero canopy fade coverage",
+      "pass": true,
+      "detail": [
+        8793,
+        4784,
+        9371,
+        5062
+      ]
+    },
+    {
+      "name": "region000_flower_nw ownership",
+      "pass": true,
+      "detail": [
+        -847.5,
+        265.0
+      ]
+    },
+    {
+      "name": "region000_flower_nw base alignment",
+      "pass": true,
+      "detail": [
+        2992,
+        0,
+        700,
+        556,
+        6156,
+        3796
+      ]
+    },
+    {
+      "name": "region000_flower_nw base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_flower_nw base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_flower_nw base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_flower_nw base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_flower_nw base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_flower_nw canopy alignment",
+      "pass": true,
+      "detail": [
+        0,
+        668,
+        752,
+        552,
+        6104,
+        3744
+      ]
+    },
+    {
+      "name": "region000_flower_nw canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_flower_nw canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_flower_nw canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_flower_nw canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_flower_nw canopy local width",
+      "pass": true,
+      "detail": 752
+    },
+    {
+      "name": "region000_flower_nw canopy fade coverage",
+      "pass": true,
+      "detail": [
+        6111,
+        3749,
+        6851,
+        4151
+      ]
+    },
+    {
+      "name": "region000_tree_west ownership",
+      "pass": true,
+      "detail": [
+        -622.5,
+        107.5
+      ]
+    },
+    {
+      "name": "region000_tree_west base alignment",
+      "pass": true,
+      "detail": [
+        1792,
+        1224,
+        408,
+        384,
+        7040,
+        4468
+      ]
+    },
+    {
+      "name": "region000_tree_west base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_tree_west base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_tree_west base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_tree_west base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_tree_west base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_tree_west canopy alignment",
+      "pass": true,
+      "detail": [
+        1168,
+        1224,
+        620,
+        388,
+        6928,
+        4280
+      ]
+    },
+    {
+      "name": "region000_tree_west canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_tree_west canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_tree_west canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_tree_west canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_tree_west canopy local width",
+      "pass": true,
+      "detail": 620
+    },
+    {
+      "name": "region000_tree_west canopy fade coverage",
+      "pass": true,
+      "detail": [
+        6936,
+        4286,
+        7542,
+        4661
+      ]
+    },
+    {
+      "name": "region000_crag_west ownership",
+      "pass": true,
+      "detail": [
+        -685.0,
+        -72.5
+      ]
+    },
+    {
+      "name": "region000_crag_west base alignment",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        1444,
+        664,
+        6312,
+        4768
+      ]
+    },
+    {
+      "name": "region000_crag_west base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_crag_west base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_crag_west base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_crag_west base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_crag_west base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_crag_rear ownership",
+      "pass": true,
+      "detail": [
+        -291.25,
+        325.0
+      ]
+    },
+    {
+      "name": "region000_crag_rear base alignment",
+      "pass": true,
+      "detail": [
+        1448,
+        0,
+        1048,
+        608,
+        7760,
+        3544
+      ]
+    },
+    {
+      "name": "region000_crag_rear base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_crag_rear base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_crag_rear base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_crag_rear base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_crag_rear base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_crag_river ownership",
+      "pass": true,
+      "detail": [
+        527.5,
+        -303.75
+      ]
+    },
+    {
+      "name": "region000_crag_river base alignment",
+      "pass": true,
+      "detail": [
+        2556,
+        668,
+        1068,
+        412,
+        10372,
+        5800
+      ]
+    },
+    {
+      "name": "region000_crag_river base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_crag_river base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_crag_river base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_crag_river base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_crag_river base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_crag_south ownership",
+      "pass": true,
+      "detail": [
+        -585.0,
+        -480.0
+      ]
+    },
+    {
+      "name": "region000_crag_south base alignment",
+      "pass": true,
+      "detail": [
+        0,
+        1224,
+        1164,
+        408,
+        6764,
+        6348
+      ]
+    },
+    {
+      "name": "region000_crag_south base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_crag_south base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_crag_south base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_crag_south base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_crag_south base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_rear_01 ownership",
+      "pass": true,
+      "detail": [
+        213.4375,
+        235.3125
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_01 base alignment",
+      "pass": true,
+      "detail": [
+        1436,
+        1636,
+        116,
+        292,
+        9816,
+        4148
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_01 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_01 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_01 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_01 base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_01 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy alignment",
+      "pass": true,
+      "detail": [
+        2132,
+        668,
+        420,
+        424,
+        9620,
+        3732
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy local width",
+      "pass": true,
+      "detail": 420
+    },
+    {
+      "name": "region000_bamboo_rear_01 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        9630,
+        3740,
+        10029,
+        4152
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_02 ownership",
+      "pass": true,
+      "detail": [
+        282.8125,
+        224.375
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_02 base alignment",
+      "pass": true,
+      "detail": [
+        2572,
+        1224,
+        480,
+        360,
+        9892,
+        4148
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_02 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_02 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_02 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_02 base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_02 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy alignment",
+      "pass": true,
+      "detail": [
+        2500,
+        0,
+        488,
+        560,
+        9892,
+        3596
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy local width",
+      "pass": true,
+      "detail": 488
+    },
+    {
+      "name": "region000_bamboo_rear_02 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        9899,
+        3603,
+        10375,
+        4152
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_03 ownership",
+      "pass": true,
+      "detail": [
+        396.25,
+        216.5625
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_03 base alignment",
+      "pass": true,
+      "detail": [
+        3416,
+        1224,
+        332,
+        356,
+        10320,
+        4148
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_03 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_03 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_03 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_03 base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_03 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy alignment",
+      "pass": true,
+      "detail": [
+        1264,
+        668,
+        408,
+        524,
+        10300,
+        3632
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy local width",
+      "pass": true,
+      "detail": 408
+    },
+    {
+      "name": "region000_bamboo_rear_03 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        10307,
+        3640,
+        10703,
+        4152
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_04 ownership",
+      "pass": true,
+      "detail": [
+        475.625,
+        265.3125
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_04 base alignment",
+      "pass": true,
+      "detail": [
+        1556,
+        1636,
+        280,
+        196,
+        10600,
+        4148
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_04 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_04 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_04 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_04 base opaque interior",
+      "pass": true,
+      "detail": 254
+    },
+    {
+      "name": "region000_bamboo_rear_04 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy alignment",
+      "pass": true,
+      "detail": [
+        2204,
+        1224,
+        364,
+        372,
+        10628,
+        3784
+      ]
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy opaque interior",
+      "pass": true,
+      "detail": 253
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy local width",
+      "pass": true,
+      "detail": 364
+    },
+    {
+      "name": "region000_bamboo_rear_04 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        10632,
+        3790,
+        10985,
+        4152
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_01 ownership",
+      "pass": true,
+      "detail": [
+        755.0,
+        -54.0625
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base alignment",
+      "pass": true,
+      "detail": [
+        0,
+        1636,
+        464,
+        352,
+        11424,
+        5016
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_gorge_01 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy alignment",
+      "pass": true,
+      "detail": [
+        1676,
+        668,
+        452,
+        448,
+        11448,
+        4576
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy local width",
+      "pass": true,
+      "detail": 452
+    },
+    {
+      "name": "region000_bamboo_gorge_01 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        11460,
+        4583,
+        11894,
+        5020
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_02 ownership",
+      "pass": true,
+      "detail": [
+        883.75,
+        -53.4375
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base alignment",
+      "pass": true,
+      "detail": [
+        468,
+        1636,
+        372,
+        352,
+        11840,
+        5016
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_gorge_02 base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy alignment",
+      "pass": true,
+      "detail": [
+        756,
+        668,
+        504,
+        548,
+        11752,
+        4476
+      ]
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy local width",
+      "pass": true,
+      "detail": 504
+    },
+    {
+      "name": "region000_bamboo_gorge_02 canopy fade coverage",
+      "pass": true,
+      "detail": [
+        11758,
+        4485,
+        12249,
+        5020
+      ]
+    },
+    {
+      "name": "region000_fern_west ownership",
+      "pass": true,
+      "detail": [
+        -697.5,
+        -116.25
+      ]
+    },
+    {
+      "name": "region000_fern_west base alignment",
+      "pass": true,
+      "detail": [
+        1840,
+        1636,
+        368,
+        120,
+        6796,
+        5448
+      ]
+    },
+    {
+      "name": "region000_fern_west base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region000_fern_west base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region000_fern_west base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region000_fern_west base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region000_fern_west base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "000 atlas gaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Rear grove four local units",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "005 atlas dimensions",
+      "pass": true,
+      "detail": [
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "region005_pine_meadow ownership",
+      "pass": true,
+      "detail": [
+        590.0,
+        -1033.75
+      ]
+    },
+    {
+      "name": "region005_pine_meadow base alignment",
+      "pass": true,
+      "detail": [
+        2132,
+        0,
+        596,
+        524,
+        10792,
+        7976
+      ]
+    },
+    {
+      "name": "region005_pine_meadow base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_meadow base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_meadow base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_meadow base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_meadow base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_pine_meadow canopy alignment",
+      "pass": true,
+      "detail": [
+        1584,
+        592,
+        888,
+        416,
+        10668,
+        7888
+      ]
+    },
+    {
+      "name": "region005_pine_meadow canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_meadow canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_meadow canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_meadow canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_meadow canopy local width",
+      "pass": true,
+      "detail": 888
+    },
+    {
+      "name": "region005_pine_meadow canopy fade coverage",
+      "pass": true,
+      "detail": [
+        10674,
+        7896,
+        11550,
+        8298
+      ]
+    },
+    {
+      "name": "region005_pine_southwest ownership",
+      "pass": true,
+      "detail": [
+        -585.0,
+        -1520.0
+      ]
+    },
+    {
+      "name": "region005_pine_southwest base alignment",
+      "pass": true,
+      "detail": [
+        2732,
+        0,
+        676,
+        436,
+        6968,
+        9620
+      ]
+    },
+    {
+      "name": "region005_pine_southwest base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_southwest base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_southwest base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_southwest base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_southwest base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_pine_southwest canopy alignment",
+      "pass": true,
+      "detail": [
+        856,
+        1020,
+        1020,
+        356,
+        6832,
+        9528
+      ]
+    },
+    {
+      "name": "region005_pine_southwest canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_southwest canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_southwest canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_southwest canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_southwest canopy local width",
+      "pass": true,
+      "detail": 1020
+    },
+    {
+      "name": "region005_pine_southwest canopy fade coverage",
+      "pass": true,
+      "detail": [
+        6838,
+        9536,
+        7844,
+        9863
+      ]
+    },
+    {
+      "name": "region005_pine_southeast ownership",
+      "pass": true,
+      "detail": [
+        452.5,
+        -1430.0
+      ]
+    },
+    {
+      "name": "region005_pine_southeast base alignment",
+      "pass": true,
+      "detail": [
+        1584,
+        0,
+        544,
+        528,
+        10416,
+        9240
+      ]
+    },
+    {
+      "name": "region005_pine_southeast base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_southeast base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_southeast base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_southeast base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_southeast base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_pine_southeast canopy alignment",
+      "pass": true,
+      "detail": [
+        0,
+        1020,
+        852,
+        400,
+        10256,
+        9176
+      ]
+    },
+    {
+      "name": "region005_pine_southeast canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_pine_southeast canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_pine_southeast canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_pine_southeast canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_pine_southeast canopy local width",
+      "pass": true,
+      "detail": 852
+    },
+    {
+      "name": "region005_pine_southeast canopy fade coverage",
+      "pass": true,
+      "detail": [
+        10263,
+        9183,
+        11103,
+        9571
+      ]
+    },
+    {
+      "name": "region005_flower_south ownership",
+      "pass": true,
+      "detail": [
+        177.5,
+        -1595.0
+      ]
+    },
+    {
+      "name": "region005_flower_south base alignment",
+      "pass": true,
+      "detail": [
+        0,
+        0,
+        792,
+        588,
+        9388,
+        9708
+      ]
+    },
+    {
+      "name": "region005_flower_south base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_flower_south base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_flower_south base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_flower_south base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_flower_south base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_flower_south canopy alignment",
+      "pass": true,
+      "detail": [
+        0,
+        592,
+        792,
+        424,
+        9388,
+        9668
+      ]
+    },
+    {
+      "name": "region005_flower_south canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_flower_south canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_flower_south canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_flower_south canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_flower_south canopy local width",
+      "pass": true,
+      "detail": 792
+    },
+    {
+      "name": "region005_flower_south canopy fade coverage",
+      "pass": true,
+      "detail": [
+        9393,
+        9673,
+        10175,
+        10088
+      ]
+    },
+    {
+      "name": "region005_flower_east ownership",
+      "pass": true,
+      "detail": [
+        877.5,
+        -1150.0
+      ]
+    },
+    {
+      "name": "region005_flower_east base alignment",
+      "pass": true,
+      "detail": [
+        796,
+        0,
+        784,
+        580,
+        11632,
+        8296
+      ]
+    },
+    {
+      "name": "region005_flower_east base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_flower_east base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_flower_east base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_flower_east base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_flower_east base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_flower_east canopy alignment",
+      "pass": true,
+      "detail": [
+        796,
+        592,
+        784,
+        420,
+        11632,
+        8256
+      ]
+    },
+    {
+      "name": "region005_flower_east canopy bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_flower_east canopy exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_flower_east canopy transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_flower_east canopy opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_flower_east canopy local width",
+      "pass": true,
+      "detail": 784
+    },
+    {
+      "name": "region005_flower_east canopy fade coverage",
+      "pass": true,
+      "detail": [
+        11638,
+        8261,
+        12410,
+        8669
+      ]
+    },
+    {
+      "name": "region005_crag_meadow ownership",
+      "pass": true,
+      "detail": [
+        315.0,
+        -1212.5
+      ]
+    },
+    {
+      "name": "region005_crag_meadow base alignment",
+      "pass": true,
+      "detail": [
+        2476,
+        592,
+        1088,
+        408,
+        9680,
+        8712
+      ]
+    },
+    {
+      "name": "region005_crag_meadow base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_crag_meadow base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_crag_meadow base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_crag_meadow base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_crag_meadow base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "region005_fern_east ownership",
+      "pass": true,
+      "detail": [
+        815.0,
+        -1185.0
+      ]
+    },
+    {
+      "name": "region005_fern_east base alignment",
+      "pass": true,
+      "detail": [
+        1880,
+        1020,
+        160,
+        120,
+        11744,
+        8864
+      ]
+    },
+    {
+      "name": "region005_fern_east base bounds",
+      "pass": true,
+      "detail": "Atlas and master bounds"
+    },
+    {
+      "name": "region005_fern_east base exact packed pixels",
+      "pass": true,
+      "detail": "Atlas pixels equal the registered source layer"
+    },
+    {
+      "name": "region005_fern_east base transparent padding",
+      "pass": true,
+      "detail": "Four pixels of alpha=0 on every side"
+    },
+    {
+      "name": "region005_fern_east base opaque interior",
+      "pass": true,
+      "detail": 255
+    },
+    {
+      "name": "region005_fern_east base anchor contact",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "name": "005 atlas gaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "000 south / 005 north ground seam",
+      "pass": true,
+      "detail": {
+        "meanAbsoluteChannelDifference": 5.674153645833333,
+        "threshold": 16
+      }
+    },
+    {
+      "name": "000 ford sample luminance",
+      "pass": true,
+      "detail": {
+        "ford": 163.59854526367187,
+        "deep": 124.44272348632812,
+        "ratio": 1.314649347751101
+      }
+    },
+    {
+      "name": "005 ford sample luminance",
+      "pass": true,
+      "detail": {
+        "ford": 162.85205844726562,
+        "deep": 84.46461655273436,
+        "ratio": 1.9280506452733508
+      }
+    },
+    {
+      "name": "art018_mist_east.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "f852cf3ed512af154a19d5f71347cfa2489b5659",
+        "actualGitBlob": "f852cf3ed512af154a19d5f71347cfa2489b5659"
+      }
+    },
+    {
+      "name": "art018_mist_ne.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "01f1cdca731cf5f44602a34af098745fbc28dc5d",
+        "actualGitBlob": "01f1cdca731cf5f44602a34af098745fbc28dc5d"
+      }
+    },
+    {
+      "name": "art018_mist_north.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "56b710483e74682a546429b6257bcde1eabc67fd",
+        "actualGitBlob": "56b710483e74682a546429b6257bcde1eabc67fd"
+      }
+    },
+    {
+      "name": "art018_mist_nw.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "62d4b0e410c003a6de2b52b23a4ae721ce74a2cc",
+        "actualGitBlob": "62d4b0e410c003a6de2b52b23a4ae721ce74a2cc"
+      }
+    },
+    {
+      "name": "art018_mist_se.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "3f809eae76635b77ae8a62dd08ff5d62ee40c13a",
+        "actualGitBlob": "3f809eae76635b77ae8a62dd08ff5d62ee40c13a"
+      }
+    },
+    {
+      "name": "art018_mist_south.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "42b3df96d528d6fecdd5ad16a02bb12ced3e3a01",
+        "actualGitBlob": "42b3df96d528d6fecdd5ad16a02bb12ced3e3a01"
+      }
+    },
+    {
+      "name": "art018_mist_sw.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "a06b1c4052548044921c7a4c0dec17fcec6b81c7",
+        "actualGitBlob": "a06b1c4052548044921c7a4c0dec17fcec6b81c7"
+      }
+    },
+    {
+      "name": "art018_mist_west.png unchanged reuse",
+      "pass": true,
+      "detail": {
+        "expectedGitBlob": "82cfeb97a18a6d47fb5b3cf47817317aa5990f83",
+        "actualGitBlob": "82cfeb97a18a6d47fb5b3cf47817317aa5990f83"
+      }
+    },
+    {
+      "name": "M1 runtime file set",
+      "pass": true,
+      "detail": "2 ground + 2 atlases + 8 unchanged mist"
+    }
+  ],
+  "files": [
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_000.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 30535666,
+      "sha256": "1d7bc144ab22ead17332c52856fc6c1a41cb0bd9af4435729263565b42df6bea"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_005.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 29437248,
+      "sha256": "24e5858a795b2f7f4992cb48b89c0703e8dd5c61b5caca6561419f33e65d9c0f"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_000.png",
+      "width": 4096,
+      "height": 2048,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 7258819,
+      "sha256": "9af6827fef618e39cae7f0c98dc80768518ba4d86e898268b85d0180cab43d55"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_005.png",
+      "width": 4096,
+      "height": 2048,
+      "bitDepth": 8,
+      "colorType": 6,
+      "bytes": 3058953,
+      "sha256": "78be6d472cf5322a2aba009e001266e315161fe673174fc15720ff72992447f7"
+    },
+    {
+      "path": "docs/references/v0.3.0/master/region_000_master.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 32325520,
+      "sha256": "f9b60101a56f225ddfe76d39a9a190c733c8a901d862cf806fd09336475c7acb"
+    },
+    {
+      "path": "docs/references/v0.3.0/master/region_005_master.png",
+      "width": 6144,
+      "height": 3456,
+      "bitDepth": 8,
+      "colorType": 2,
+      "bytes": 30394716,
+      "sha256": "ba81c6a1f5ded58a9caf5fd7f71ba93cd3066a1ff9c54e291715e82ea9b1f25a"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_east.png",
+      "bytes": 2335630,
+      "sha256": "b5d7512419535ed2792d11f9784d19bc25d01bbc8aafceef574aa045764e856c",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_ne.png",
+      "bytes": 88546,
+      "sha256": "69d18e7ca67126b6896aaa363ddc65742271915343e6256d635250cc85ec252c",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_north.png",
+      "bytes": 3809773,
+      "sha256": "c7f9bbe33f4bcdec14a195e8aedc05b39b9f768b9f406350d2646d3861977a15",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_nw.png",
+      "bytes": 94726,
+      "sha256": "d89ae3aa2907795e98c54fbe0e7adbdf9f72f9484269505bf621092928a66d06",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_se.png",
+      "bytes": 99721,
+      "sha256": "163dcab5dbdb0aae76af0457f7fa20935cc5f254e6e4ff92b201b3d9fe93b43d",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_south.png",
+      "bytes": 4056502,
+      "sha256": "15e2db31223e85748fa8cc5c37be455a7e40208ae12fb4c6489dbb530f071615",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_sw.png",
+      "bytes": 94288,
+      "sha256": "146cb3360e4218e73d892bba8a10b4fab545210fb9e0c991bf150e8bfe7f7a69",
+      "disposition": "Unchanged ART-018"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_west.png",
+      "bytes": 2392534,
+      "sha256": "19b104fa94ceb0bff8145723ebf623e40160a683f3a445efef3337ec3e404c41",
+      "disposition": "Unchanged ART-018"
+    }
+  ],
+  "objects": [
+    {
+      "id": "region000_pine_hero",
+      "anchorCu": [
+        -35.9375,
+        -4.0625
+      ],
+      "paintedHeightCu": 129.375
+    },
+    {
+      "id": "region000_flower_nw",
+      "anchorCu": [
+        -847.5,
+        265.0
+      ],
+      "paintedHeightCu": 185.625
+    },
+    {
+      "id": "region000_tree_west",
+      "anchorCu": [
+        -622.5,
+        107.5
+      ],
+      "paintedHeightCu": 174.6875
+    },
+    {
+      "id": "region000_crag_west",
+      "anchorCu": [
+        -685.0,
+        -72.5
+      ],
+      "paintedHeightCu": 202.1875
+    },
+    {
+      "id": "region000_crag_rear",
+      "anchorCu": [
+        -291.25,
+        325.0
+      ],
+      "paintedHeightCu": 187.1875
+    },
+    {
+      "id": "region000_crag_river",
+      "anchorCu": [
+        527.5,
+        -303.75
+      ],
+      "paintedHeightCu": 125.0
+    },
+    {
+      "id": "region000_crag_south",
+      "anchorCu": [
+        -585.0,
+        -480.0
+      ],
+      "paintedHeightCu": 124.375
+    },
+    {
+      "id": "region000_bamboo_rear_01",
+      "anchorCu": [
+        213.4375,
+        235.3125
+      ],
+      "paintedHeightCu": 216.25
+    },
+    {
+      "id": "region000_bamboo_rear_02",
+      "anchorCu": [
+        282.8125,
+        224.375
+      ],
+      "paintedHeightCu": 280.625
+    },
+    {
+      "id": "region000_bamboo_rear_03",
+      "anchorCu": [
+        396.25,
+        216.5625
+      ],
+      "paintedHeightCu": 268.125
+    },
+    {
+      "id": "region000_bamboo_rear_04",
+      "anchorCu": [
+        475.625,
+        265.3125
+      ],
+      "paintedHeightCu": 170.625
+    },
+    {
+      "id": "region000_bamboo_gorge_01",
+      "anchorCu": [
+        755.0,
+        -54.0625
+      ],
+      "paintedHeightCu": 243.125
+    },
+    {
+      "id": "region000_bamboo_gorge_02",
+      "anchorCu": [
+        883.75,
+        -53.4375
+      ],
+      "paintedHeightCu": 273.75
+    },
+    {
+      "id": "region000_fern_west",
+      "anchorCu": [
+        -697.5,
+        -116.25
+      ],
+      "paintedHeightCu": 33.125
+    },
+    {
+      "id": "region005_pine_meadow",
+      "anchorCu": [
+        590.0,
+        -1033.75
+      ],
+      "paintedHeightCu": 186.875
+    },
+    {
+      "id": "region005_pine_southwest",
+      "anchorCu": [
+        -585.0,
+        -1520.0
+      ],
+      "paintedHeightCu": 160.3125
+    },
+    {
+      "id": "region005_pine_southeast",
+      "anchorCu": [
+        452.5,
+        -1430.0
+      ],
+      "paintedHeightCu": 180.625
+    },
+    {
+      "id": "region005_flower_south",
+      "anchorCu": [
+        177.5,
+        -1595.0
+      ],
+      "paintedHeightCu": 193.125
+    },
+    {
+      "id": "region005_flower_east",
+      "anchorCu": [
+        877.5,
+        -1150.0
+      ],
+      "paintedHeightCu": 189.375
+    },
+    {
+      "id": "region005_crag_meadow",
+      "anchorCu": [
+        315.0,
+        -1212.5
+      ],
+      "paintedHeightCu": 124.375
+    },
+    {
+      "id": "region005_fern_east",
+      "anchorCu": [
+        815.0,
+        -1185.0
+      ],
+      "paintedHeightCu": 34.0625
+    }
+  ],
+  "fordSamples": [
+    {
+      "regionIndex": 0,
+      "ford": "F2",
+      "shallowSampleMasterPx": [
+        9044,
+        5976
+      ],
+      "deepSampleMasterPx": [
+        9624,
+        5756
+      ],
+      "sampleSizePx": [
+        64,
+        64
+      ],
+      "luminanceRatio": 1.314649347751101,
+      "note": "Artwork sample locations for implementer; walk probes and collision validation are not authored or executed here."
+    },
+    {
+      "regionIndex": 5,
+      "ford": "F1",
+      "shallowSampleMasterPx": [
+        6964,
+        9152
+      ],
+      "deepSampleMasterPx": [
+        6864,
+        8672
+      ],
+      "sampleSizePx": [
+        64,
+        64
+      ],
+      "luminanceRatio": 1.9280506452733508,
+      "note": "Artwork sample locations for implementer; walk probes and collision validation are not authored or executed here."
+    }
+  ],
+  "passed": 274,
+  "failed": 0
+}

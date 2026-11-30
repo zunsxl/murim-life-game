@@ -1,0 +1,43 @@
+{
+  "scope": "Exact decoded-pixel reconstruction of the complete 18432x10368 authoring canvas from all nine published regional crops",
+  "checks": [
+    {
+      "regionIndex": 8,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 1,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 2,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 7,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 0,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 3,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 6,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 5,
+      "matchesFullCanvas": true
+    },
+    {
+      "regionIndex": 4,
+      "matchesFullCanvas": true
+    }
+  ],
+  "passed": 9,
+  "failed": 0
+}
