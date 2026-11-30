@@ -24,6 +24,7 @@ namespace Murim.View
         public Camera MainCamera => _mainCamera;
         public LetterboxViewport LetterboxViewport => _letterboxViewport;
         public CameraInputReader InputReader => _inputReader;
+        public bool SuppressPanAndReset { get; set; }
 
         /// <summary>
         /// Binds camera dependencies and applies the initial default framing and letterboxed viewport.
@@ -58,7 +59,20 @@ namespace Murim.View
         /// </summary>
         public void StepAndApply(in CameraInput input)
         {
-            _state = CameraRules.Step(in _state, in input, in _tunables);
+            CameraInput effective = input;
+            if (SuppressPanAndReset)
+            {
+                effective.PanLeft = false;
+                effective.PanRight = false;
+                effective.PanUp = false;
+                effective.PanDown = false;
+                effective.DragHeld = false;
+                effective.DragDeltaU = 0f;
+                effective.DragDeltaV = 0f;
+                effective.ResetPressed = false;
+            }
+
+            _state = CameraRules.Step(in _state, in effective, in _tunables);
             ApplyState();
         }
 

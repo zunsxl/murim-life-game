@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using Murim.Core.World;
 using Murim.View;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
@@ -13,21 +14,35 @@ namespace Murim.Editor
     {
         public const string ValleyScenePath = "Assets/Scenes/Valley.unity";
         public const string WorldArtDirectory = "Assets/Resources/Art/World";
+        public const string GroundArtDirectory = "Assets/Resources/Art/Ground";
+        public const string OccludersArtDirectory = "Assets/Resources/Art/Occluders";
         public const string OutputExecutablePath = "Builds/Windows/MurimLifeGame.exe";
-        public const string BuildReportPath = "artifacts/build/v0.2.0-build-report.json";
+        public const string BuildReportPath = "artifacts/build/v0.3.0-build-report.json";
 
-        public static readonly string[] RequiredWorldTileFiles = CreateRequiredWorldTileFiles();
+        public static readonly string[] RequiredArtFiles = CreateRequiredArtFiles();
 
-        private static string[] CreateRequiredWorldTileFiles()
+        private static string[] CreateRequiredArtFiles()
         {
-            WorldSpriteEntry[] entries = WorldMapTable.Entries;
-            var files = new string[entries.Length];
-            for (int i = 0; i < entries.Length; i++)
+            WorldSpriteEntry[] mistEntries = WorldMapTable.Entries;
+            RegionData[] regions = WorldData.Shipped.Regions;
+            var files = new List<string>(mistEntries.Length + (regions.Length * 2));
+
+            for (int i = 0; i < mistEntries.Length; i++)
             {
-                files[i] = entries[i].ResourceName + ".png";
+                files.Add(WorldArtDirectory + "/" + mistEntries[i].ResourceName + ".png");
             }
 
-            return files;
+            for (int i = 0; i < regions.Length; i++)
+            {
+                files.Add(GroundArtDirectory + "/" + regions[i].GroundResource + ".png");
+            }
+
+            for (int i = 0; i < regions.Length; i++)
+            {
+                files.Add(OccludersArtDirectory + "/" + regions[i].OccluderAtlasResource + ".png");
+            }
+
+            return files.ToArray();
         }
 
         [Serializable]
@@ -52,16 +67,15 @@ namespace Murim.Editor
             };
         }
 
-        public static List<string> FindMissingWorldTiles()
+        public static List<string> FindMissingArt()
         {
             var missing = new List<string>();
-            for (int i = 0; i < RequiredWorldTileFiles.Length; i++)
+            for (int i = 0; i < RequiredArtFiles.Length; i++)
             {
-                string fileName = RequiredWorldTileFiles[i];
-                string path = Path.Combine(WorldArtDirectory, fileName);
+                string path = RequiredArtFiles[i];
                 if (!File.Exists(path))
                 {
-                    missing.Add(fileName);
+                    missing.Add(path);
                 }
             }
 
@@ -96,12 +110,12 @@ namespace Murim.Editor
                 throw new FileNotFoundException($"Required scene missing: {ValleyScenePath}");
             }
 
-            List<string> missingTiles = FindMissingWorldTiles();
-            if (missingTiles.Count > 0)
+            List<string> missingArt = FindMissingArt();
+            if (missingArt.Count > 0)
             {
-                string missingList = string.Join(", ", missingTiles);
-                Debug.LogError($"Build aborted; missing required World art tiles: {missingList}");
-                throw new InvalidOperationException($"Missing required World art tiles ({missingTiles.Count}): {missingList}");
+                string missingList = string.Join(", ", missingArt);
+                Debug.LogError($"Build aborted; missing required art: {missingList}");
+                throw new InvalidOperationException($"Missing required art ({missingArt.Count}): {missingList}");
             }
         }
 

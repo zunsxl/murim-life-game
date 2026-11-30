@@ -1,7 +1,4 @@
 using System;
-using System.IO;
-using System.Security;
-using System.Text;
 using Murim.Core.Camera;
 using UnityEngine;
 
@@ -13,7 +10,6 @@ namespace Murim.View
     public static class CameraConfigLoader
     {
         private const string ConfigFileName = "camera.json";
-        private const long MaxConfigBytes = 65536;
 
         [Serializable]
         private sealed class CameraConfigDto
@@ -33,12 +29,12 @@ namespace Murim.View
         /// </summary>
         public static CameraTunables Load(string dataDirectory)
         {
-            if (!TryReadConfigText(dataDirectory, out string jsonText, out string readReason))
+            if (!JsonConfigFile.TryReadText(dataDirectory, ConfigFileName, out string jsonText, out string readReason))
             {
                 return WarnFallback(readReason);
             }
 
-            if (!TryParseConfigDto(jsonText, out CameraConfigDto dto, out string parseReason))
+            if (!JsonConfigFile.TryParse(jsonText, out CameraConfigDto dto, out string parseReason))
             {
                 return WarnFallback(parseReason);
             }
@@ -60,83 +56,6 @@ namespace Murim.View
             }
 
             return tunables;
-        }
-
-        private static bool TryReadConfigText(string dataDirectory, out string jsonText, out string reason)
-        {
-            jsonText = null;
-            reason = null;
-
-            if (string.IsNullOrWhiteSpace(dataDirectory))
-            {
-                reason = "missing";
-                return false;
-            }
-
-            string filePath = Path.Combine(dataDirectory, ConfigFileName);
-            try
-            {
-                if (!File.Exists(filePath))
-                {
-                    reason = "missing";
-                    return false;
-                }
-
-                var fileInfo = new FileInfo(filePath);
-                if (fileInfo.Length > MaxConfigBytes)
-                {
-                    reason = "too large";
-                    return false;
-                }
-
-                jsonText = File.ReadAllText(filePath, Encoding.UTF8);
-                return true;
-            }
-            catch (IOException)
-            {
-                reason = "unreadable";
-                return false;
-            }
-            catch (UnauthorizedAccessException)
-            {
-                reason = "unreadable";
-                return false;
-            }
-            catch (SecurityException)
-            {
-                reason = "unreadable";
-                return false;
-            }
-        }
-
-        private static bool TryParseConfigDto(string jsonText, out CameraConfigDto dto, out string reason)
-        {
-            dto = null;
-            reason = null;
-
-            if (string.IsNullOrWhiteSpace(jsonText))
-            {
-                reason = "malformed";
-                return false;
-            }
-
-            try
-            {
-                dto = JsonUtility.FromJson<CameraConfigDto>(jsonText);
-            }
-            catch (ArgumentException)
-            {
-                reason = "malformed";
-                return false;
-            }
-
-            if (dto == null)
-            {
-                reason = "malformed";
-                return false;
-            }
-
-            return true;
         }
 
         private static CameraTunables WarnFallback(string reason)

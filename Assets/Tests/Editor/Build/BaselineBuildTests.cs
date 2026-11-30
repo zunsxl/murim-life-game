@@ -17,7 +17,7 @@ namespace Murim.Tests.Editor.Build
     public sealed class BaselineBuildTests
     {
         [Test]
-        public void T_BLD_01_BuildWindowsReleaseRequiresAllWorldTilesAndUsesReleaseOptions()
+        public void T_BLD_01_BuildWindowsReleaseRequiresAllArtFilesAndUsesReleaseOptions()
         {
             // T-BLD-01
             BuildPlayerOptions buildOptions = BuildScript.CreateWindowsReleaseBuildOptions();
@@ -25,25 +25,24 @@ namespace Murim.Tests.Editor.Build
             Assert.That(buildOptions.target, Is.EqualTo(BuildTarget.StandaloneWindows64));
             Assert.That(buildOptions.locationPathName, Is.EqualTo(BuildScript.OutputExecutablePath));
             Assert.That(buildOptions.options, Is.EqualTo(BuildOptions.None));
-            Assert.That(BuildScript.RequiredWorldTileFiles.Length, Is.EqualTo(17));
+            Assert.That(BuildScript.RequiredArtFiles.Length, Is.EqualTo(26));
 
             bool exeExistedBefore = File.Exists(BuildScript.OutputExecutablePath);
             DateTime exeWriteTimeBefore = exeExistedBefore
                 ? File.GetLastWriteTimeUtc(BuildScript.OutputExecutablePath)
                 : DateTime.MinValue;
 
-            string tileFileName = BuildScript.RequiredWorldTileFiles[0];
-            string sourcePng = Path.Combine(BuildScript.WorldArtDirectory, tileFileName);
+            string sourcePng = BuildScript.RequiredArtFiles[0];
             string sourceMeta = sourcePng + ".meta";
             bool movedPng = false;
             bool movedMeta = false;
             string tempDir = Path.Combine(Path.GetTempPath(), "murim-bld-01-" + Guid.NewGuid().ToString("N"));
-            string tempPng = Path.Combine(tempDir, tileFileName);
+            string tempPng = Path.Combine(tempDir, Path.GetFileName(sourcePng));
             string tempMeta = tempPng + ".meta";
 
             try
             {
-                if (BuildScript.FindMissingWorldTiles().Count == 0 && File.Exists(sourcePng))
+                if (BuildScript.FindMissingArt().Count == 0 && File.Exists(sourcePng))
                 {
                     Directory.CreateDirectory(tempDir);
                     File.Move(sourcePng, tempPng);
@@ -55,7 +54,7 @@ namespace Murim.Tests.Editor.Build
                     }
                 }
 
-                LogAssert.Expect(LogType.Error, new Regex("Build aborted; missing required World art tiles:"));
+                LogAssert.Expect(LogType.Error, new Regex("Build aborted; missing required art:"));
                 Assert.Throws<InvalidOperationException>(BuildScript.BuildWindowsRelease);
 
                 if (exeExistedBefore)
@@ -94,7 +93,7 @@ namespace Murim.Tests.Editor.Build
             // T-BLD-03
             Assert.That(PlayerSettings.productName, Is.EqualTo("Murim Life Game"));
             Assert.That(PlayerSettings.companyName, Is.EqualTo("Murim Life Game"));
-            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.2.0"));
+            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.3.0"));
             Assert.That(PlayerSettings.colorSpace, Is.EqualTo(ColorSpace.Gamma));
 
             Assert.That(PlayerSettings.fullScreenMode, Is.EqualTo(FullScreenMode.Windowed));
