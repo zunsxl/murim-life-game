@@ -187,6 +187,27 @@ namespace Murim.Core.Tests
                 Array.Empty<Capsule>(),
                 new[] { hugeLoop }));
             Assert.That(enclosedCol.FindFreePoint(0f, 0f, r, out _, out _), Is.False);
+
+            // Regression (F1): huge moveLen / (radius * 0.5f) ratio must clamp to MaxSubSteps in float
+            // rather than overflowing to int.MinValue and tunneling across a 100-cu DeepWater loop.
+            var narrowWaterLoop = new BarrierLoop(
+                "narrow_water",
+                BarrierKind.DeepWater,
+                new float[] { 50f, -50f, 150f, -50f, 150f, 50f, 50f, 50f });
+            var subStepCol = new CollisionWorld(CreateSingleDerivedRegionWorld(
+                Array.Empty<OccluderDef>(),
+                Array.Empty<Capsule>(),
+                new[] { narrowWaterLoop }));
+            subStepCol.MoveAndSlide(0f, 0f, 300f, 0f, 1e-7f, out float subX, out float subY);
+            Assert.That(subX, Is.LessThanOrEqualTo(50f));
+            Assert.That(subY, Is.EqualTo(0f).Within(Tolerance));
+            Assert.That(subStepCol.IsInsideLoop(subX, subY), Is.False);
+
+            // Regression (Nit 1): RectCu.IsEmpty treats NaN bounds as empty consistently with Contains/Intersects.
+            Assert.That(new RectCu(float.NaN, 0f, 10f, 10f).IsEmpty, Is.True);
+            Assert.That(new RectCu(0f, 0f, 10f, float.NaN).IsEmpty, Is.True);
+            Assert.That(new RectCu(0f, 0f, 0f, 10f).IsEmpty, Is.True);
+            Assert.That(new RectCu(0f, 0f, 10f, 10f).IsEmpty, Is.False);
         }
 
         [Test]

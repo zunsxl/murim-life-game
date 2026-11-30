@@ -20,7 +20,7 @@ namespace Murim.Core.World
 
         public float Width => MaxX - MinX;
         public float Height => MaxY - MinY;
-        public bool IsEmpty => MaxX <= MinX || MaxY <= MinY;
+        public bool IsEmpty => !(MaxX > MinX && MaxY > MinY);
 
         public bool Contains(float x, float y)
         {

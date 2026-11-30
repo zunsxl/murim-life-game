@@ -710,6 +710,132 @@ namespace Murim.Tests.Engine
             Assert.That(emptyMesh.vertexCount, Is.EqualTo(0));
         }
 
+        [UnityTest]
+        public IEnumerator T_ENG_15_SuppressPanAndResetAndUnfocusedInputGatingBehaveCorrectly()
+        {
+            // T-ENG-15 / T-ENG-16 behavioral regression (F2): CameraRig.SuppressPanAndReset and focus gating.
+            var fadeTree = new OccluderDef(
+                "focus_tree",
+                OcclusionMode.Fade,
+                0f,
+                0f,
+                new AtlasCutout(4, 4, 32, 64, -5f, 0f),
+                true,
+                new AtlasCutout(40, 4, 160, 160, -40f, 10f),
+                new RectCu(-40f, 10f, 40f, 90f),
+                false,
+                default);
+
+            WorldData worldData = CreateSingleRegionWorld(
+                new[] { fadeTree },
+                Array.Empty<Capsule>(),
+                Array.Empty<BarrierLoop>(),
+                Array.Empty<MovementProbe>());
+
+            Texture2D atlasTex = CreateSolidTexture(256, 256, TextureFormat.RGBA32, new Color32(40, 180, 40, 255));
+            SetupOverrides(worldData, new Color32(100, 140, 80, 255), atlasTex);
+
+            yield return SceneManager.LoadSceneAsync("Valley", LoadSceneMode.Single);
+            yield return null;
+
+            ValleyBootstrap bootstrap = UnityEngine.Object.FindFirstObjectByType<ValleyBootstrap>();
+            Assert.That(bootstrap, Is.Not.Null);
+
+            CameraRig rig = bootstrap.CameraRig;
+            DevWalker walker = bootstrap.GetComponent<DevWalker>();
+            DevCollisionOverlay overlay = bootstrap.GetComponent<DevCollisionOverlay>();
+            SpriteRenderer canopyRenderer = FindChildRenderer(bootstrap.transform, "focus_tree_canopy");
+            Assert.That(walker, Is.Not.Null);
+            Assert.That(overlay, Is.Not.Null);
+            Assert.That(canopyRenderer, Is.Not.Null);
+
+            // 1. CameraRig.SuppressPanAndReset suppresses pan, drag, and reset while keeping zoom active.
+            rig.enabled = false;
+            rig.SetState(new ViewState(120f, -80f, 1.5f));
+            rig.SuppressPanAndReset = true;
+            var suppressedInput = new CameraInput
+            {
+                PanRight = true,
+                DragHeld = true,
+                DragDeltaU = 0.25f,
+                DragDeltaV = -0.15f,
+                ResetPressed = true,
+                WheelDetents = 1,
+                CursorU = 0.5f,
+                CursorV = 0.5f,
+                ZoomInHeld = true,
+                DeltaSeconds = 0.1f,
+            };
+            rig.StepAndApply(in suppressedInput);
+            Assert.That(rig.State.CenterX, Is.EqualTo(120f).Within(0.001f));
+            Assert.That(rig.State.CenterY, Is.EqualTo(-80f).Within(0.001f));
+            Assert.That(rig.State.Zoom, Is.GreaterThan(1.5f));
+
+            rig.SuppressPanAndReset = false;
+            rig.SetState(rig.Tunables.LaunchView);
+            rig.enabled = true;
+            yield return null;
+
+            // 2. DevCollisionOverlay ignores F10 while unfocused.
+            DevCollisionOverlay.FocusOverrideForTests = false;
+            yield return PressAndReleaseKey(_keyboard.f10Key);
+            Assert.That(overlay.IsBuilt, Is.False);
+            Assert.That(overlay.IsVisible, Is.False);
+            Assert.That(UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None).Length, Is.EqualTo(0));
+            DevCollisionOverlay.FocusOverrideForTests = true;
+
+            // 3. DevWalker ignores F9 while inactive and unfocused.
+            DevWalker.FocusOverrideForTests = false;
+            yield return PressAndReleaseKey(_keyboard.f9Key);
+            Assert.That(walker.IsActive, Is.False);
+
+            // 4. While active and unfocused, DevWalker ignores F9, R, and WASD while canopy fade still ticks.
+            walker.SpawnAt(0f, 20f);
+            Assert.That(walker.IsActive, Is.True);
+            Assert.That(canopyRenderer.color.a, Is.EqualTo(1f));
+
+            yield return PressAndReleaseKey(_keyboard.f9Key);
+            Assert.That(walker.IsActive, Is.True);
+
+            yield return PressAndReleaseKey(_keyboard.rKey);
+            Assert.That(walker.IsActive, Is.True);
+
+            SetKeys(Key.D, Key.W);
+            float settleDeadline = Time.realtimeSinceStartup + 5f;
+            int heldFrames = 0;
+            while ((heldFrames < 5 || Mathf.Abs(canopyRenderer.color.a - 0.35f) > 0.001f)
+                && Time.realtimeSinceStartup < settleDeadline)
+            {
+                yield return null;
+                heldFrames++;
+            }
+
+            SetKeys();
+            yield return null;
+
+            Assert.That(walker.IsActive, Is.True);
+            Assert.That(walker.X, Is.EqualTo(0f).Within(0.0001f));
+            Assert.That(walker.Y, Is.EqualTo(20f).Within(0.0001f));
+            Assert.That(canopyRenderer.color.a, Is.EqualTo(0.35f).Within(0.001f));
+
+            // 5. After despawning, canopy clear still ticks back to 1.0 cleanly while unfocused.
+            DevWalker.FocusOverrideForTests = true;
+            yield return PressAndReleaseKey(_keyboard.f9Key);
+            Assert.That(walker.IsActive, Is.False);
+
+            DevWalker.FocusOverrideForTests = false;
+            settleDeadline = Time.realtimeSinceStartup + 5f;
+            while (Mathf.Abs(canopyRenderer.color.a - 1f) > 0.001f
+                && Time.realtimeSinceStartup < settleDeadline)
+            {
+                yield return null;
+            }
+
+            Assert.That(canopyRenderer.color.a, Is.EqualTo(1f).Within(0.001f));
+            yield return PressAndReleaseKey(_keyboard.f9Key);
+            Assert.That(walker.IsActive, Is.False);
+        }
+
         private void SetKeys(params Key[] keys)
         {
             InputSystem.QueueStateEvent(_keyboard, new KeyboardState(keys));

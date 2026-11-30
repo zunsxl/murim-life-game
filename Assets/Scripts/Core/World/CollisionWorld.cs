@@ -121,7 +121,8 @@ namespace Murim.Core.World
             }
 
             float moveLen = MathF.Sqrt((dx * dx) + (dy * dy));
-            int steps = ClampInt((int)MathF.Ceiling(moveLen / (radius * 0.5f)), 1, MaxSubSteps);
+            float rawSteps = MathF.Ceiling(moveLen / (radius * 0.5f));
+            int steps = rawSteps >= MaxSubSteps ? MaxSubSteps : (rawSteps > 1f ? (int)rawSteps : 1);
             float stepX = dx / steps;
             float stepY = dy / steps;
 

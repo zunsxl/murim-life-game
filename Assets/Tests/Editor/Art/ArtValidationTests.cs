@@ -827,6 +827,9 @@ namespace Murim.Tests.Editor.Art
                 }
 
                 Assert.That(seenIhdr, Is.True, $"Missing IHDR in {path}");
+                Assert.That(info.BitDepth, Is.EqualTo(ExpectedBitDepth), $"Unexpected PNG bit depth {info.BitDepth} in {path}");
+                Assert.That(info.InterlaceMethod, Is.EqualTo(0), $"Unexpected interlaced PNG (method {info.InterlaceMethod}) in {path}");
+                Assert.That(info.ColorType == 2 || info.ColorType == 6, Is.True, $"Unexpected PNG color type {info.ColorType} in {path}");
 
                 if (decodePixels)
                 {

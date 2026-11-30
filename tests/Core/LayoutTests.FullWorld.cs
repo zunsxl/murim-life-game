@@ -62,23 +62,13 @@ namespace Murim.Core.Tests
             AssertFordPair(world.Regions[1], "ford_f5_pass", "ford_f5_deep", 570f, 870f);
 
             var collision = new CollisionWorld(world);
-            const float radius = WorldScale.FigureRadiusCu;
 
             for (int r = 0; r < WorldData.RegionCount; r++)
             {
                 RectCu rect = WorldData.RegionRect(r);
                 float centerX = (rect.MinX + rect.MaxX) * 0.5f;
                 float centerY = (rect.MinY + rect.MaxY) * 0.5f;
-                bool foundCenter = collision.FindFreePoint(centerX, centerY, radius, out float freeX, out float freeY);
-                Assert.That(foundCenter, Is.True, $"REGION_00{r} must have a free point near center.");
-                Assert.That(freeX, Is.InRange(-2880f + radius, 2880f - radius));
-                Assert.That(freeY, Is.InRange(-1620f + radius, 1620f - radius));
-
-                RegionData region = world.Regions[r];
-                for (int p = 0; p < region.Probes.Length; p++)
-                {
-                    VerifyProbe(collision, in region.Probes[p], r);
-                }
+                AssertRegionProbesAndSpawn(collision, world.Regions[r], centerX, centerY, minProbesPerKind: 1);
             }
         }
     }

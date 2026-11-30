@@ -123,11 +123,15 @@ namespace Murim.Core.Tests
             CollisionWorld collision,
             RegionData region,
             float centerX,
-            float centerY)
+            float centerY,
+            int minProbesPerKind = 2)
         {
             const float radius = WorldScale.FigureRadiusCu;
 
-            Assert.That(collision.FindFreePoint(centerX, centerY, radius, out float spawnX, out float spawnY), Is.True);
+            Assert.That(
+                collision.FindFreePoint(centerX, centerY, radius, out float spawnX, out float spawnY),
+                Is.True,
+                $"REGION_00{region.RegionIndex} must have a free point near center.");
             Assert.That(spawnX, Is.InRange(-2880f + radius, 2880f - radius));
             Assert.That(spawnY, Is.InRange(-1620f + radius, 1620f - radius));
 
@@ -149,8 +153,8 @@ namespace Murim.Core.Tests
                 VerifyProbe(collision, in probe, region.RegionIndex);
             }
 
-            Assert.That(passCount, Is.GreaterThanOrEqualTo(2));
-            Assert.That(blockedCount, Is.GreaterThanOrEqualTo(2));
+            Assert.That(passCount, Is.GreaterThanOrEqualTo(minProbesPerKind));
+            Assert.That(blockedCount, Is.GreaterThanOrEqualTo(minProbesPerKind));
         }
 
         private static void VerifyProbe(CollisionWorld collision, in MovementProbe probe, int regionIndex)
