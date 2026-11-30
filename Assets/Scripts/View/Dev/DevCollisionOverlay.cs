@@ -176,12 +176,14 @@ namespace Murim.View.Dev
                     OccluderDef occ = region.Occluders[i];
                     if (occ.HasFootprint)
                     {
-                        AppendCapsule(in occ.Footprint, BarrierColor, vertices, colors, uvs, indices);
+                        Capsule footprint = occ.Footprint;
+                        AppendCapsule(in footprint, BarrierColor, vertices, colors, uvs, indices);
                     }
 
                     if (occ.Mode == OcclusionMode.Fade && !occ.FadeRect.IsEmpty)
                     {
-                        AppendRect(in occ.FadeRect, FadeRectColor, vertices, colors, uvs, indices);
+                        RectCu fadeRect = occ.FadeRect;
+                        AppendRect(in fadeRect, FadeRectColor, vertices, colors, uvs, indices);
                     }
                 }
             }
