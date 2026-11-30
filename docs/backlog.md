@@ -7,4 +7,4 @@ commitments until scoped into an approved product spec.
 
 | Item | Origin / Spec Link | Notes |
 |---|---|---|
-| Per-boulder and per-tree unit depth-sorting | [v0.1.0.md · Art requirements](specs/v0.1.0.md#art-requirements) · [decisions.md](decisions.md#version-decisions) | `v0.1.0` uses static regional depth bands (`2A`); per-unit depth-sorting is deferred to `v0.2.0+` / future versions. |
+| — | — | *(No active deferred items; per-unit depth-sorting was delivered in `v0.3.0` via `DepthOrder` and `ART-020`.)* |

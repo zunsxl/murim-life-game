@@ -59,6 +59,6 @@ See [docs/project-profile.md](../docs/project-profile.md) for the path-to-suite 
 
 ## Unity Editor build, art reimport & playtest
 
-- **Windows release build:** Run `Murim > Build > Windows Release` in the Unity Editor (`BuildScript.BuildWindowsRelease` in [Assets/Editor/BuildScript.cs](../Assets/Editor/BuildScript.cs)), which builds `Builds/Windows/MurimLifeGame.exe` (`StandaloneWindows64`, `BuildOptions.None`) and writes `artifacts/build/v0.1.0-build-report.json`.
-- **Reimport Valley art:** Run `Murim > Art > Reimport Valley Art` (`ArtImportPostprocessor.ReimportValleyArt` in [Assets/Editor/ArtImportPostprocessor.cs](../Assets/Editor/ArtImportPostprocessor.cs)).
-- **Owner playtest checklist:** [tests/playtest/v0.1.0.md](../tests/playtest/v0.1.0.md) (`PT-1`–`PT-9`).
+- **Windows release build:** Run `Murim > Build > Windows Release` in the Unity Editor (`BuildScript.BuildWindowsRelease` in [Assets/Editor/BuildScript.cs](../Assets/Editor/BuildScript.cs)), which builds `Builds/Windows/MurimLifeGame.exe` (`StandaloneWindows64`, `BuildOptions.None`) and writes `artifacts/build/v0.3.0-build-report.json`.
+- **Reimport World art:** Run `Murim > Art > Reimport World Art` (`ArtImportPostprocessor.ReimportWorldArt` in [Assets/Editor/ArtImportPostprocessor.cs](../Assets/Editor/ArtImportPostprocessor.cs)), which reimports all present PNGs listed in `BuildScript.RequiredArtFiles` under `Assets/Resources/Art/World/`, `Ground/`, and `Occluders/`.
+- **Owner playtest checklists:** [tests/playtest/v0.3.0-m1.md](../tests/playtest/v0.3.0-m1.md) (`PT-10`, M1 vertical slice) and [tests/playtest/v0.3.0.md](../tests/playtest/v0.3.0.md) (`PT-1`–`PT-9`, full release acceptance). Historical checklists: [v0.1.0.md](../tests/playtest/v0.1.0.md), [v0.2.0.md](../tests/playtest/v0.2.0.md).
