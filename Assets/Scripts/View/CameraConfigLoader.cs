@@ -20,6 +20,7 @@ namespace Murim.View
         {
             public int schemaVersion = 0;
             public float zoomMax = float.NaN;
+            public float zoomDefault = float.NaN;
             public float wheelZoomStep = float.NaN;
             public float keyZoomRatePerSec = float.NaN;
             public float keyPanViewHeightsPerSec = float.NaN;
@@ -42,15 +43,18 @@ namespace Murim.View
                 return WarnFallback(parseReason);
             }
 
-            if (!CameraTunables.TryCreate(
-                    dto.schemaVersion,
-                    dto.zoomMax,
-                    dto.wheelZoomStep,
-                    dto.keyZoomRatePerSec,
-                    dto.keyPanViewHeightsPerSec,
-                    dto.perimeterMistMarginCu,
-                    out CameraTunables tunables,
-                    out string validationReason))
+            var fields = new CameraTunablesFields
+            {
+                SchemaVersion = dto.schemaVersion,
+                ZoomMax = dto.zoomMax,
+                ZoomDefault = dto.zoomDefault,
+                WheelZoomStep = dto.wheelZoomStep,
+                KeyZoomRatePerSec = dto.keyZoomRatePerSec,
+                KeyPanViewHeightsPerSec = dto.keyPanViewHeightsPerSec,
+                PerimeterMistMarginCu = dto.perimeterMistMarginCu,
+            };
+
+            if (!CameraTunables.TryCreate(in fields, out CameraTunables tunables, out string validationReason))
             {
                 return WarnFallback(validationReason);
             }

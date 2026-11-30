@@ -16,7 +16,7 @@ namespace Murim.View
         private Camera _mainCamera;
         private LetterboxViewport _letterboxViewport;
         private CameraTunables _tunables = CameraTunables.Default;
-        private ViewState _state = ViewState.Default;
+        private ViewState _state = CameraTunables.Default.LaunchView;
         private bool _initialized;
 
         public ViewState State => _state;
@@ -33,7 +33,7 @@ namespace Murim.View
             _mainCamera = mainCamera;
             _letterboxViewport = letterboxViewport;
             _tunables = tunables;
-            _state = ViewState.Default;
+            _state = tunables.LaunchView;
             _initialized = true;
 
             if (_letterboxViewport != null)

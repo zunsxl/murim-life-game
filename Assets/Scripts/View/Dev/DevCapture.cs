@@ -130,7 +130,7 @@ namespace Murim.View.Dev
 
                 CaptureToFile(_mainCamera, filePath);
 
-                ViewState state = _cameraRig != null ? _cameraRig.State : ViewState.Default;
+                ViewState state = _cameraRig != null ? _cameraRig.State : CameraTunables.Default.LaunchView;
                 Debug.Log(
                     string.Format(
                         CultureInfo.InvariantCulture,
