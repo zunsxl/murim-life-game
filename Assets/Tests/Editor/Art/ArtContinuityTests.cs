@@ -243,7 +243,7 @@ namespace Murim.Tests.Editor.Art
                 {
                     failures.Add(string.Format(
                         CultureInfo.InvariantCulture,
-                        "Measure A internal join {0}: worstRatio={1:F4} (joinPair39={2:F4}) outside [{3:F2}, {4:F2}]",
+                        "Measure A internal join {0}: worstRatio={1:F4} (joinPair39Roughness={2:F4}) outside [{3:F2}, {4:F2}]",
                         join.Label,
                         worstRatio,
                         roughness[JoinHalfWidthLines - 1],
@@ -406,14 +406,58 @@ namespace Murim.Tests.Editor.Art
                 out double worstRatio);
             if (!pass)
             {
-                failures.Add(string.Format(
+                failures.Add(FormatOuterEdgeFailure(edge, roughness, testedPairs, baselinePairs, worstRatio));
+            }
+        }
+
+        private static string FormatOuterEdgeFailure(
+            OuterEdgeSpec edge,
+            double[] roughness,
+            int[] testedPairs,
+            int[] baselinePairs,
+            double worstRatio)
+        {
+            var baselineValues = new double[baselinePairs.Length];
+            for (int i = 0; i < baselinePairs.Length; i++)
+            {
+                baselineValues[i] = roughness[baselinePairs[i]];
+            }
+
+            Array.Sort(baselineValues);
+            int mid = baselineValues.Length / 2;
+            double median = (baselineValues.Length & 1) == 1
+                ? baselineValues[mid]
+                : 0.5 * (baselineValues[mid - 1] + baselineValues[mid]);
+
+            if (double.IsNaN(median) || double.IsInfinity(median) || median < ArtContinuityAnalyzer.MinBaselineMedian)
+            {
+                return string.Format(
                     CultureInfo.InvariantCulture,
-                    "Measure A outer edge REGION_{0:D3} {1}: worstRatio={2:F4} < {3:F2}",
+                    "Measure A outer edge REGION_{0:D3} {1}: baselineMedian={2:F4} < {3:F2}",
                     edge.RegionIndex,
                     edge.Label,
-                    worstRatio,
-                    ArtContinuityAnalyzer.OuterEdgeLowBound));
+                    median,
+                    ArtContinuityAnalyzer.MinBaselineMedian);
             }
+
+            double minRatio = double.PositiveInfinity;
+            for (int i = 0; i < testedPairs.Length; i++)
+            {
+                double ratio = roughness[testedPairs[i]] / median;
+                if (ratio < minRatio)
+                {
+                    minRatio = ratio;
+                }
+            }
+
+            return string.Format(
+                CultureInfo.InvariantCulture,
+                "Measure A outer edge REGION_{0:D3} {1}: minRatio={2:F4} < {3:F2} (worstRatio={4:F4})",
+                edge.RegionIndex,
+                edge.Label,
+                minRatio,
+                ArtContinuityAnalyzer.OuterEdgeLowBound,
+                worstRatio);
         }
 
         private static float[] ExtractBottomRowsEdgeInward(float[] lum, int lineCount)
@@ -564,7 +608,7 @@ namespace Murim.Tests.Editor.Art
             {
                 failures.Add(string.Format(
                     CultureInfo.InvariantCulture,
-                    "Measure A compositionSeam[{0}] ({1} pos={2} REGION_{3:D3} localSpan=[{4},{5})): worstRatio={6:F4} (seamPair39={7:F4}) outside [{8:F2}, {9:F2}]",
+                    "Measure A compositionSeam[{0}] ({1} pos={2} REGION_{3:D3} localSpan=[{4},{5})): worstRatio={6:F4} (seamPair39Roughness={7:F4}) outside [{8:F2}, {9:F2}]",
                     task.SeamIndex,
                     task.IsVertical ? "v" : "h",
                     task.MasterPositionPx,

@@ -184,6 +184,33 @@ namespace Murim.Tests.Editor.Art
         }
 
         [Test]
+        public void T_ART_06_RatiosWithinRejectsNonFiniteTestedValuesAndNanBounds()
+        {
+            // Regression: +Infinity tested roughness must fail even when high == +Infinity (outer-edge layout).
+            double[] m = { 2.0, 2.0, 2.0, 2.0, double.PositiveInfinity };
+            int[] baseline = { 0, 1, 2, 3 };
+            int[] tested = { 4 };
+
+            bool infPass = ArtContinuityAnalyzer.RatiosWithin(
+                m,
+                tested,
+                baseline,
+                ArtContinuityAnalyzer.OuterEdgeLowBound,
+                double.PositiveInfinity,
+                out _);
+            Assert.That(infPass, Is.False);
+
+            double[] finiteM = { 2.0, 2.0, 2.0, 2.0, 2.0 };
+            bool nanLowPass = ArtContinuityAnalyzer.RatiosWithin(finiteM, tested, baseline, double.NaN, 2.0, out double nanLowWorst);
+            Assert.That(nanLowPass, Is.False);
+            Assert.That(nanLowWorst, Is.EqualTo(0.0));
+
+            bool nanHighPass = ArtContinuityAnalyzer.RatiosWithin(finiteM, tested, baseline, 0.5, double.NaN, out double nanHighWorst);
+            Assert.That(nanHighPass, Is.False);
+            Assert.That(nanHighWorst, Is.EqualTo(0.0));
+        }
+
+        [Test]
         public void T_ART_06d_MeanSharpnessAndToLuminanceMatchSpecValues()
         {
             // T-ART-06(d)
@@ -869,6 +896,45 @@ namespace Murim.Tests.Editor.Art
                 ArtManifestReader.TryReadManifestFile("docs/references/v0.4.0/master/does_not_exist_manifest.json", out _, out reason),
                 reason,
                 "missing");
+
+            // Invalid path characters (e.g. NUL) must not throw and must remain path-free.
+            AssertInvalid(
+                ArtManifestReader.TryReadManifestFile("bad\0manifest.json", out _, out reason),
+                reason,
+                "unreadable");
+        }
+
+        [Test]
+        public void T_ART_10_TryReadManifestFileEnforcesOneMiBCapAndReadsValidFile()
+        {
+            // T-ART-10: pre-read 1 MiB file-size cap and valid file read
+            string tempDir = Path.Combine(Path.GetTempPath(), "murim_manifest_cap_" + Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(tempDir);
+            try
+            {
+                string validFileName = "valid_manifest.json";
+                string validContent = "{ \"ok\": true }";
+                File.WriteAllText(Path.Combine(tempDir, validFileName), validContent, Encoding.UTF8);
+
+                bool validOk = ArtManifestReader.TryReadManifestFile(tempDir, validFileName, out string readJson, out string validReason);
+                Assert.That(validOk, Is.True, validReason);
+                Assert.That(readJson, Is.EqualTo(validContent));
+
+                string oversizedFileName = "oversized_manifest.json";
+                File.WriteAllBytes(Path.Combine(tempDir, oversizedFileName), new byte[ArtManifestReader.MaxManifestBytes + 1]);
+
+                bool oversizedOk = ArtManifestReader.TryReadManifestFile(tempDir, oversizedFileName, out string oversizedJson, out string oversizedReason);
+                AssertInvalid(oversizedOk, oversizedReason, "1 MiB");
+                Assert.That(oversizedReason, Does.Contain(oversizedFileName));
+                Assert.That(oversizedJson, Is.Null);
+            }
+            finally
+            {
+                if (Directory.Exists(tempDir))
+                {
+                    Directory.Delete(tempDir, recursive: true);
+                }
+            }
         }
 
         [Test]
@@ -920,6 +986,13 @@ namespace Murim.Tests.Editor.Art
             Assert.That(info.BitDepth, Is.EqualTo(8));
             Assert.That(info.ColorType, Is.EqualTo(2));
             Assert.That(info.Pixels, Is.EqualTo(expectedRgb));
+
+            // Truncated IDAT declaring int.MaxValue bytes must throw EndOfStreamException without allocating.
+            byte[] truncatedIdatPng = BuildTruncatedHugeIdatPngBytes(2, 2);
+            using var truncatedStream = new MemoryStream(truncatedIdatPng);
+            EndOfStreamException eofEx = Assert.Throws<EndOfStreamException>(
+                () => PngReader.ReadPng(truncatedStream, "truncated_idat.png", decodePixels: true));
+            AssertReasonIsPathFree(eofEx.Message);
         }
 
         private static float[] CreateRandomLuminanceStack(int lineCount, int lineLength, int seed)
@@ -1135,6 +1208,27 @@ namespace Murim.Tests.Editor.Art
             }
 
             WritePngChunk(ms, "IEND", Array.Empty<byte>());
+            return ms.ToArray();
+        }
+
+        private static byte[] BuildTruncatedHugeIdatPngBytes(int width, int height)
+        {
+            using var ms = new MemoryStream();
+            byte[] signature = { 137, 80, 78, 71, 13, 10, 26, 10 };
+            ms.Write(signature, 0, signature.Length);
+
+            var ihdr = new byte[13];
+            WriteInt32BigEndian(ihdr, 0, width);
+            WriteInt32BigEndian(ihdr, 4, height);
+            ihdr[8] = 8;
+            ihdr[9] = 2;
+            WritePngChunk(ms, "IHDR", ihdr);
+
+            var bogusIdatHeader = new byte[8];
+            WriteInt32BigEndian(bogusIdatHeader, 0, int.MaxValue);
+            Encoding.ASCII.GetBytes("IDAT", 0, 4, bogusIdatHeader, 4);
+            ms.Write(bogusIdatHeader, 0, bogusIdatHeader.Length);
+            ms.Write(new byte[4], 0, 4);
             return ms.ToArray();
         }
 

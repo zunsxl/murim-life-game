@@ -339,6 +339,15 @@ namespace Murim.Tests.Editor.Art
         /// </summary>
         public static bool TryReadManifestFile(string repositoryRelativePath, out string json, out string reason)
         {
+            return TryReadManifestFile(null, repositoryRelativePath, out json, out reason);
+        }
+
+        internal static bool TryReadManifestFile(
+            string baseDirectory,
+            string repositoryRelativePath,
+            out string json,
+            out string reason)
+        {
             json = null;
             reason = string.Empty;
 
@@ -348,35 +357,40 @@ namespace Murim.Tests.Editor.Art
                 return false;
             }
 
-            if (Path.IsPathRooted(repositoryRelativePath) || ContainsParentTraversal(repositoryRelativePath))
-            {
-                reason = "manifest path must be repository-relative";
-                return false;
-            }
-
-            string fileName = Path.GetFileName(repositoryRelativePath);
-            if (string.IsNullOrEmpty(fileName))
-            {
-                reason = "manifest file name is empty";
-                return false;
-            }
-
+            string fileName = "manifest";
             try
             {
-                if (!File.Exists(repositoryRelativePath))
+                if (Path.IsPathRooted(repositoryRelativePath) || ContainsParentTraversal(repositoryRelativePath))
+                {
+                    reason = "manifest path must be repository-relative";
+                    return false;
+                }
+
+                fileName = Path.GetFileName(repositoryRelativePath);
+                if (string.IsNullOrEmpty(fileName))
+                {
+                    reason = "manifest file name is empty";
+                    return false;
+                }
+
+                string targetPath = string.IsNullOrEmpty(baseDirectory)
+                    ? repositoryRelativePath
+                    : Path.Combine(baseDirectory, repositoryRelativePath);
+
+                if (!File.Exists(targetPath))
                 {
                     reason = "manifest file missing: " + fileName;
                     return false;
                 }
 
-                var fileInfo = new FileInfo(repositoryRelativePath);
+                var fileInfo = new FileInfo(targetPath);
                 if (fileInfo.Length > MaxManifestBytes)
                 {
                     reason = "manifest file exceeds 1 MiB cap: " + fileName;
                     return false;
                 }
 
-                json = File.ReadAllText(repositoryRelativePath, Encoding.UTF8);
+                json = File.ReadAllText(targetPath, Encoding.UTF8);
                 return true;
             }
             catch (IOException)

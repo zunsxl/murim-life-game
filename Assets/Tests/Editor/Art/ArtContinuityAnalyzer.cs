@@ -160,6 +160,12 @@ namespace Murim.Tests.Editor.Art
                 throw new ArgumentException("At least one baseline pair index is required.", nameof(baselinePairs));
             }
 
+            if (double.IsNaN(low) || double.IsNaN(high))
+            {
+                worstRatio = 0.0;
+                return false;
+            }
+
             var baselineValues = new double[baselinePairs.Length];
             for (int i = 0; i < baselinePairs.Length; i++)
             {
@@ -204,7 +210,7 @@ namespace Murim.Tests.Editor.Art
                 }
 
                 double ratio = m[idx] / median;
-                if (double.IsNaN(ratio) || ratio < low || ratio > high)
+                if (double.IsNaN(ratio) || double.IsInfinity(ratio) || ratio < low || ratio > high)
                 {
                     allWithin = false;
                 }
@@ -663,12 +669,12 @@ namespace Murim.Tests.Editor.Art
                 throw new ArgumentException("Luminance dimensions do not match array length.");
             }
 
-            if (startCol < 0 || colCount <= 0 || startCol + colCount > width)
+            if (startCol < 0 || colCount <= 0 || (long)startCol + colCount > width)
             {
                 throw new ArgumentOutOfRangeException(nameof(startCol));
             }
 
-            if (startRow < 0 || rowCount <= 0 || startRow + rowCount > height)
+            if (startRow < 0 || rowCount <= 0 || (long)startRow + rowCount > height)
             {
                 throw new ArgumentOutOfRangeException(nameof(startRow));
             }

@@ -106,7 +106,7 @@ namespace Murim.Tests.Editor.Art
                     OccluderDef occ = region.Occluders[i];
                     if (!occ.HasFootprint)
                     {
-                        if (!IsAnchorInsideSpringPool(region, occ.AnchorX, occ.AnchorY))
+                        if (!IsAnchorInsideSpringPool(shipped, occ.AnchorX, occ.AnchorY))
                         {
                             failures.Add(string.Format(
                                 CultureInfo.InvariantCulture,
@@ -638,19 +638,28 @@ namespace Murim.Tests.Editor.Art
                 MaxFootprintBaseContactPx));
         }
 
-        private static bool IsAnchorInsideSpringPool(RegionData region, float anchorX, float anchorY)
+        private static bool IsAnchorInsideSpringPool(WorldData world, float anchorX, float anchorY)
         {
-            if (region.Barriers == null)
+            if (world?.Regions == null)
             {
                 return false;
             }
 
-            for (int i = 0; i < region.Barriers.Length; i++)
+            for (int r = 0; r < world.Regions.Length; r++)
             {
-                BarrierLoop loop = region.Barriers[i];
-                if (loop != null && loop.Kind == BarrierKind.SpringPool && PointInPolygon(loop.Xy, anchorX, anchorY))
+                BarrierLoop[] barriers = world.Regions[r]?.Barriers;
+                if (barriers == null)
                 {
-                    return true;
+                    continue;
+                }
+
+                for (int i = 0; i < barriers.Length; i++)
+                {
+                    BarrierLoop loop = barriers[i];
+                    if (loop != null && loop.Kind == BarrierKind.SpringPool && PointInPolygon(loop.Xy, anchorX, anchorY))
+                    {
+                        return true;
+                    }
                 }
             }
 

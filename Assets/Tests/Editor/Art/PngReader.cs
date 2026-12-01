@@ -136,6 +136,12 @@ namespace Murim.Tests.Editor.Art
                             throw new InvalidDataException($"IDAT encountered before IHDR in {displayName}.");
                         }
 
+                        long remaining = stream.Length - stream.Position;
+                        if (chunkLen > remaining - 4L)
+                        {
+                            throw new EndOfStreamException($"Unexpected end of PNG IDAT chunk in {displayName}.");
+                        }
+
                         byte[] data = reader.ReadBytes(chunkLen);
                         if (data.Length != chunkLen)
                         {
