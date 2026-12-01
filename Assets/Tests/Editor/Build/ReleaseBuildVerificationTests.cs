@@ -22,6 +22,8 @@ namespace Murim.Tests.Editor.Build
         private const string ReferenceDirectory = "docs/references";
         private const string GeographyReferenceDirectory = "docs/references/v0.3.0/geography";
         private const string MasterReferenceDirectory = "docs/references/v0.3.0/master";
+        private const string V040MasterReferenceDirectory = "docs/references/v0.4.0/master";
+        private const int ExpectedV040MasterFileCount = 21;
         private const string HandoffChecksumPath = "docs/references/v0.2.0/world-art-handoff-v001.sha256";
         private const int ExpectedChecksumEntryCount = 122;
         private const int ExpectedRequiredArtCount = 26;
@@ -35,6 +37,31 @@ namespace Murim.Tests.Editor.Build
         private const string BuiltStreamingAssetsDir = "Builds/Windows/MurimLifeGame_Data/StreamingAssets";
         private const string DevNamespace = "Murim.View.Dev";
         private const string DevNamespacePrefix = "Murim.View.Dev.";
+
+        private static readonly string[] RequiredV040MasterFiles =
+        {
+            "region_000_master.png",
+            "region_001_master.png",
+            "region_002_master.png",
+            "region_003_master.png",
+            "region_004_master.png",
+            "region_005_master.png",
+            "region_006_master.png",
+            "region_007_master.png",
+            "region_008_master.png",
+            "master-overview.png",
+            "master-canvas.manifest.json",
+            "occluders_region_000.manifest.json",
+            "occluders_region_001.manifest.json",
+            "occluders_region_002.manifest.json",
+            "occluders_region_003.manifest.json",
+            "occluders_region_004.manifest.json",
+            "occluders_region_005.manifest.json",
+            "occluders_region_006.manifest.json",
+            "occluders_region_007.manifest.json",
+            "occluders_region_008.manifest.json",
+            "ground-collision.manifest.json",
+        };
 
         private static readonly string[] AllowedPackedTexturePrefixes =
         {
@@ -63,7 +90,7 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_02_NoReferenceAssetInAssetsPackedTexturesOnlyFromApprovedFoldersAndStreamingAssetsClean()
         {
-            // T-BLD-02 (RC-9, F-08)
+            // T-BLD-02 (RC-10, F-08)
             EnsureReleaseBuildForCurrentRun();
 
             Dictionary<string, string> referenceHashes = CollectReferenceHashes();
@@ -76,7 +103,7 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_04_ReleaseBuildMurimViewDllDefinesRuntimeTypesAndExcludesDevNamespace()
         {
-            // T-BLD-04 (RC-9)
+            // T-BLD-04 (RC-10)
             EnsureReleaseBuildForCurrentRun();
 
             Assert.That(File.Exists(BuiltMurimViewDllPath), Is.True, $"Missing built assembly: {BuiltMurimViewDllPath}");
@@ -105,7 +132,7 @@ namespace Murim.Tests.Editor.Build
         [Test]
         public void T_BLD_05_BuildWindowsReleaseSucceedsWithAll26FilesAndFailsWhenOneFileMissing()
         {
-            // T-BLD-05 (RC-1)
+            // T-BLD-05 (RC-1, F-08)
             Assert.That(BuildScript.RequiredArtFiles.Length, Is.EqualTo(ExpectedRequiredArtCount));
             Assert.That(BuildScript.FindMissingArt(), Is.Empty, "All 26 required art files must be present.");
 
@@ -117,7 +144,7 @@ namespace Murim.Tests.Editor.Build
             string reportJson = File.ReadAllText(BuildScript.BuildReportPath);
             BuildScript.BuildReportMetadata report = JsonUtility.FromJson<BuildScript.BuildReportMetadata>(reportJson);
             Assert.That(report, Is.Not.Null);
-            Assert.That(report.bundleVersion, Is.EqualTo("0.3.0"));
+            Assert.That(report.bundleVersion, Is.EqualTo("0.4.0"));
             Assert.That(report.scenes, Is.EqualTo(new[] { BuildScript.ValleyScenePath }));
             Assert.That(report.options, Is.EqualTo("BuildOptions.None"));
             Assert.That(report.options, Does.Not.Contain("Development"));
@@ -182,8 +209,10 @@ namespace Murim.Tests.Editor.Build
             Assert.That(Directory.Exists(ReferenceDirectory), Is.True, "docs/references/ directory missing.");
             Assert.That(Directory.Exists(GeographyReferenceDirectory), Is.True, "docs/references/v0.3.0/geography/ directory missing.");
             Assert.That(Directory.Exists(MasterReferenceDirectory), Is.True, "docs/references/v0.3.0/master/ directory missing.");
+            AssertV040MasterReferenceFilesPresent();
 
             var referenceHashes = new Dictionary<string, string>(StringComparer.Ordinal);
+            var hashedRelativePaths = new HashSet<string>(StringComparer.Ordinal);
             foreach (string refFile in Directory.EnumerateFiles(ReferenceDirectory, "*", SearchOption.AllDirectories))
             {
                 if (string.Equals(Path.GetFileName(refFile), ".gitkeep", StringComparison.Ordinal))
@@ -196,16 +225,46 @@ namespace Murim.Tests.Editor.Build
                     continue;
                 }
 
+                string normalizedRefPath = refFile.Replace('\\', '/');
                 string hash = ComputeSha256Hex(refFile);
+                hashedRelativePaths.Add(normalizedRefPath);
                 if (!referenceHashes.ContainsKey(hash))
                 {
-                    referenceHashes[hash] = refFile.Replace('\\', '/');
+                    referenceHashes[hash] = normalizedRefPath;
                 }
+            }
+
+            for (int i = 0; i < RequiredV040MasterFiles.Length; i++)
+            {
+                string expectedRelPath = V040MasterReferenceDirectory + "/" + RequiredV040MasterFiles[i];
+                Assert.That(
+                    hashedRelativePaths.Contains(expectedRelPath),
+                    Is.True,
+                    $"Expected v0.4.0 master reference file was not hashed: {expectedRelPath}");
             }
 
             Assert.That(referenceHashes.Count, Is.GreaterThan(0), "No loose reference files found to verify against.");
             AddHandoffArchiveChecksums(referenceHashes);
             return referenceHashes;
+        }
+
+        private static void AssertV040MasterReferenceFilesPresent()
+        {
+            Assert.That(
+                Directory.Exists(V040MasterReferenceDirectory),
+                Is.True,
+                "docs/references/v0.4.0/master/ directory missing.");
+            Assert.That(RequiredV040MasterFiles.Length, Is.EqualTo(ExpectedV040MasterFileCount));
+
+            for (int i = 0; i < RequiredV040MasterFiles.Length; i++)
+            {
+                string relPath = V040MasterReferenceDirectory + "/" + RequiredV040MasterFiles[i];
+                Assert.That(File.Exists(relPath), Is.True, $"Missing v0.4.0 master reference file: {relPath}");
+                Assert.That(
+                    new FileInfo(relPath).Length,
+                    Is.GreaterThan(0L),
+                    $"Empty v0.4.0 master reference file: {relPath}");
+            }
         }
 
         private static void AddHandoffArchiveChecksums(Dictionary<string, string> referenceHashes)
