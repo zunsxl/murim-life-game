@@ -1,5 +1,8 @@
 namespace Murim.Core.World
 {
+    /// <summary>
+    /// Derived runtime metadata, occluder atlas cutouts, collision primitives, and probes for REGION_008 (Northwestern ridge).
+    /// </summary>
     internal static class Region008
     {
         internal static readonly RegionData Data = new RegionData(
@@ -8,163 +11,23 @@ namespace Murim.Core.World
             groundResource: "ground_region_008",
             occluderAtlasResource: "occluders_region_008",
             atlasWidthPx: 4096,
-            atlasHeightPx: 4096,
+            atlasHeightPx: 2048,
             occluders: new OccluderDef[]
             {
-                new OccluderDef(
-                    id: "region008_pine_north",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -2086.25f,
-                    anchorY: 1462.5f,
-                    baseCutout: new AtlasCutout(3068, 2608, 452, 396, -2155f, 1457.5f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(2324, 2256, 684, 316, -2192.5f, 1505f),
-                    fadeRect: new RectCu(-2190.625f, 1506.25f, -1980.3125f, 1601.875f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-2091f, 1471f, -2091f, 1471f, 12f)),
-                new OccluderDef(
-                    id: "region008_pine_northeast",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -1298.75f,
-                    anchorY: 1313.75f,
-                    baseCutout: new AtlasCutout(2036, 3580, 804, 516, -1438.75f, 1301.25f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(0, 3504, 948, 592, -1447.5f, 1310f),
-                    fadeRect: new RectCu(-1445f, 1365.9375f, -1153.75f, 1493.125f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-1351f, 1324f, -1351f, 1324f, 14f)),
-                new OccluderDef(
-                    id: "region008_pine_center",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -1945f,
-                    anchorY: 1201.25f,
-                    baseCutout: new AtlasCutout(884, 2576, 800, 428, -2068.75f, 1198.75f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(880, 2228, 1016, 344, -2102.5f, 1247.5f),
-                    fadeRect: new RectCu(-2101.25f, 1250f, -1786.5625f, 1353.4375f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-1940f, 1210f, -1940f, 1210f, 14f)),
-                new OccluderDef(
-                    id: "region008_pine_west",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -2680f,
-                    anchorY: 1032.5f,
-                    baseCutout: new AtlasCutout(0, 3008, 676, 492, -2801.25f, 1028.75f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(0, 2188, 876, 384, -2821.25f, 1086.25f),
-                    fadeRect: new RectCu(-2819.375f, 1087.5f, -2549.0625f, 1205f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-2708f, 1042f, -2708f, 1042f, 14f)),
-                new OccluderDef(
-                    id: "region008_pine_lower",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -2280f,
-                    anchorY: 685f,
-                    baseCutout: new AtlasCutout(2844, 3600, 844, 496, -2433.75f, 677.5f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(2256, 3068, 968, 432, -2441.25f, 741.25f),
-                    fadeRect: new RectCu(-2439.375f, 743.4375f, -2141.25f, 874.0625f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-2280f, 695f, -2280f, 695f, 14f)),
-                new OccluderDef(
-                    id: "region008_pine_south",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -1882.5f,
-                    anchorY: 630f,
-                    baseCutout: new AtlasCutout(1900, 2232, 420, 340, -1948.75f, 625f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(0, 1904, 624, 280, -1980f, 666.25f),
-                    fadeRect: new RectCu(-1978.125f, 667.8125f, -1786.875f, 751.875f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-1900f, 638f, -1900f, 638f, 12f)),
-                new OccluderDef(
-                    id: "region008_pine_east",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -1285f,
-                    anchorY: 847.5f,
-                    baseCutout: new AtlasCutout(680, 3012, 620, 488, -1385f, 843.75f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(1688, 2600, 856, 404, -1418.75f, 903.75f),
-                    fadeRect: new RectCu(-1416.25f, 905.3125f, -1153.4375f, 1027.8125f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-1295f, 856f, -1295f, 856f, 13f)),
-                new OccluderDef(
-                    id: "region008_flower_east",
-                    mode: OcclusionMode.Fade,
-                    anchorX: -1450f,
-                    anchorY: 773.75f,
-                    baseCutout: new AtlasCutout(2548, 2608, 516, 396, -1518.75f, 771.25f),
-                    hasCanopy: true,
-                    canopyCutout: new AtlasCutout(3012, 2260, 632, 312, -1543.75f, 817.5f),
-                    fadeRect: new RectCu(-1542.5f, 819.375f, -1347.8125f, 912.8125f),
-                    hasFootprint: true,
-                    footprint: new Capsule(-1445f, 782f, -1445f, 782f, 11f)),
-                new OccluderDef(
-                    id: "region008_fern_center",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -1825f,
-                    anchorY: 895f,
-                    baseCutout: new AtlasCutout(1140, 2060, 144, 124, -1847.5f, 892.5f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-1826f, 904f, -1826f, 904f, 10f)),
-                new OccluderDef(
-                    id: "region008_fern_east",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -1511.25f,
-                    anchorY: 932.5f,
-                    baseCutout: new AtlasCutout(1288, 2068, 136, 116, -1532.5f, 930f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-1511f, 940f, -1511f, 940f, 10f)),
-                new OccluderDef(
-                    id: "region008_boulder_south",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -2133.125f,
-                    anchorY: 657.5f,
-                    baseCutout: new AtlasCutout(628, 1972, 508, 212, -2212.5f, 655f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-2182f, 676f, -2082f, 676f, 20f)),
-                new OccluderDef(
-                    id: "region008_crag_1",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -2414.375f,
-                    anchorY: 857.5f,
-                    baseCutout: new AtlasCutout(1304, 3040, 948, 460, -2562.5f, 855f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-2510f, 895f, -2315f, 895f, 38f)),
-                new OccluderDef(
-                    id: "region008_crag_2",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -1617.5f,
-                    anchorY: 1126.25f,
-                    baseCutout: new AtlasCutout(952, 3576, 1080, 520, -1786.25f, 1123.75f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-1740f, 1165f, -1495f, 1165f, 40f)),
-                new OccluderDef(
-                    id: "region008_crag_3",
-                    mode: OcclusionMode.Solid,
-                    anchorX: -1133.125f,
-                    anchorY: 657.5f,
-                    baseCutout: new AtlasCutout(0, 2576, 880, 428, -1270f, 655f),
-                    hasCanopy: false,
-                    canopyCutout: default,
-                    fadeRect: default,
-                    hasFootprint: true,
-                    footprint: new Capsule(-1230f, 695f, -1040f, 695f, 38f)),
+                new OccluderDef("region008_pine_north", OcclusionMode.Fade, -1905f, 1295f, new AtlasCutout(2920, 1648, 428, 400, -1965f, 1291.25f), true, new AtlasCutout(3372, 1128, 688, 416, -2010f, 1307.5f), new RectCu(-2007.8125f, 1309.6875f, -1797.8125f, 1435.625f), true, new Capsule(-1906.25f, 1306.875f, -1906.25f, 1306.875f, 12f)),
+                new OccluderDef("region008_pine_south", OcclusionMode.Fade, -1785f, 657.5f, new AtlasCutout(2920, 1300, 420, 344, -1836.25f, 653.75f), true, new AtlasCutout(0, 32, 628, 368, -1867.5f, 668.75f), new RectCu(-1865.3125f, 670.9375f, -1673.75f, 781.5625f), true, new Capsule(-1791.25f, 668.4375f, -1791.25f, 668.4375f, 12f)),
+                new OccluderDef("region008_flower_east", OcclusionMode.Fade, -1450f, 773.75f, new AtlasCutout(2668, 772, 504, 376, -1508.75f, 768.75f), true, new AtlasCutout(956, 4, 636, 408, -1550f, 786.25f), new RectCu(-1547.5f, 787.5f, -1353.75f, 911.5625f), true, new Capsule(-1450f, 784.6875f, -1450f, 784.6875f, 11f)),
+                new OccluderDef("region008_pine_northeast", OcclusionMode.Fade, -1298.75f, 1313.75f, new AtlasCutout(956, 416, 848, 536, -1375f, 1308.75f), true, new AtlasCutout(0, 404, 952, 548, -1393.75f, 1332.5f), new RectCu(-1391.25f, 1333.75f, -1098.125f, 1501.875f), true, new Capsule(-1291.875f, 1330f, -1291.875f, 1330f, 14f)),
+                new OccluderDef("region008_pine_center", OcclusionMode.Fade, -2067.5f, 1238.75f, new AtlasCutout(3372, 828, 528, 296, -2115f, 1233.75f), true, new AtlasCutout(976, 1076, 1020, 444, -2228.75f, 1252.5f), new RectCu(-2226.5625f, 1254.0625f, -1912.5f, 1389.0625f), true, new Capsule(-2060.9375f, 1251.875f, -2060.9375f, 1251.875f, 14f)),
+                new OccluderDef("region008_pine_west", OcclusionMode.Fade, -2715f, 1175f, new AtlasCutout(2624, 32, 744, 508, -2810f, 1170f), true, new AtlasCutout(1084, 1544, 876, 504, -2828.75f, 1190f), new RectCu(-2827.1875f, 1192.1875f, -2556.5625f, 1345.9375f), true, new Capsule(-2712.8125f, 1189.0625f, -2712.8125f, 1189.0625f, 14f)),
+                new OccluderDef("region008_pine_lower", OcclusionMode.Fade, -2412.5f, 770f, new AtlasCutout(1808, 8, 812, 532, -2543.75f, 767.5f), true, new AtlasCutout(0, 956, 972, 564, -2570f, 790f), new RectCu(-2567.8125f, 792.1875f, -2268.75f, 964.6875f), true, new Capsule(-2406.25f, 788.4375f, -2406.25f, 788.4375f, 14f)),
+                new OccluderDef("region008_pine_east", OcclusionMode.Fade, -1285f, 847.5f, new AtlasCutout(3372, 1548, 664, 500, -1380f, 845f), true, new AtlasCutout(1808, 544, 856, 528, -1407.5f, 866.25f), new RectCu(-1405.9375f, 868.125f, -1141.5625f, 1029.6875f), true, new Capsule(-1281.25f, 864.6875f, -1281.25f, 864.6875f, 13f)),
+                new OccluderDef("region008_crag_1", OcclusionMode.Solid, -2414.375f, 857.5f, new AtlasCutout(1964, 1588, 952, 460, -2547.5f, 855f), false, default, default, true, new Capsule(-2496.25f, 874.6875f, -2320.625f, 877.5f, 38f)),
+                new OccluderDef("region008_crag_2", OcclusionMode.Solid, -1617.5f, 1126.25f, new AtlasCutout(0, 1524, 1080, 524, -1738.75f, 1123.75f), false, default, default, true, new Capsule(-1704.0625f, 1144.6875f, -1502.5f, 1146.25f, 40f)),
+                new OccluderDef("region008_crag_3", OcclusionMode.Solid, -1133.125f, 657.5f, new AtlasCutout(2000, 1152, 884, 432, -1252.5f, 655f), false, default, default, true, new Capsule(-1213.4375f, 672.5f, -1050.625f, 673.125f, 38f)),
+                new OccluderDef("region008_fern_center", OcclusionMode.Solid, -1825f, 895f, new AtlasCutout(2888, 1168, 144, 128, -1846.25f, 892.5f), false, default, default, true, new Capsule(-1825.3125f, 898.4375f, -1825.3125f, 898.4375f, 10f)),
+                new OccluderDef("region008_fern_east", OcclusionMode.Solid, -1511.25f, 932.5f, new AtlasCutout(3036, 1176, 136, 120, -1532.5f, 930f), false, default, default, true, new Capsule(-1511.25f, 935.9375f, -1511.25f, 935.9375f, 10f)),
+                new OccluderDef("region008_boulder_south", OcclusionMode.Solid, -2133.125f, 657.5f, new AtlasCutout(2668, 552, 512, 216, -2212.5f, 655f), false, default, default, true, new Capsule(-2176.875f, 666.875f, -2085.625f, 665.3125f, 20f)),
             },
             footprints: new Capsule[]
             {
@@ -175,24 +38,24 @@ namespace Murim.Core.World
             barriers: new BarrierLoop[]
             {
                 new BarrierLoop(
-                    label: "region008_bluff_nw_upper",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_nw_upper",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
-                        -2885f, 1455f,
+                        -2880f, 1620f,
+                        -2880f, 1455.6061f,
                         -2720f, 1475f,
                         -2560f, 1495f,
                         -2420f, 1565f,
                         -2350f, 1550f,
                         -2220f, 1545f,
                         -2140f, 1565f,
-                        -2140f, 1625f,
-                        -2885f, 1625f,
+                        -2140f, 1620f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_nw_lower",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_nw_lower",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -2690f, 1295f,
                         -2540f, 1265f,
@@ -210,10 +73,11 @@ namespace Murim.Core.World
                         -2625f, 1380f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_north_mid",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_north_mid",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
+                        -1984.6875f, 1620f,
                         -1980f, 1545f,
                         -1865f, 1485f,
                         -1845f, 1420f,
@@ -223,28 +87,27 @@ namespace Murim.Core.World
                         -1550f, 1490f,
                         -1630f, 1512f,
                         -1520f, 1555f,
-                        -1510f, 1625f,
-                        -1985f, 1625f,
+                        -1510.7142f, 1620f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_north_east",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_north_east",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
+                        -1434.6875f, 1620f,
                         -1430f, 1545f,
                         -1320f, 1525f,
                         -1180f, 1505f,
                         -1030f, 1520f,
                         -958f, 1540f,
-                        -958f, 1625f,
-                        -1435f, 1625f,
+                        -958f, 1620f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_west_mid",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_west_mid",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
-                        -2885f, 885f,
+                        -2880f, 885.4f,
                         -2760f, 895f,
                         -2620f, 912f,
                         -2490f, 918f,
@@ -260,12 +123,12 @@ namespace Murim.Core.World
                         -2665f, 1030f,
                         -2715f, 985f,
                         -2800f, 945f,
-                        -2885f, 935f,
+                        -2880f, 935.58826f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_center_west",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_center_west",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -2230f, 1075f,
                         -2060f, 1065f,
@@ -285,9 +148,9 @@ namespace Murim.Core.World
                         -2175f, 1125f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_center_east",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_center_east",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -1595f, 1138f,
                         -1590f, 1045f,
@@ -308,9 +171,9 @@ namespace Murim.Core.World
                         -1670f, 1185f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_south_west",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_south_west",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -2440f, 538f,
                         -2455f, 625f,
@@ -321,9 +184,9 @@ namespace Murim.Core.World
                         -2330f, 538f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_south_mid",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_south_mid",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -2310f, 538f,
                         -2240f, 615f,
@@ -333,9 +196,9 @@ namespace Murim.Core.World
                         -1825f, 538f,
                     }),
                 new BarrierLoop(
-                    label: "region008_bluff_se",
-                    kind: BarrierKind.SteepBluff,
-                    xy: new float[]
+                    "region008_bluff_se",
+                    BarrierKind.SteepBluff,
+                    new float[]
                     {
                         -1290f, 675f,
                         -1260f, 765f,
