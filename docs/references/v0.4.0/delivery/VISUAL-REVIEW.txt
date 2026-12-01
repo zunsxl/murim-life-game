@@ -1,0 +1,19 @@
+Revision 4 environmental integration review
+
+The owner identified trees placed across exposed rock surfaces in two screenshots.
+The previous review did not catch these contacts. This pass reviewed all nine regions
+and the surroundings of all 418 registered objects in dedicated contact sheets.
+
+Corrected 43 placements: 15 trees, 11 bamboo stands, 14 small flora groups and 3 boulders.
+Roots on rock faces move onto grassy ground; moss/grass boulder bases move out of water.
+Complete objects and their anchors, fade rectangles and collision footprints move together.
+The hero pine remains integrated into its landmark island. Ground pixels, source cutouts,
+river geography, fords and object counts remain unchanged.
+
+See review/revision4.html for the two reported areas, all 43 before/after comparisons,
+and the full scan contact sheets. Some contacts are naturally hidden by foreground foliage;
+the review does not claim that every obscured root is visible in the full composite.
+Numeric contract checks complement this visual review and do not prove visual integration.
+
+These are offline composites. Unity import, runtime fade/walking checks and owner
+in-game acceptance remain integration stages.

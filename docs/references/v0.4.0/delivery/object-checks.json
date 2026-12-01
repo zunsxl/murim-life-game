@@ -1,0 +1,5022 @@
+{
+  "count": 418,
+  "duplicates": [],
+  "objects": [
+    {
+      "id": "region000_pine_hero",
+      "bottomFlatShare": 0.18082191780821918,
+      "paintedColumns": 365,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_tree_west",
+      "bottomFlatShare": 0.2908496732026144,
+      "paintedColumns": 306,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_flower_west",
+      "bottomFlatShare": 0.18058690744920994,
+      "paintedColumns": 443,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_flower_small",
+      "bottomFlatShare": 0.16666666666666666,
+      "paintedColumns": 294,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_broad_north",
+      "bottomFlatShare": 0.16554054054054054,
+      "paintedColumns": 296,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_flower_mid",
+      "bottomFlatShare": 0.1051693404634581,
+      "paintedColumns": 561,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_broad_south",
+      "bottomFlatShare": 0.14497041420118342,
+      "paintedColumns": 338,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_flower_south",
+      "bottomFlatShare": 0.12222222222222222,
+      "paintedColumns": 360,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_pine_south",
+      "bottomFlatShare": 0.11065573770491803,
+      "paintedColumns": 488,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_pine_small",
+      "bottomFlatShare": 0.27601809954751133,
+      "paintedColumns": 221,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_broad_south",
+      "bottomFlatShare": 0.16666666666666666,
+      "paintedColumns": 288,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_flower_north",
+      "bottomFlatShare": 0.14457831325301204,
+      "paintedColumns": 332,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_small_north",
+      "bottomFlatShare": 0.15296367112810708,
+      "paintedColumns": 523,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_flower_glade",
+      "bottomFlatShare": 0.18525179856115107,
+      "paintedColumns": 556,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_flower_east",
+      "bottomFlatShare": 0.1474820143884892,
+      "paintedColumns": 556,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_west",
+      "bottomFlatShare": 0.16844349680170576,
+      "paintedColumns": 469,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_north",
+      "bottomFlatShare": 0.16526610644257703,
+      "paintedColumns": 357,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_pine_small_north",
+      "bottomFlatShare": 0.13382899628252787,
+      "paintedColumns": 538,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_southwest",
+      "bottomFlatShare": 0.20253164556962025,
+      "paintedColumns": 316,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_flower_northeast",
+      "bottomFlatShare": 0.11012433392539965,
+      "paintedColumns": 563,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1550",
+      "bottomFlatShare": 0.2271062271062271,
+      "paintedColumns": 273,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2150",
+      "bottomFlatShare": 0.23705722070844687,
+      "paintedColumns": 367,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_560",
+      "bottomFlatShare": 0.17883211678832117,
+      "paintedColumns": 274,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2450",
+      "bottomFlatShare": 0.25177304964539005,
+      "paintedColumns": 282,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3700",
+      "bottomFlatShare": 0.18081180811808117,
+      "paintedColumns": 271,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3280",
+      "bottomFlatShare": 0.1522491349480969,
+      "paintedColumns": 289,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1940",
+      "bottomFlatShare": 0.25357142857142856,
+      "paintedColumns": 280,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_woods_5850",
+      "bottomFlatShare": 0.17037037037037037,
+      "paintedColumns": 270,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_1",
+      "bottomFlatShare": 0.32448377581120946,
+      "paintedColumns": 339,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_2",
+      "bottomFlatShare": 0.29714285714285715,
+      "paintedColumns": 350,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_3",
+      "bottomFlatShare": 0.1864406779661017,
+      "paintedColumns": 354,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_4",
+      "bottomFlatShare": 0.3,
+      "paintedColumns": 340,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_5",
+      "bottomFlatShare": 0.24495677233429394,
+      "paintedColumns": 347,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_6",
+      "bottomFlatShare": 0.15217391304347827,
+      "paintedColumns": 368,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_7",
+      "bottomFlatShare": 0.2298507462686567,
+      "paintedColumns": 335,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_8",
+      "bottomFlatShare": 0.2742382271468144,
+      "paintedColumns": 361,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_9",
+      "bottomFlatShare": 0.16847826086956522,
+      "paintedColumns": 368,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_10",
+      "bottomFlatShare": 0.18322981366459629,
+      "paintedColumns": 322,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_11",
+      "bottomFlatShare": 0.1846590909090909,
+      "paintedColumns": 352,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_12",
+      "bottomFlatShare": 0.20385674931129477,
+      "paintedColumns": 363,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_13",
+      "bottomFlatShare": 0.20391061452513967,
+      "paintedColumns": 358,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_14",
+      "bottomFlatShare": 0.16266666666666665,
+      "paintedColumns": 375,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_15",
+      "bottomFlatShare": 0.1346153846153846,
+      "paintedColumns": 364,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_16",
+      "bottomFlatShare": 0.138328530259366,
+      "paintedColumns": 347,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_17",
+      "bottomFlatShare": 0.28133704735376047,
+      "paintedColumns": 359,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_18",
+      "bottomFlatShare": 0.17158176943699732,
+      "paintedColumns": 373,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_19",
+      "bottomFlatShare": 0.22686567164179106,
+      "paintedColumns": 335,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_20",
+      "bottomFlatShare": 0.15151515151515152,
+      "paintedColumns": 363,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_21",
+      "bottomFlatShare": 0.10840108401084012,
+      "paintedColumns": 369,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_22",
+      "bottomFlatShare": 0.19540229885057472,
+      "paintedColumns": 348,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_23",
+      "bottomFlatShare": 0.18528610354223432,
+      "paintedColumns": 367,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_24",
+      "bottomFlatShare": 0.13636363636363635,
+      "paintedColumns": 374,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_25",
+      "bottomFlatShare": 0.16863905325443787,
+      "paintedColumns": 338,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_26",
+      "bottomFlatShare": 0.18904109589041096,
+      "paintedColumns": 365,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_27",
+      "bottomFlatShare": 0.14754098360655737,
+      "paintedColumns": 366,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_28",
+      "bottomFlatShare": 0.16909620991253643,
+      "paintedColumns": 343,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_flower_north",
+      "bottomFlatShare": 0.13846153846153847,
+      "paintedColumns": 390,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_pine_east",
+      "bottomFlatShare": 0.19330855018587362,
+      "paintedColumns": 538,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_pine_southwest",
+      "bottomFlatShare": 0.18468468468468469,
+      "paintedColumns": 444,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_pine_west",
+      "bottomFlatShare": 0.16590909090909092,
+      "paintedColumns": 440,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_east",
+      "bottomFlatShare": 0.1011764705882353,
+      "paintedColumns": 425,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_eastlower",
+      "bottomFlatShare": 0.10421286031042129,
+      "paintedColumns": 451,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_north",
+      "bottomFlatShare": 0.07929515418502203,
+      "paintedColumns": 454,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_northeast",
+      "bottomFlatShare": 0.1266490765171504,
+      "paintedColumns": 379,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_upperleft",
+      "bottomFlatShare": 0.10126582278481013,
+      "paintedColumns": 395,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_westmiddle",
+      "bottomFlatShare": 0.09532062391681109,
+      "paintedColumns": 577,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_westnorth",
+      "bottomFlatShare": 0.10483870967741936,
+      "paintedColumns": 496,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_westsouth",
+      "bottomFlatShare": 0.05674846625766871,
+      "paintedColumns": 652,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_pine_river",
+      "bottomFlatShare": 0.17223650385604114,
+      "paintedColumns": 389,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_north",
+      "bottomFlatShare": 0.18092909535452323,
+      "paintedColumns": 409,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_south",
+      "bottomFlatShare": 0.22358722358722358,
+      "paintedColumns": 407,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_flower_east",
+      "bottomFlatShare": 0.13729508196721313,
+      "paintedColumns": 488,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_flower_nw",
+      "bottomFlatShare": 0.11992263056092843,
+      "paintedColumns": 517,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_pine_meadow",
+      "bottomFlatShare": 0.13956834532374102,
+      "paintedColumns": 695,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_pine_southwest",
+      "bottomFlatShare": 0.12907801418439716,
+      "paintedColumns": 705,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_pine_southeast",
+      "bottomFlatShare": 0.13016845329249618,
+      "paintedColumns": 653,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_flower_south",
+      "bottomFlatShare": 0.16636528028933092,
+      "paintedColumns": 553,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_flower_east",
+      "bottomFlatShare": 0.09002770083102493,
+      "paintedColumns": 722,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_pine_north",
+      "bottomFlatShare": 0.07692307692307693,
+      "paintedColumns": 650,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_pine_middle",
+      "bottomFlatShare": 0.09090909090909091,
+      "paintedColumns": 726,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_pine_west",
+      "bottomFlatShare": 0.10821382007822686,
+      "paintedColumns": 767,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_pine_river",
+      "bottomFlatShare": 0.11710677382319173,
+      "paintedColumns": 871,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_pine_hill",
+      "bottomFlatShare": 0.08275058275058275,
+      "paintedColumns": 858,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_broad_northeast",
+      "bottomFlatShare": 0.08256880733944955,
+      "paintedColumns": 545,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_arch_north",
+      "bottomFlatShare": 0.0749185667752443,
+      "paintedColumns": 921,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_small_west",
+      "bottomFlatShare": 0.06965174129353234,
+      "paintedColumns": 603,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_upright_east",
+      "bottomFlatShare": 0.10996563573883161,
+      "paintedColumns": 582,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_small_south",
+      "bottomFlatShare": 0.06342182890855458,
+      "paintedColumns": 678,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_pine_arch_west_edge",
+      "bottomFlatShare": 0.06167400881057269,
+      "paintedColumns": 908,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_pine_upright_east",
+      "bottomFlatShare": 0.11164274322169059,
+      "paintedColumns": 627,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_broadleaf_center_center",
+      "bottomFlatShare": 0.07441860465116279,
+      "paintedColumns": 430,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_pine_arch_southeast",
+      "bottomFlatShare": 0.07107231920199501,
+      "paintedColumns": 802,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_pine_center",
+      "bottomFlatShare": 0.09230769230769231,
+      "paintedColumns": 780,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_pine_eastmiddle",
+      "bottomFlatShare": 0.08050314465408805,
+      "paintedColumns": 795,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_pine_northeast",
+      "bottomFlatShare": 0.09445843828715365,
+      "paintedColumns": 794,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_pine_northwest",
+      "bottomFlatShare": 0.07598784194528875,
+      "paintedColumns": 658,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_northeast",
+      "bottomFlatShare": 0.06698564593301436,
+      "paintedColumns": 836,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_center",
+      "bottomFlatShare": 0.20194174757281552,
+      "paintedColumns": 515,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_west",
+      "bottomFlatShare": 0.09452054794520548,
+      "paintedColumns": 730,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_lower",
+      "bottomFlatShare": 0.09238451935081149,
+      "paintedColumns": 801,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_pine_east",
+      "bottomFlatShare": 0.11314984709480122,
+      "paintedColumns": 654,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_crag_west",
+      "bottomFlatShare": 0.10948396094839609,
+      "paintedColumns": 1434,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_crag_rear",
+      "bottomFlatShare": 0.10886319845857419,
+      "paintedColumns": 1038,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_crag_river",
+      "bottomFlatShare": 0.12582781456953643,
+      "paintedColumns": 1057,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_crag_south",
+      "bottomFlatShare": 0.08933217692974849,
+      "paintedColumns": 1153,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_crag_meadow",
+      "bottomFlatShare": 0.08812615955473098,
+      "paintedColumns": 1078,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_crag_ridge",
+      "bottomFlatShare": 0.11570247933884298,
+      "paintedColumns": 726,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_crag_long_north",
+      "bottomFlatShare": 0.0979498861047836,
+      "paintedColumns": 1317,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_crag_high_east",
+      "bottomFlatShare": 0.06260869565217392,
+      "paintedColumns": 1150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_crag_long_glade",
+      "bottomFlatShare": 0.10628342245989304,
+      "paintedColumns": 1496,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_crag_long_south",
+      "bottomFlatShare": 0.10454985479186835,
+      "paintedColumns": 1033,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_crag_moss_west",
+      "bottomFlatShare": 0.09944751381215469,
+      "paintedColumns": 724,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_crag_long_east",
+      "bottomFlatShare": 0.1112214498510427,
+      "paintedColumns": 1007,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_crag_east",
+      "bottomFlatShare": 0.23341946597760552,
+      "paintedColumns": 1161,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_crag_riverbend",
+      "bottomFlatShare": 0.09967845659163987,
+      "paintedColumns": 933,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_crag_1",
+      "bottomFlatShare": 0.07782515991471216,
+      "paintedColumns": 938,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_crag_2",
+      "bottomFlatShare": 0.06261682242990654,
+      "paintedColumns": 1070,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_crag_3",
+      "bottomFlatShare": 0.07249712313003452,
+      "paintedColumns": 869,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_rear_01",
+      "bottomFlatShare": 0.2926829268292683,
+      "paintedColumns": 164,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_rear_04",
+      "bottomFlatShare": 0.2097902097902098,
+      "paintedColumns": 143,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_006",
+      "bottomFlatShare": 0.20212765957446807,
+      "paintedColumns": 376,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_007",
+      "bottomFlatShare": 0.20402298850574713,
+      "paintedColumns": 348,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_008",
+      "bottomFlatShare": 0.22707423580786026,
+      "paintedColumns": 229,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_009",
+      "bottomFlatShare": 0.15463917525773196,
+      "paintedColumns": 291,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_010",
+      "bottomFlatShare": 0.18115942028985507,
+      "paintedColumns": 276,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_018",
+      "bottomFlatShare": 0.16996047430830039,
+      "paintedColumns": 253,
+      "anchorDistancePx": 1.4142135623730951,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_rear_02",
+      "bottomFlatShare": 0.1976190476190476,
+      "paintedColumns": 420,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_rear_03",
+      "bottomFlatShare": 0.31363636363636366,
+      "paintedColumns": 220,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_gorge_01",
+      "bottomFlatShare": 0.3161290322580645,
+      "paintedColumns": 310,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_bamboo_gorge_02",
+      "bottomFlatShare": 0.17674418604651163,
+      "paintedColumns": 215,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_middle_01",
+      "bottomFlatShare": 0.10037174721189591,
+      "paintedColumns": 269,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_middle_02",
+      "bottomFlatShare": 0.1056338028169014,
+      "paintedColumns": 284,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_middle_03",
+      "bottomFlatShare": 0.11578947368421053,
+      "paintedColumns": 190,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_north_01",
+      "bottomFlatShare": 0.16363636363636364,
+      "paintedColumns": 275,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        5.5901699437494745,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_north_02",
+      "bottomFlatShare": 0.08010335917312661,
+      "paintedColumns": 387,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_north_03",
+      "bottomFlatShare": 0.10416666666666667,
+      "paintedColumns": 288,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_east_01",
+      "bottomFlatShare": 0.08405797101449275,
+      "paintedColumns": 345,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_east_02",
+      "bottomFlatShare": 0.10526315789473684,
+      "paintedColumns": 285,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_south_01",
+      "bottomFlatShare": 0.12295081967213115,
+      "paintedColumns": 244,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_south_02",
+      "bottomFlatShare": 0.1700404858299595,
+      "paintedColumns": 247,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_bamboo_south_03",
+      "bottomFlatShare": 0.28346456692913385,
+      "paintedColumns": 127,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_001_01",
+      "bottomFlatShare": 0.14285714285714285,
+      "paintedColumns": 231,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        1.118033988749895,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_001_02",
+      "bottomFlatShare": 0.17404129793510326,
+      "paintedColumns": 339,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_001_03",
+      "bottomFlatShare": 0.0796812749003984,
+      "paintedColumns": 251,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_002_01",
+      "bottomFlatShare": 0.10736196319018405,
+      "paintedColumns": 326,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        7.3824115301167,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_002_02",
+      "bottomFlatShare": 0.19680851063829788,
+      "paintedColumns": 376,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_002_03",
+      "bottomFlatShare": 0.08421052631578947,
+      "paintedColumns": 285,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_003_01",
+      "bottomFlatShare": 0.060267857142857144,
+      "paintedColumns": 448,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        21.242645786248,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_003_02",
+      "bottomFlatShare": 0.14285714285714285,
+      "paintedColumns": 252,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_003_03",
+      "bottomFlatShare": 0.10820895522388059,
+      "paintedColumns": 268,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_004_01",
+      "bottomFlatShare": 0.07210031347962383,
+      "paintedColumns": 319,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_004_02",
+      "bottomFlatShare": 0.15714285714285714,
+      "paintedColumns": 280,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_004_03",
+      "bottomFlatShare": 0.10144927536231885,
+      "paintedColumns": 276,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_005_01",
+      "bottomFlatShare": 0.09966777408637874,
+      "paintedColumns": 301,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        5.1478150704935,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_005_02",
+      "bottomFlatShare": 0.10863509749303621,
+      "paintedColumns": 359,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_005_03",
+      "bottomFlatShare": 0.10416666666666667,
+      "paintedColumns": 240,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_north_01",
+      "bottomFlatShare": 0.17318435754189945,
+      "paintedColumns": 179,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        5.024937810560445,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_north_02",
+      "bottomFlatShare": 0.11081081081081082,
+      "paintedColumns": 370,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_north_03",
+      "bottomFlatShare": 0.189873417721519,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_west_01",
+      "bottomFlatShare": 0.16216216216216217,
+      "paintedColumns": 222,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_west_02",
+      "bottomFlatShare": 0.2534246575342466,
+      "paintedColumns": 292,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_west_03",
+      "bottomFlatShare": 0.1971153846153846,
+      "paintedColumns": 208,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_south_01",
+      "bottomFlatShare": 0.291970802919708,
+      "paintedColumns": 137,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_south_02",
+      "bottomFlatShare": 0.18791946308724833,
+      "paintedColumns": 298,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_bamboo_south_03",
+      "bottomFlatShare": 0.19736842105263158,
+      "paintedColumns": 152,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_011_01",
+      "bottomFlatShare": 0.16853932584269662,
+      "paintedColumns": 178,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_011_02",
+      "bottomFlatShare": 0.1264705882352941,
+      "paintedColumns": 340,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_011_03",
+      "bottomFlatShare": 0.1610738255033557,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_012_01",
+      "bottomFlatShare": 0.2023121387283237,
+      "paintedColumns": 173,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_012_02",
+      "bottomFlatShare": 0.13783783783783785,
+      "paintedColumns": 370,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_012_03",
+      "bottomFlatShare": 0.17834394904458598,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        3.2015621187164243,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_013_01",
+      "bottomFlatShare": 0.1588785046728972,
+      "paintedColumns": 214,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_013_02",
+      "bottomFlatShare": 0.10850439882697947,
+      "paintedColumns": 341,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_013_03",
+      "bottomFlatShare": 0.1888111888111888,
+      "paintedColumns": 143,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_014_01",
+      "bottomFlatShare": 0.15723270440251572,
+      "paintedColumns": 159,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        1.5811388300841898,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_014_02",
+      "bottomFlatShare": 0.11019283746556474,
+      "paintedColumns": 363,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_014_03",
+      "bottomFlatShare": 0.19186046511627908,
+      "paintedColumns": 172,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_015_01",
+      "bottomFlatShare": 0.13953488372093023,
+      "paintedColumns": 172,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_015_02",
+      "bottomFlatShare": 0.16566265060240964,
+      "paintedColumns": 332,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_015_03",
+      "bottomFlatShare": 0.19424460431654678,
+      "paintedColumns": 139,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_016",
+      "bottomFlatShare": 0.0890909090909091,
+      "paintedColumns": 550,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_017",
+      "bottomFlatShare": 0.10207612456747404,
+      "paintedColumns": 578,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region000_fern_west",
+      "bottomFlatShare": 0.22625698324022347,
+      "paintedColumns": 358,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region005_fern_east",
+      "bottomFlatShare": 0.22818791946308725,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_fern",
+      "bottomFlatShare": 0.19230769230769232,
+      "paintedColumns": 156,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_1",
+      "bottomFlatShare": 0.19827586206896552,
+      "paintedColumns": 116,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_2",
+      "bottomFlatShare": 0.1592920353982301,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_3",
+      "bottomFlatShare": 0.23448275862068965,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_4",
+      "bottomFlatShare": 0.23076923076923078,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_5",
+      "bottomFlatShare": 0.26495726495726496,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_6",
+      "bottomFlatShare": 0.1917808219178082,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_7",
+      "bottomFlatShare": 0.2627118644067797,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_8",
+      "bottomFlatShare": 0.21367521367521367,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_9",
+      "bottomFlatShare": 0.15862068965517243,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_10",
+      "bottomFlatShare": 0.211864406779661,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_11",
+      "bottomFlatShare": 0.21238938053097345,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_12",
+      "bottomFlatShare": 0.19310344827586207,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_13",
+      "bottomFlatShare": 0.2564102564102564,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_14",
+      "bottomFlatShare": 0.1875,
+      "paintedColumns": 112,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_15",
+      "bottomFlatShare": 0.1592920353982301,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_16",
+      "bottomFlatShare": 0.21367521367521367,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_17",
+      "bottomFlatShare": 0.23008849557522124,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_18",
+      "bottomFlatShare": 0.1643835616438356,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_19",
+      "bottomFlatShare": 0.20353982300884957,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_20",
+      "bottomFlatShare": 0.211864406779661,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_21",
+      "bottomFlatShare": 0.1643835616438356,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_22",
+      "bottomFlatShare": 0.2459016393442623,
+      "paintedColumns": 61,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_shrub_border_23",
+      "bottomFlatShare": 0.20689655172413793,
+      "paintedColumns": 116,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_fern_border_24",
+      "bottomFlatShare": 0.1506849315068493,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_1",
+      "bottomFlatShare": 0.1643835616438356,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_2",
+      "bottomFlatShare": 0.14285714285714285,
+      "paintedColumns": 161,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_3",
+      "bottomFlatShare": 0.17424242424242425,
+      "paintedColumns": 132,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_4",
+      "bottomFlatShare": 0.2054794520547945,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_5",
+      "bottomFlatShare": 0.16560509554140126,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_6",
+      "bottomFlatShare": 0.1984126984126984,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_7",
+      "bottomFlatShare": 0.13380281690140844,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_8",
+      "bottomFlatShare": 0.15432098765432098,
+      "paintedColumns": 162,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_9",
+      "bottomFlatShare": 0.14285714285714285,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_10",
+      "bottomFlatShare": 0.1888111888111888,
+      "paintedColumns": 143,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_11",
+      "bottomFlatShare": 0.16455696202531644,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_12",
+      "bottomFlatShare": 0.1984126984126984,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_13",
+      "bottomFlatShare": 0.20567375886524822,
+      "paintedColumns": 141,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_14",
+      "bottomFlatShare": 0.19745222929936307,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_15",
+      "bottomFlatShare": 0.15873015873015872,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_16",
+      "bottomFlatShare": 0.15753424657534246,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_17",
+      "bottomFlatShare": 0.14556962025316456,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_18",
+      "bottomFlatShare": 0.15079365079365079,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_19",
+      "bottomFlatShare": 0.16551724137931034,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_20",
+      "bottomFlatShare": 0.16560509554140126,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_21",
+      "bottomFlatShare": 0.168,
+      "paintedColumns": 125,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_22",
+      "bottomFlatShare": 0.1619718309859155,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_23",
+      "bottomFlatShare": 0.15822784810126583,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_24",
+      "bottomFlatShare": 0.232,
+      "paintedColumns": 125,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_25",
+      "bottomFlatShare": 0.19014084507042253,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_26",
+      "bottomFlatShare": 0.17391304347826086,
+      "paintedColumns": 161,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_27",
+      "bottomFlatShare": 0.24,
+      "paintedColumns": 125,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_28",
+      "bottomFlatShare": 0.14788732394366197,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_29",
+      "bottomFlatShare": 0.14556962025316456,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_30",
+      "bottomFlatShare": 0.28169014084507044,
+      "paintedColumns": 71,
+      "anchorDistancePx": 1.4142135623730951,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_31",
+      "bottomFlatShare": 0.18571428571428572,
+      "paintedColumns": 140,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_32",
+      "bottomFlatShare": 0.14556962025316456,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_33",
+      "bottomFlatShare": 0.2,
+      "paintedColumns": 125,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_34",
+      "bottomFlatShare": 0.21379310344827587,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_35",
+      "bottomFlatShare": 0.19875776397515527,
+      "paintedColumns": 161,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_36",
+      "bottomFlatShare": 0.16,
+      "paintedColumns": 125,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_37",
+      "bottomFlatShare": 0.2112676056338028,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_38",
+      "bottomFlatShare": 0.18012422360248448,
+      "paintedColumns": 161,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_39",
+      "bottomFlatShare": 0.2777777777777778,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_40",
+      "bottomFlatShare": 0.34965034965034963,
+      "paintedColumns": 143,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_41",
+      "bottomFlatShare": 0.31645569620253167,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_42",
+      "bottomFlatShare": 0.2230769230769231,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_43",
+      "bottomFlatShare": 0.3356643356643357,
+      "paintedColumns": 143,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_44",
+      "bottomFlatShare": 0.25,
+      "paintedColumns": 160,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_45",
+      "bottomFlatShare": 0.29365079365079366,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_46",
+      "bottomFlatShare": 0.33098591549295775,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_47",
+      "bottomFlatShare": 0.34810126582278483,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_floor_48",
+      "bottomFlatShare": 0.2755905511811024,
+      "paintedColumns": 127,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_1",
+      "bottomFlatShare": 0.23134328358208955,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_2",
+      "bottomFlatShare": 0.26490066225165565,
+      "paintedColumns": 151,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_3",
+      "bottomFlatShare": 0.3305084745762712,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_4",
+      "bottomFlatShare": 0.27205882352941174,
+      "paintedColumns": 136,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_5",
+      "bottomFlatShare": 0.19205298013245034,
+      "paintedColumns": 151,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_6",
+      "bottomFlatShare": 0.3445378151260504,
+      "paintedColumns": 119,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_7",
+      "bottomFlatShare": 0.26865671641791045,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_8",
+      "bottomFlatShare": 0.21476510067114093,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_9",
+      "bottomFlatShare": 0.3305084745762712,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_10",
+      "bottomFlatShare": 0.23076923076923078,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_11",
+      "bottomFlatShare": 0.28,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_12",
+      "bottomFlatShare": 0.2543859649122807,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_13",
+      "bottomFlatShare": 0.2835820895522388,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_14",
+      "bottomFlatShare": 0.2465753424657534,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_15",
+      "bottomFlatShare": 0.20512820512820512,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_16",
+      "bottomFlatShare": 0.26865671641791045,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_17",
+      "bottomFlatShare": 0.21333333333333335,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_18",
+      "bottomFlatShare": 0.30701754385964913,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_19",
+      "bottomFlatShare": 0.19402985074626866,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_20",
+      "bottomFlatShare": 0.19047619047619047,
+      "paintedColumns": 147,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_21",
+      "bottomFlatShare": 0.24369747899159663,
+      "paintedColumns": 119,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_22",
+      "bottomFlatShare": 0.23076923076923078,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_23",
+      "bottomFlatShare": 0.12666666666666668,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_24",
+      "bottomFlatShare": 0.2647058823529412,
+      "paintedColumns": 102,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_25",
+      "bottomFlatShare": 0.20454545454545456,
+      "paintedColumns": 132,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_26",
+      "bottomFlatShare": 0.2413793103448276,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_27",
+      "bottomFlatShare": 0.20689655172413793,
+      "paintedColumns": 116,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_28",
+      "bottomFlatShare": 0.2,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_29",
+      "bottomFlatShare": 0.16666666666666666,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_30",
+      "bottomFlatShare": 0.30357142857142855,
+      "paintedColumns": 112,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_31",
+      "bottomFlatShare": 0.24060150375939848,
+      "paintedColumns": 133,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_32",
+      "bottomFlatShare": 0.21333333333333335,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_33",
+      "bottomFlatShare": 0.31896551724137934,
+      "paintedColumns": 116,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_34",
+      "bottomFlatShare": 0.20930232558139536,
+      "paintedColumns": 129,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_35",
+      "bottomFlatShare": 0.18,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_36",
+      "bottomFlatShare": 0.2072072072072072,
+      "paintedColumns": 111,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_37",
+      "bottomFlatShare": 0.2196969696969697,
+      "paintedColumns": 132,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_38",
+      "bottomFlatShare": 0.21333333333333335,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_39",
+      "bottomFlatShare": 0.28205128205128205,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_40",
+      "bottomFlatShare": 0.16030534351145037,
+      "paintedColumns": 131,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_41",
+      "bottomFlatShare": 0.22,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_42",
+      "bottomFlatShare": 0.21052631578947367,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_43",
+      "bottomFlatShare": 0.21481481481481482,
+      "paintedColumns": 135,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_44",
+      "bottomFlatShare": 0.1724137931034483,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_45",
+      "bottomFlatShare": 0.18487394957983194,
+      "paintedColumns": 119,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_46",
+      "bottomFlatShare": 0.23846153846153847,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_47",
+      "bottomFlatShare": 0.16778523489932887,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_48",
+      "bottomFlatShare": 0.22608695652173913,
+      "paintedColumns": 115,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_49",
+      "bottomFlatShare": 0.16417910447761194,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_50",
+      "bottomFlatShare": 0.1360544217687075,
+      "paintedColumns": 147,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_51",
+      "bottomFlatShare": 0.19491525423728814,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_52",
+      "bottomFlatShare": 0.22388059701492538,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_53",
+      "bottomFlatShare": 0.21476510067114093,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_54",
+      "bottomFlatShare": 0.25217391304347825,
+      "paintedColumns": 115,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_55",
+      "bottomFlatShare": 0.1791044776119403,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_56",
+      "bottomFlatShare": 0.1643835616438356,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_57",
+      "bottomFlatShare": 0.19491525423728814,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_58",
+      "bottomFlatShare": 0.17094017094017094,
+      "paintedColumns": 117,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_59",
+      "bottomFlatShare": 0.17333333333333334,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_60",
+      "bottomFlatShare": 0.25510204081632654,
+      "paintedColumns": 98,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_61",
+      "bottomFlatShare": 0.3082706766917293,
+      "paintedColumns": 133,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_62",
+      "bottomFlatShare": 0.14383561643835616,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_63",
+      "bottomFlatShare": 0.2184873949579832,
+      "paintedColumns": 119,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_64",
+      "bottomFlatShare": 0.16153846153846155,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_65",
+      "bottomFlatShare": 0.21333333333333335,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_66",
+      "bottomFlatShare": 0.20175438596491227,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_67",
+      "bottomFlatShare": 0.14925373134328357,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_68",
+      "bottomFlatShare": 0.1610738255033557,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_69",
+      "bottomFlatShare": 0.15966386554621848,
+      "paintedColumns": 119,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_70",
+      "bottomFlatShare": 0.14925373134328357,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_71",
+      "bottomFlatShare": 0.22666666666666666,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_72",
+      "bottomFlatShare": 0.24561403508771928,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_73",
+      "bottomFlatShare": 0.18796992481203006,
+      "paintedColumns": 133,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_74",
+      "bottomFlatShare": 0.1793103448275862,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_75",
+      "bottomFlatShare": 0.23931623931623933,
+      "paintedColumns": 117,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_76",
+      "bottomFlatShare": 0.20300751879699247,
+      "paintedColumns": 133,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_77",
+      "bottomFlatShare": 0.20666666666666667,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_78",
+      "bottomFlatShare": 0.23893805309734514,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_79",
+      "bottomFlatShare": 0.1791044776119403,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_80",
+      "bottomFlatShare": 0.2413793103448276,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_81",
+      "bottomFlatShare": 0.2457627118644068,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_82",
+      "bottomFlatShare": 0.19230769230769232,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_83",
+      "bottomFlatShare": 0.14666666666666667,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_84",
+      "bottomFlatShare": 0.1694915254237288,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_85",
+      "bottomFlatShare": 0.30597014925373134,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_86",
+      "bottomFlatShare": 0.17123287671232876,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_87",
+      "bottomFlatShare": 0.2796610169491525,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_88",
+      "bottomFlatShare": 0.22115384615384615,
+      "paintedColumns": 104,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_89",
+      "bottomFlatShare": 0.18,
+      "paintedColumns": 150,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_90",
+      "bottomFlatShare": 0.19298245614035087,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_91",
+      "bottomFlatShare": 0.16541353383458646,
+      "paintedColumns": 133,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_92",
+      "bottomFlatShare": 0.22297297297297297,
+      "paintedColumns": 148,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_93",
+      "bottomFlatShare": 0.2542372881355932,
+      "paintedColumns": 118,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_94",
+      "bottomFlatShare": 0.17692307692307693,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_95",
+      "bottomFlatShare": 0.1610738255033557,
+      "paintedColumns": 149,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_fern_cluster_96",
+      "bottomFlatShare": 0.15789473684210525,
+      "paintedColumns": 114,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_island",
+      "bottomFlatShare": 0.16883116883116883,
+      "paintedColumns": 154,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_meadow",
+      "bottomFlatShare": 0.1721311475409836,
+      "paintedColumns": 122,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_north",
+      "bottomFlatShare": 0.16981132075471697,
+      "paintedColumns": 106,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_northeast",
+      "bottomFlatShare": 0.25384615384615383,
+      "paintedColumns": 130,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_south",
+      "bottomFlatShare": 0.15503875968992248,
+      "paintedColumns": 129,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_fern_southwest",
+      "bottomFlatShare": 0.13259668508287292,
+      "paintedColumns": 181,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_flower_shrub_south",
+      "bottomFlatShare": 0.23118279569892472,
+      "paintedColumns": 186,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_eastmiddle",
+      "bottomFlatShare": 0.3412698412698413,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_eastnorth",
+      "bottomFlatShare": 0.28421052631578947,
+      "paintedColumns": 95,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_rivermiddle",
+      "bottomFlatShare": 0.22123893805309736,
+      "paintedColumns": 113,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_riverwest",
+      "bottomFlatShare": 0.24761904761904763,
+      "paintedColumns": 105,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_southwest",
+      "bottomFlatShare": 0.25139664804469275,
+      "paintedColumns": 179,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_westmiddle",
+      "bottomFlatShare": 0.21686746987951808,
+      "paintedColumns": 166,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_fern_westnorth",
+      "bottomFlatShare": 0.2474747474747475,
+      "paintedColumns": 198,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_flower_shrub_south",
+      "bottomFlatShare": 0.3469387755102041,
+      "paintedColumns": 98,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_fern_center",
+      "bottomFlatShare": 0.2537313432835821,
+      "paintedColumns": 134,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_fern_east",
+      "bottomFlatShare": 0.30952380952380953,
+      "paintedColumns": 126,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_boulder",
+      "bottomFlatShare": 0.2198952879581152,
+      "paintedColumns": 382,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_036",
+      "bottomFlatShare": 0.23722627737226276,
+      "paintedColumns": 274,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_037",
+      "bottomFlatShare": 0.24620060790273557,
+      "paintedColumns": 329,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_038",
+      "bottomFlatShare": 0.2887537993920973,
+      "paintedColumns": 329,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_040",
+      "bottomFlatShare": 0.3079470198675497,
+      "paintedColumns": 302,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_041",
+      "bottomFlatShare": 0.23443223443223443,
+      "paintedColumns": 273,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_crag_terrace",
+      "bottomFlatShare": 0.18114602587800369,
+      "paintedColumns": 541,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_2420_850",
+      "bottomFlatShare": 0.14556962025316456,
+      "paintedColumns": 316,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_4470_720",
+      "bottomFlatShare": 0.31715210355987056,
+      "paintedColumns": 309,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_3450_3080",
+      "bottomFlatShare": 0.33653846153846156,
+      "paintedColumns": 312,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_4750_2930",
+      "bottomFlatShare": 0.13015873015873017,
+      "paintedColumns": 315,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_1300_1830",
+      "bottomFlatShare": 0.14150943396226415,
+      "paintedColumns": 318,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region003_boulder_2900_2220",
+      "bottomFlatShare": 0.10725552050473186,
+      "paintedColumns": 317,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_crag_moss_northwest",
+      "bottomFlatShare": 0.14285714285714285,
+      "paintedColumns": 630,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_1000_3410",
+      "bottomFlatShare": 0.21095890410958903,
+      "paintedColumns": 365,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_4350_2900",
+      "bottomFlatShare": 0.19166666666666668,
+      "paintedColumns": 360,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_3800_1020",
+      "bottomFlatShare": 0.1771117166212534,
+      "paintedColumns": 367,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_5500_1680",
+      "bottomFlatShare": 0.29508196721311475,
+      "paintedColumns": 366,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_2830_1350",
+      "bottomFlatShare": 0.21052631578947367,
+      "paintedColumns": 361,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_4790_2090",
+      "bottomFlatShare": 0.23480662983425415,
+      "paintedColumns": 362,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_6000_2010",
+      "bottomFlatShare": 0.2134387351778656,
+      "paintedColumns": 253,
+      "anchorDistancePx": 1.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region004_boulder_moss_2200_350",
+      "bottomFlatShare": 0.1557377049180328,
+      "paintedColumns": 366,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_midriver",
+      "bottomFlatShare": 0.1543859649122807,
+      "paintedColumns": 285,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_northwest",
+      "bottomFlatShare": 0.20949720670391062,
+      "paintedColumns": 358,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_south",
+      "bottomFlatShare": 0.3014256619144603,
+      "paintedColumns": 491,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region007_boulder_riversouth",
+      "bottomFlatShare": 0.30116959064327486,
+      "paintedColumns": 342,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region008_boulder_south",
+      "bottomFlatShare": 0.10821643286573146,
+      "paintedColumns": 499,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_019",
+      "bottomFlatShare": 0.3246753246753247,
+      "paintedColumns": 154,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_020",
+      "bottomFlatShare": 0.23943661971830985,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_021",
+      "bottomFlatShare": 0.2848101265822785,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_022",
+      "bottomFlatShare": 0.32116788321167883,
+      "paintedColumns": 137,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_023",
+      "bottomFlatShare": 0.2602739726027397,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_024",
+      "bottomFlatShare": 0.2695035460992908,
+      "paintedColumns": 141,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_025",
+      "bottomFlatShare": 0.310126582278481,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_026",
+      "bottomFlatShare": 0.2896551724137931,
+      "paintedColumns": 145,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region001_placement_027",
+      "bottomFlatShare": 0.31690140845070425,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_028",
+      "bottomFlatShare": 0.22929936305732485,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_029",
+      "bottomFlatShare": 0.2465753424657534,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_030",
+      "bottomFlatShare": 0.2848101265822785,
+      "paintedColumns": 158,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_031",
+      "bottomFlatShare": 0.2605633802816901,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_032",
+      "bottomFlatShare": 0.21656050955414013,
+      "paintedColumns": 157,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_033",
+      "bottomFlatShare": 0.24836601307189543,
+      "paintedColumns": 153,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_034",
+      "bottomFlatShare": 0.1917808219178082,
+      "paintedColumns": 146,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_035",
+      "bottomFlatShare": 0.2605633802816901,
+      "paintedColumns": 142,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region002_placement_039",
+      "bottomFlatShare": 0.29218106995884774,
+      "paintedColumns": 243,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_eastbank",
+      "bottomFlatShare": 0.22137404580152673,
+      "paintedColumns": 262,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_north",
+      "bottomFlatShare": 0.28780487804878047,
+      "paintedColumns": 205,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    },
+    {
+      "id": "region006_boulder_southwest",
+      "bottomFlatShare": 0.16326530612244897,
+      "paintedColumns": 196,
+      "anchorDistancePx": 0.0,
+      "footprintDistancePx": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failures": []
+    }
+  ]
+}

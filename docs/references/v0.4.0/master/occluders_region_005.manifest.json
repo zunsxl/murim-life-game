@@ -1,0 +1,238 @@
+{
+  "regionIndex": 5,
+  "atlasWidthPx": 4096,
+  "atlasHeightPx": 2048,
+  "occluders": [
+    {
+      "id": "region005_pine_meadow",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        11104,
+        8492
+      ],
+      "base": {
+        "atlasX": 1096,
+        "atlasY": 988,
+        "widthPx": 708,
+        "heightPx": 528,
+        "masterX0": 10740,
+        "masterY0": 7976
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1504,
+        "widthPx": 892,
+        "heightPx": 544,
+        "masterX0": 10676,
+        "masterY0": 7888
+      },
+      "fadeRectMasterPx": [
+        10684,
+        7894,
+        11562,
+        8425
+      ],
+      "footprintMasterPx": [
+        11150.0,
+        8437.0,
+        11150.0,
+        8437.0,
+        41.6
+      ]
+    },
+    {
+      "id": "region005_pine_southwest",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        7344,
+        10048
+      ],
+      "base": {
+        "atlasX": 1588,
+        "atlasY": 540,
+        "widthPx": 720,
+        "heightPx": 444,
+        "masterX0": 6968,
+        "masterY0": 9612
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1032,
+        "widthPx": 1016,
+        "heightPx": 468,
+        "masterX0": 6844,
+        "masterY0": 9524
+      },
+      "fadeRectMasterPx": [
+        6849,
+        9531,
+        7855,
+        9988
+      ],
+      "footprintMasterPx": [
+        7321.0,
+        9998.0,
+        7321.0,
+        9998.0,
+        41.6
+      ]
+    },
+    {
+      "id": "region005_pine_southeast",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        10024,
+        9512
+      ],
+      "base": {
+        "atlasX": 1588,
+        "atlasY": 108,
+        "widthPx": 664,
+        "heightPx": 428,
+        "masterX0": 9664,
+        "masterY0": 9104
+      },
+      "canopy": {
+        "atlasX": 896,
+        "atlasY": 1520,
+        "widthPx": 856,
+        "heightPx": 528,
+        "masterX0": 9556,
+        "masterY0": 8936
+      },
+      "fadeRectMasterPx": [
+        9564,
+        8944,
+        10404,
+        9457
+      ],
+      "footprintMasterPx": [
+        10037.0,
+        9469.0,
+        10037.0,
+        9469.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region005_flower_south",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        9360,
+        10120
+      ],
+      "base": {
+        "atlasX": 2256,
+        "atlasY": 40,
+        "widthPx": 564,
+        "heightPx": 496,
+        "masterX0": 9116,
+        "masterY0": 9632
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 56,
+        "widthPx": 792,
+        "heightPx": 560,
+        "masterX0": 8952,
+        "masterY0": 9496
+      },
+      "fadeRectMasterPx": [
+        8957,
+        9504,
+        9739,
+        10049
+      ],
+      "footprintMasterPx": [
+        9382.0,
+        10061.0,
+        9382.0,
+        10061.0,
+        35.2
+      ]
+    },
+    {
+      "id": "region005_flower_east",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12024,
+        8864
+      ],
+      "base": {
+        "atlasX": 1756,
+        "atlasY": 1548,
+        "widthPx": 736,
+        "heightPx": 500,
+        "masterX0": 11668,
+        "masterY0": 8384
+      },
+      "canopy": {
+        "atlasX": 796,
+        "atlasY": 64,
+        "widthPx": 788,
+        "heightPx": 552,
+        "masterX0": 11616,
+        "masterY0": 8260
+      },
+      "fadeRectMasterPx": [
+        11624,
+        8268,
+        12399,
+        8806
+      ],
+      "footprintMasterPx": [
+        12038.0,
+        8817.0,
+        12038.0,
+        8817.0,
+        35.2
+      ]
+    },
+    {
+      "id": "region005_crag_meadow",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        10224,
+        9064
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 620,
+        "widthPx": 1092,
+        "heightPx": 408,
+        "masterX0": 10060,
+        "masterY0": 8668
+      },
+      "footprintMasterPx": [
+        10070.0,
+        9049.0,
+        10684.0,
+        9024.0,
+        89.60000000000001
+      ]
+    },
+    {
+      "id": "region005_fern_east",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        11824,
+        8976
+      ],
+      "base": {
+        "atlasX": 1096,
+        "atlasY": 860,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 11740,
+        "masterY0": 8860
+      },
+      "footprintMasterPx": [
+        11792.0,
+        8964.0,
+        11852.0,
+        8961.0,
+        32.0
+      ]
+    }
+  ]
+}

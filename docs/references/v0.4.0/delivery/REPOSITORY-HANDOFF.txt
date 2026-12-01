@@ -1,0 +1,19 @@
+Revision 4 art delivery for PR #16
+
+Runtime replacements are in Assets/Resources/Art/Ground and Occluders (18 PNGs).
+Contract masters and manifests are in ../master (21 files).
+Review: review/revision4.html; full gallery: review/index.html.
+Full 18432 x 10368 composite: ../full-3x3-revision4.png (Git LFS).
+Editable layers, native generations, prompts and authoring scripts:
+../production-source-revision4.zip (Git LFS).
+
+SHA256SUMS.json paths are relative to the repository root and hash resolved file contents,
+not Git LFS pointer text. Other validation and provenance records describe the original
+production delivery and can retain authoring-machine paths.
+
+The atlas coordinates and placement manifests require ARCH-002 Core table regeneration.
+Unity metadata/GUIDs, code, region tables and mist PNGs are unchanged in this art commit.
+Do not use the new atlases with old region table coordinates for visual acceptance.
+Apply the one documented probe endpoint adjustment during table derivation.
+Unity import, live fade/walking checks and owner playtest remain pending.
+The Implementer/Technical Writer must update Assets/Art/ART_README.md from this provenance.

@@ -1,0 +1,693 @@
+{
+  "reason": "Relocate roots from exposed rock faces and waterfall-bank stone onto grassy ground; preserve complete objects and translate collision contacts with their artwork.",
+  "changes": [
+    {
+      "index": 1,
+      "id": "region000_tree_west",
+      "beforeAnchor": [
+        7224,
+        4840
+      ],
+      "afterAnchor": [
+        7968,
+        4760
+      ],
+      "translationMasterPx": [
+        744,
+        -80
+      ]
+    },
+    {
+      "index": 3,
+      "id": "region001_flower_small",
+      "beforeAnchor": [
+        7744,
+        1960
+      ],
+      "afterAnchor": [
+        8624,
+        2120
+      ],
+      "translationMasterPx": [
+        880,
+        160
+      ]
+    },
+    {
+      "index": 7,
+      "id": "region001_flower_south",
+      "beforeAnchor": [
+        7504,
+        3200
+      ],
+      "afterAnchor": [
+        7776,
+        3120
+      ],
+      "translationMasterPx": [
+        272,
+        -80
+      ]
+    },
+    {
+      "index": 69,
+      "id": "region008_pine_north",
+      "beforeAnchor": [
+        2540,
+        504
+      ],
+      "afterAnchor": [
+        3120,
+        1040
+      ],
+      "translationMasterPx": [
+        580,
+        536
+      ]
+    },
+    {
+      "index": 70,
+      "id": "region008_pine_south",
+      "beforeAnchor": [
+        3192,
+        3168
+      ],
+      "afterAnchor": [
+        3504,
+        3080
+      ],
+      "translationMasterPx": [
+        312,
+        -88
+      ]
+    },
+    {
+      "index": 75,
+      "id": "region005_pine_southeast",
+      "beforeAnchor": [
+        10664,
+        9760
+      ],
+      "afterAnchor": [
+        10024,
+        9512
+      ],
+      "translationMasterPx": [
+        -640,
+        -248
+      ]
+    },
+    {
+      "index": 76,
+      "id": "region005_flower_south",
+      "beforeAnchor": [
+        9784,
+        10288
+      ],
+      "afterAnchor": [
+        9360,
+        10120
+      ],
+      "translationMasterPx": [
+        -424,
+        -168
+      ]
+    },
+    {
+      "index": 81,
+      "id": "region002_pine_river",
+      "beforeAnchor": [
+        16028,
+        1800
+      ],
+      "afterAnchor": [
+        15808,
+        1520
+      ],
+      "translationMasterPx": [
+        -220,
+        -280
+      ]
+    },
+    {
+      "index": 82,
+      "id": "region002_pine_hill",
+      "beforeAnchor": [
+        17888,
+        2232
+      ],
+      "afterAnchor": [
+        17568,
+        2024
+      ],
+      "translationMasterPx": [
+        -320,
+        -208
+      ]
+    },
+    {
+      "index": 83,
+      "id": "region002_broad_northeast",
+      "beforeAnchor": [
+        17928,
+        576
+      ],
+      "afterAnchor": [
+        18000,
+        1760
+      ],
+      "translationMasterPx": [
+        72,
+        1184
+      ]
+    },
+    {
+      "index": 97,
+      "id": "region008_pine_center",
+      "beforeAnchor": [
+        2992,
+        1340
+      ],
+      "afterAnchor": [
+        2600,
+        1220
+      ],
+      "translationMasterPx": [
+        -392,
+        -120
+      ]
+    },
+    {
+      "index": 98,
+      "id": "region008_pine_west",
+      "beforeAnchor": [
+        640,
+        1880
+      ],
+      "afterAnchor": [
+        528,
+        1424
+      ],
+      "translationMasterPx": [
+        -112,
+        -456
+      ]
+    },
+    {
+      "index": 99,
+      "id": "region008_pine_lower",
+      "beforeAnchor": [
+        1920,
+        2992
+      ],
+      "afterAnchor": [
+        1496,
+        2720
+      ],
+      "translationMasterPx": [
+        -424,
+        -272
+      ]
+    },
+    {
+      "index": 108,
+      "id": "region002_placement_018",
+      "beforeAnchor": [
+        18248,
+        920
+      ],
+      "afterAnchor": [
+        16968,
+        1200
+      ],
+      "translationMasterPx": [
+        -1280,
+        280
+      ]
+    },
+    {
+      "index": 119,
+      "id": "region001_bamboo_east_01",
+      "beforeAnchor": [
+        11723,
+        1537
+      ],
+      "afterAnchor": [
+        11723,
+        1377
+      ],
+      "translationMasterPx": [
+        0,
+        -160
+      ]
+    },
+    {
+      "index": 120,
+      "id": "region001_bamboo_east_02",
+      "beforeAnchor": [
+        12072,
+        1553
+      ],
+      "afterAnchor": [
+        12072,
+        1393
+      ],
+      "translationMasterPx": [
+        0,
+        -160
+      ]
+    },
+    {
+      "index": 121,
+      "id": "region001_bamboo_south_01",
+      "beforeAnchor": [
+        11683,
+        3309
+      ],
+      "afterAnchor": [
+        10531,
+        1965
+      ],
+      "translationMasterPx": [
+        -1152,
+        -1344
+      ]
+    },
+    {
+      "index": 122,
+      "id": "region001_bamboo_south_02",
+      "beforeAnchor": [
+        11904,
+        3360
+      ],
+      "afterAnchor": [
+        10752,
+        2016
+      ],
+      "translationMasterPx": [
+        -1152,
+        -1344
+      ]
+    },
+    {
+      "index": 123,
+      "id": "region001_bamboo_south_03",
+      "beforeAnchor": [
+        12067,
+        3323
+      ],
+      "afterAnchor": [
+        10915,
+        1979
+      ],
+      "translationMasterPx": [
+        -1152,
+        -1344
+      ]
+    },
+    {
+      "index": 157,
+      "id": "region002_placement_014_01",
+      "beforeAnchor": [
+        13650,
+        1649
+      ],
+      "afterAnchor": [
+        13650,
+        1329
+      ],
+      "translationMasterPx": [
+        0,
+        -320
+      ]
+    },
+    {
+      "index": 158,
+      "id": "region002_placement_014_02",
+      "beforeAnchor": [
+        13948,
+        1680
+      ],
+      "afterAnchor": [
+        13948,
+        1360
+      ],
+      "translationMasterPx": [
+        0,
+        -320
+      ]
+    },
+    {
+      "index": 159,
+      "id": "region002_placement_014_03",
+      "beforeAnchor": [
+        14195,
+        1661
+      ],
+      "afterAnchor": [
+        14195,
+        1341
+      ],
+      "translationMasterPx": [
+        0,
+        -320
+      ]
+    },
+    {
+      "index": 160,
+      "id": "region002_placement_015_01",
+      "beforeAnchor": [
+        14432,
+        1326
+      ],
+      "afterAnchor": [
+        14432,
+        1026
+      ],
+      "translationMasterPx": [
+        0,
+        -300
+      ]
+    },
+    {
+      "index": 161,
+      "id": "region002_placement_015_02",
+      "beforeAnchor": [
+        14728,
+        1360
+      ],
+      "afterAnchor": [
+        14728,
+        1060
+      ],
+      "translationMasterPx": [
+        0,
+        -300
+      ]
+    },
+    {
+      "index": 162,
+      "id": "region002_placement_015_03",
+      "beforeAnchor": [
+        14955,
+        1341
+      ],
+      "afterAnchor": [
+        14955,
+        1041
+      ],
+      "translationMasterPx": [
+        0,
+        -300
+      ]
+    },
+    {
+      "index": 164,
+      "id": "region002_placement_017",
+      "beforeAnchor": [
+        17608,
+        528
+      ],
+      "afterAnchor": [
+        16568,
+        1400
+      ],
+      "translationMasterPx": [
+        -1040,
+        872
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_shrub_border_10",
+      "beforeAnchor": [
+        16088,
+        4966
+      ],
+      "afterAnchor": [
+        15808,
+        4942
+      ],
+      "translationMasterPx": [
+        -280,
+        -24
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_fern_border_15",
+      "beforeAnchor": [
+        18368,
+        5036
+      ],
+      "afterAnchor": [
+        18192,
+        5156
+      ],
+      "translationMasterPx": [
+        -176,
+        120
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_shrub_border_16",
+      "beforeAnchor": [
+        17148,
+        6266
+      ],
+      "afterAnchor": [
+        17028,
+        6394
+      ],
+      "translationMasterPx": [
+        -120,
+        128
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_shrub_border_17",
+      "beforeAnchor": [
+        17358,
+        6296
+      ],
+      "afterAnchor": [
+        17262,
+        6456
+      ],
+      "translationMasterPx": [
+        -96,
+        160
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_fern_border_18",
+      "beforeAnchor": [
+        17978,
+        6236
+      ],
+      "afterAnchor": [
+        17882,
+        6092
+      ],
+      "translationMasterPx": [
+        -96,
+        -144
+      ]
+    },
+    {
+      "index": null,
+      "id": "region003_shrub_border_19",
+      "beforeAnchor": [
+        18238,
+        6306
+      ],
+      "afterAnchor": [
+        18238,
+        6450
+      ],
+      "translationMasterPx": [
+        0,
+        144
+      ]
+    },
+    {
+      "index": null,
+      "id": "region004_fern_floor_42",
+      "beforeAnchor": [
+        12638,
+        10212
+      ],
+      "afterAnchor": [
+        12766,
+        10068
+      ],
+      "translationMasterPx": [
+        128,
+        -144
+      ]
+    },
+    {
+      "index": null,
+      "id": "region004_fern_cluster_83",
+      "beforeAnchor": [
+        12565,
+        10249
+      ],
+      "afterAnchor": [
+        12693,
+        10089
+      ],
+      "translationMasterPx": [
+        128,
+        -160
+      ]
+    },
+    {
+      "index": null,
+      "id": "region004_fern_cluster_84",
+      "beforeAnchor": [
+        12724,
+        10193
+      ],
+      "afterAnchor": [
+        12900,
+        10097
+      ],
+      "translationMasterPx": [
+        176,
+        -96
+      ]
+    },
+    {
+      "index": null,
+      "id": "region007_fern_riverwest",
+      "beforeAnchor": [
+        1072,
+        6251
+      ],
+      "afterAnchor": [
+        1168,
+        6091
+      ],
+      "translationMasterPx": [
+        96,
+        -160
+      ]
+    },
+    {
+      "index": null,
+      "id": "region001_placement_021",
+      "beforeAnchor": [
+        9644,
+        2200
+      ],
+      "afterAnchor": [
+        9516,
+        2320
+      ],
+      "translationMasterPx": [
+        -128,
+        120
+      ]
+    },
+    {
+      "index": null,
+      "id": "region001_placement_024",
+      "beforeAnchor": [
+        12064,
+        1780
+      ],
+      "afterAnchor": [
+        11936,
+        1448
+      ],
+      "translationMasterPx": [
+        -128,
+        -332
+      ]
+    },
+    {
+      "index": null,
+      "id": "region001_placement_025",
+      "beforeAnchor": [
+        8104,
+        2260
+      ],
+      "afterAnchor": [
+        8360,
+        2500
+      ],
+      "translationMasterPx": [
+        256,
+        240
+      ]
+    },
+    {
+      "index": null,
+      "id": "region002_placement_028",
+      "beforeAnchor": [
+        14568,
+        2240
+      ],
+      "afterAnchor": [
+        14148,
+        2396
+      ],
+      "translationMasterPx": [
+        -420,
+        156
+      ]
+    },
+    {
+      "index": null,
+      "id": "region006_boulder_northwest",
+      "beforeAnchor": [
+        1280,
+        8240
+      ],
+      "afterAnchor": [
+        1280,
+        8040
+      ],
+      "translationMasterPx": [
+        0,
+        -200
+      ]
+    },
+    {
+      "index": null,
+      "id": "region006_boulder_north",
+      "beforeAnchor": [
+        2720,
+        7765
+      ],
+      "afterAnchor": [
+        2720,
+        7605
+      ],
+      "translationMasterPx": [
+        0,
+        -160
+      ]
+    },
+    {
+      "index": null,
+      "id": "region006_boulder_southwest",
+      "beforeAnchor": [
+        891,
+        9904
+      ],
+      "afterAnchor": [
+        891,
+        9744
+      ],
+      "translationMasterPx": [
+        0,
+        -160
+      ]
+    }
+  ]
+}

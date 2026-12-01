@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rock-contact",
+    "rect": [
+      7168,
+      3264,
+      2304,
+      1536
+    ],
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "registrationMaxPx": 0.0,
+    "wholePatchRGBOffset": [
+      11.0,
+      6.0,
+      10.0
+    ],
+    "edgeCompositePx": 384
+  },
+  {
+    "id": "east-north",
+    "rect": [
+      11008,
+      0,
+      2560,
+      4096
+    ],
+    "nativeSize": [
+      992,
+      1586
+    ],
+    "registrationMaxPx": 24.0,
+    "wholePatchRGBOffset": [
+      -2.0,
+      -5.0,
+      3.0
+    ],
+    "edgeCompositePx": 384
+  },
+  {
+    "id": "east-middle",
+    "rect": [
+      11008,
+      3136,
+      2560,
+      4096
+    ],
+    "nativeSize": [
+      992,
+      1586
+    ],
+    "registrationMaxPx": 24.0,
+    "wholePatchRGBOffset": [
+      -1.0,
+      -3.0,
+      8.0
+    ],
+    "edgeCompositePx": 384
+  },
+  {
+    "id": "east-south",
+    "rect": [
+      11008,
+      6272,
+      2560,
+      4096
+    ],
+    "nativeSize": [
+      992,
+      1586
+    ],
+    "registrationMaxPx": 24.0,
+    "wholePatchRGBOffset": [
+      0.0,
+      -2.0,
+      8.0
+    ],
+    "edgeCompositePx": 384
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "objects": 418,
+  "atlases": [
+    {
+      "region": 0,
+      "width": 4096,
+      "height": 2048,
+      "objects": 14,
+      "cutouts": 23
+    },
+    {
+      "region": 1,
+      "width": 8192,
+      "height": 4096,
+      "objects": 55,
+      "cutouts": 96
+    },
+    {
+      "region": 2,
+      "width": 8192,
+      "height": 4096,
+      "objects": 46,
+      "cutouts": 79
+    },
+    {
+      "region": 3,
+      "width": 4096,
+      "height": 4096,
+      "objects": 42,
+      "cutouts": 50
+    },
+    {
+      "region": 4,
+      "width": 8192,
+      "height": 4096,
+      "objects": 199,
+      "cutouts": 243
+    },
+    {
+      "region": 5,
+      "width": 4096,
+      "height": 2048,
+      "objects": 7,
+      "cutouts": 12
+    },
+    {
+      "region": 6,
+      "width": 2048,
+      "height": 2048,
+      "objects": 17,
+      "cutouts": 21
+    },
+    {
+      "region": 7,
+      "width": 4096,
+      "height": 4096,
+      "objects": 24,
+      "cutouts": 37
+    },
+    {
+      "region": 8,
+      "width": 4096,
+      "height": 2048,
+      "objects": 14,
+      "cutouts": 22
+    }
+  ],
+  "partial": false,
+  "destination": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\outputs\\v0.4.0-production-art"
+}

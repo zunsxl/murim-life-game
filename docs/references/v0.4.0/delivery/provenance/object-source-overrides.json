@@ -1,0 +1,8 @@
+{
+  "reason": "Retain approved non-target subjects from the initial native sheets; use repaired native sheets for targeted subjects. Mechanical cell extraction only.",
+  "objects": {
+    "region001_crag_terrace": "objects_rock_medium_001-initial.png",
+    "region003_boulder_4470_720": "objects_rock_medium_002-initial.png",
+    "region003_boulder_3450_3080": "objects_rock_medium_002-initial.png"
+  }
+}

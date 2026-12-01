@@ -1,0 +1,58 @@
+[
+  {
+    "j": {
+      "id": "rock-contact",
+      "rect": [
+        7168,
+        3264,
+        2304,
+        1536
+      ],
+      "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\rock-contact-input.png"
+    },
+    "prompt": "Use case: precise-object-edit. This image is an edit target: a registered ground-only crop of an elevated orthographic painterly Murim game map. Preserve the exact terrain geography, positions and silhouettes of existing bedrock, small stones, water, waterfalls and shorelines. Preserve the calm fine hand-painted grass texture and upper-left golden sunlight. This is terrain only: no added trees, bamboo, shrubs, buildings, paths, figures, text or standing objects. Maintain the exact framing and aspect ratio, edge to edge, at highest native detail. Outer perimeter must match the supplied image to allow continuous assembly. Repair the obvious rectangular patch in the center-left grass and the abruptly truncated RIGHT edge of the existing small rock cluster near the left-center. Restore that small cluster's natural irregular edge without expanding its footprint appreciably. Repaint the rectangular grass transition as naturally continuous organic grass strokes and dappled light. Keep a broad soft natural ground shadow across the middle-right for the large separate-layer rock that will be placed there; do not paint that large rock. Remove every straight patch outline, but do not blur the surface.",
+    "result": "Generated images are saved to C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620 as C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-7ceef67f-a74c-403e-89bd-294bb0471fdf.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "j": {
+      "id": "east-north",
+      "rect": [
+        11008,
+        0,
+        2560,
+        4096
+      ],
+      "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-north-input.png"
+    },
+    "prompt": "Use case: precise-object-edit. This image is an edit target: a registered ground-only crop of an elevated orthographic painterly Murim game map. Preserve the exact terrain geography, positions and silhouettes of existing bedrock, small stones, water, waterfalls and shorelines. Preserve the calm fine hand-painted grass texture and upper-left golden sunlight. This is terrain only: no added trees, bamboo, shrubs, buildings, paths, figures, text or standing objects. Maintain the exact framing and aspect ratio, edge to edge, at highest native detail. Outer perimeter must match the supplied image to allow continuous assembly. Eliminate the vertical assembly seam down the exact CENTER of this image, including its abrupt change in tonal value, stroke scale and direction. Repaint the central half broadly as one continuous surface, with grass and irregular dappled lighting flowing naturally from left to right. Remove the straight vertical ridge/boundary; it is an assembly error, not terrain. The correction must resolve the broad lighting mismatch, not merely disguise a thin line. Keep actual surrounding slopes, existing water and rock contours fixed. Retain detailed strokes; no smoothing blur, no new straight bands or rectangular tonal patches.",
+    "result": "Generated images are saved to C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620 as C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-8617ba7b-69e6-487f-a5ee-7249d77fb371.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "j": {
+      "id": "east-middle",
+      "rect": [
+        11008,
+        3136,
+        2560,
+        4096
+      ],
+      "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-middle-input.png"
+    },
+    "prompt": "Use case: precise-object-edit. This image is an edit target: a registered ground-only crop of an elevated orthographic painterly Murim game map. Preserve the exact terrain geography, positions and silhouettes of existing bedrock, small stones, water, waterfalls and shorelines. Preserve the calm fine hand-painted grass texture and upper-left golden sunlight. This is terrain only: no added trees, bamboo, shrubs, buildings, paths, figures, text or standing objects. Maintain the exact framing and aspect ratio, edge to edge, at highest native detail. Outer perimeter must match the supplied image to allow continuous assembly. Eliminate the vertical assembly seam down the exact CENTER of this image, including its abrupt change in tonal value, stroke scale and direction. Repaint the central half broadly as one continuous surface, with grass and irregular dappled lighting flowing naturally from left to right. Remove the straight vertical ridge/boundary; it is an assembly error, not terrain. The correction must resolve the broad lighting mismatch, not merely disguise a thin line. Keep actual surrounding slopes, existing water and rock contours fixed. Retain detailed strokes; no smoothing blur, no new straight bands or rectangular tonal patches.",
+    "result": "Generated images are saved to C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620 as C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-e2ecbee9-73bc-4f7c-9de8-37f82e4ff0d4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "j": {
+      "id": "east-south",
+      "rect": [
+        11008,
+        6272,
+        2560,
+        4096
+      ],
+      "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-south-input.png"
+    },
+    "prompt": "Use case: precise-object-edit. This image is an edit target: a registered ground-only crop of an elevated orthographic painterly Murim game map. Preserve the exact terrain geography, positions and silhouettes of existing bedrock, small stones, water, waterfalls and shorelines. Preserve the calm fine hand-painted grass texture and upper-left golden sunlight. This is terrain only: no added trees, bamboo, shrubs, buildings, paths, figures, text or standing objects. Maintain the exact framing and aspect ratio, edge to edge, at highest native detail. Outer perimeter must match the supplied image to allow continuous assembly. Eliminate the vertical assembly seam down the exact CENTER of this image, including its abrupt change in tonal value, stroke scale and direction. Repaint the central half broadly as one continuous surface, with grass and irregular dappled lighting flowing naturally from left to right. Remove the straight vertical ridge/boundary; it is an assembly error, not terrain. The correction must resolve the broad lighting mismatch, not merely disguise a thin line. Keep actual surrounding slopes, existing water and rock contours fixed. Retain detailed strokes; no smoothing blur, no new straight bands or rectangular tonal patches.",
+    "result": "Generated images are saved to C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620 as C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-92e33db0-89c5-491f-9864-881f954391bb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  }
+]

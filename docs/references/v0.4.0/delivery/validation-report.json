@@ -1,0 +1,6950 @@
+{
+  "status": "PASS",
+  "scope": "Offline production-art checks; not Unity integration or owner playtest.",
+  "errors": [],
+  "warnings": [],
+  "runtimeFiles": [
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_000.png",
+      "sizeBytes": 29210874,
+      "sha256": "40c9a7ef8588735fa982f7c293b0f7cf471b5df4465b2c13bf37c708b60fc5b8",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_000.png",
+      "sizeBytes": 8883850,
+      "sha256": "7ca7053f4676524d221a280bd5c4a1b64cf9d7516e33d545873ed57c8da52330",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_001.png",
+      "sizeBytes": 29082189,
+      "sha256": "e5ccf3b66da77ed04ea442977c16ca20ea3cb803025bb45cabb2ff75707ba4d5",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_001.png",
+      "sizeBytes": 20529295,
+      "sha256": "4a42039ad81df528f244eb73ccdf255afb0ad052e880f552f4cee7902cf9467a",
+      "dimensions": [
+        8192,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_002.png",
+      "sizeBytes": 29995571,
+      "sha256": "a63ea41f7d2258f0294b6cc8d2e84c1dee0c975a048db072c79b99731eec81a4",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_002.png",
+      "sizeBytes": 16984038,
+      "sha256": "2f89402d2ecfc71e1989ac7b7cf815d22783bbeed1b45287a260fb454f8f5873",
+      "dimensions": [
+        8192,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_003.png",
+      "sizeBytes": 31743367,
+      "sha256": "573b4625c15141b9225d76dddfa300733fac13ba0ccb2add1b0729da6bd7eaa4",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_003.png",
+      "sizeBytes": 9301370,
+      "sha256": "b452e2e79bfa056b0d81359deb46a9066742fda46d49923f5882803c6c68e2e1",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_004.png",
+      "sizeBytes": 30576807,
+      "sha256": "50826337e62858d5cc58cfc42fe2ec63338b614b7b3f1fdf5fba826061ba9130",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_004.png",
+      "sizeBytes": 26259542,
+      "sha256": "35f35cad77f9c7a48c3939ac2b9c78353d6578cd9c21909048f2f67e329a11eb",
+      "dimensions": [
+        8192,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_005.png",
+      "sizeBytes": 28046839,
+      "sha256": "e0b65500d7ae94b04b345a5349bc4b4257d935f65568d3ec142a71bd257d6479",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_005.png",
+      "sizeBytes": 3737693,
+      "sha256": "22560ec0d3d308292962326c955a83b4b32d55cdf6a8dac4f876510f9658e0fb",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_006.png",
+      "sizeBytes": 25830493,
+      "sha256": "cd849d844d6e02594913e4969b6b8c09945641de60fc93f5e21834e40b46e02a",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_006.png",
+      "sizeBytes": 2707152,
+      "sha256": "72c797447049dca2281a8b3e207ab6fe1e60a5f4ed5ba49b0a759f0aaa0f2d6b",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_007.png",
+      "sizeBytes": 25178778,
+      "sha256": "aa4389f44ae00cf77ae23573a14dd5bf55b84eed91272c730e502e99a7b645c5",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_007.png",
+      "sizeBytes": 8641994,
+      "sha256": "542c1e73b9ccb7db5c4175cebf421ec729bc9a089ad6b5d952ffc056c9dd1074",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Assets/Resources/Art/Ground/ground_region_008.png",
+      "sizeBytes": 29862492,
+      "sha256": "9cc76774477c3f7c57a07d6fdf1c91295659a9e405d6d5d526ec1198249f83c0",
+      "dimensions": [
+        6144,
+        3456
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Assets/Resources/Art/Occluders/occluders_region_008.png",
+      "sizeBytes": 6976379,
+      "sha256": "fc47ad02bdd492b2df2ea5d46acedacb564f851aa417bf550bf7fb8ab2098975",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "objects": 418,
+  "uniqueCutouts": 583,
+  "largeAtlases": 3,
+  "fadeCounts": {
+    "0": 9,
+    "1": 41,
+    "2": 33,
+    "3": 8,
+    "4": 44,
+    "5": 5,
+    "6": 4,
+    "7": 13,
+    "8": 8
+  },
+  "maximumBottomFlatShare": 0.34965034965034963,
+  "maximumAnchorDistancePx": 1.4142135623730951,
+  "maximumFootprintDistancePx": 21.242645786248,
+  "fords": [
+    {
+      "ford": 2,
+      "region": 0,
+      "luminanceRatio": 1.400267324116653
+    },
+    {
+      "ford": 5,
+      "region": 1,
+      "luminanceRatio": 1.667923523954844
+    },
+    {
+      "ford": 1,
+      "region": 5,
+      "luminanceRatio": 2.2386267940797255
+    },
+    {
+      "ford": 4,
+      "region": 6,
+      "luminanceRatio": 1.5478439031389777
+    },
+    {
+      "ford": 3,
+      "region": 7,
+      "luminanceRatio": 1.604006735357761
+    }
+  ],
+  "ground": {
+    "regions": [
+      {
+        "region": 0,
+        "sharpness": 6.230754104571592,
+        "floor": 5.62,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.8329169289386049,
+            "max": 1.2641819902079472,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8497432846340742,
+            "max": 1.1950683388771048,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 1,
+        "sharpness": 5.826170215592858,
+        "floor": 4.89,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.7877857541787247,
+            "max": 1.2995475602838413,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8505535567667807,
+            "max": 1.1723580840946435,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 2,
+        "sharpness": 6.284325410747353,
+        "floor": 5.34,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.8161757702262713,
+            "max": 1.2459950053701687,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.840970547217791,
+            "max": 1.1972086169183132,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 3,
+        "sharpness": 8.236557831967646,
+        "floor": 1.46,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.7879045100490654,
+            "max": 1.1459796777507711,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8481695120671321,
+            "max": 1.1451305547967483,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 4,
+        "sharpness": 7.335971754342848,
+        "floor": 1.39,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.789847737252132,
+            "max": 1.1519550468921849,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8266372619208541,
+            "max": 1.2421962270984956,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 5,
+        "sharpness": 5.549009062104127,
+        "floor": 4.2,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.76269989847077,
+            "max": 1.3811926341561107,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8474710618011636,
+            "max": 1.200279648397053,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 6,
+        "sharpness": 3.6789815936865797,
+        "floor": 2.47,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.8162490887994172,
+            "max": 1.248044090367222,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8375095727726013,
+            "max": 1.239660919755939,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 7,
+        "sharpness": 3.551662673411093,
+        "floor": 2.05,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.7431618591226675,
+            "max": 1.433205316237405,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8662492062725625,
+            "max": 1.14490114778446,
+            "failures": []
+          }
+        ]
+      },
+      {
+        "region": 8,
+        "sharpness": 6.114539440243852,
+        "floor": 5.35,
+        "passSharpness": true,
+        "interior": [
+          {
+            "axis": "h",
+            "min": 0.831588131142292,
+            "max": 1.1826446173140868,
+            "failures": []
+          },
+          {
+            "axis": "v",
+            "min": 0.8552202424093174,
+            "max": 1.1472667234793559,
+            "failures": []
+          }
+        ]
+      }
+    ],
+    "joins": [
+      {
+        "a": 8,
+        "b": 1,
+        "axis": "v",
+        "roughness": {
+          "min": 0.7285545377987924,
+          "max": 0.9571186390290817,
+          "baseline": 3.8301090835421174,
+          "pass": true
+        },
+        "bandRatio": 0.9386237775802704,
+        "rgbDifference": 2.781442901234568,
+        "regionRatio": 0.9528387661132669
+      },
+      {
+        "a": 8,
+        "b": 7,
+        "axis": "h",
+        "roughness": {
+          "min": 0.8599735110438258,
+          "max": 0.9754803348889263,
+          "baseline": 2.9198210525015993,
+          "pass": true
+        },
+        "bandRatio": 0.8634278608215006,
+        "rgbDifference": 2.3150499131944446,
+        "regionRatio": 0.5808553053129788
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "axis": "v",
+        "roughness": {
+          "min": 0.8593272685653418,
+          "max": 0.9228758370741301,
+          "baseline": 1.7757827689250312,
+          "pass": true
+        },
+        "bandRatio": 0.9845725098345761,
+        "rgbDifference": 1.3934220679012346,
+        "regionRatio": 0.9270955647250593
+      },
+      {
+        "a": 1,
+        "b": 0,
+        "axis": "h",
+        "roughness": {
+          "min": 0.6767213623125076,
+          "max": 0.9362367114643132,
+          "baseline": 5.708191713007788,
+          "pass": true
+        },
+        "bandRatio": 0.8294940171025756,
+        "rgbDifference": 3.4579535590277777,
+        "regionRatio": 0.9350666256140833
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "axis": "h",
+        "roughness": {
+          "min": 0.7058985898994856,
+          "max": 0.9698764324563491,
+          "baseline": 5.594059005379677,
+          "pass": true
+        },
+        "bandRatio": 0.7481195187936985,
+        "rgbDifference": 4.076605902777778,
+        "regionRatio": 0.762979577021446
+      },
+      {
+        "a": 7,
+        "b": 0,
+        "axis": "v",
+        "roughness": {
+          "min": 0.9386915222319506,
+          "max": 1.0305585276476577,
+          "baseline": 2.17841406111364,
+          "pass": true
+        },
+        "bandRatio": 0.8067267504922506,
+        "rgbDifference": 1.9191743827160495,
+        "regionRatio": 0.5700213190575419
+      },
+      {
+        "a": 7,
+        "b": 6,
+        "axis": "h",
+        "roughness": {
+          "min": 0.9538198625215183,
+          "max": 1.012020769547094,
+          "baseline": 3.44681657726566,
+          "pass": true
+        },
+        "bandRatio": 0.8407737948966421,
+        "rgbDifference": 2.8412543402777777,
+        "regionRatio": 0.9653928901155755
+      },
+      {
+        "a": 0,
+        "b": 3,
+        "axis": "v",
+        "roughness": {
+          "min": 0.9328862397267691,
+          "max": 1.1374404655570352,
+          "baseline": 1.5234602899463088,
+          "pass": true
+        },
+        "bandRatio": 0.7887617499103582,
+        "rgbDifference": 1.446855709876543,
+        "regionRatio": 0.7564754879021005
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "axis": "h",
+        "roughness": {
+          "min": 0.7262114204154588,
+          "max": 0.9088453714175372,
+          "baseline": 5.50071485588948,
+          "pass": true
+        },
+        "bandRatio": 0.8616408178009959,
+        "rgbDifference": 3.6933051215277777,
+        "regionRatio": 0.8905838633613772
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "axis": "h",
+        "roughness": {
+          "min": 0.796700470502274,
+          "max": 0.9284318817717966,
+          "baseline": 6.763267544098198,
+          "pass": true
+        },
+        "bandRatio": 0.8814581834743299,
+        "rgbDifference": 4.925726996527778,
+        "regionRatio": 0.890659897496324
+      },
+      {
+        "a": 6,
+        "b": 5,
+        "axis": "v",
+        "roughness": {
+          "min": 0.9022928535482895,
+          "max": 1.0792903577251838,
+          "baseline": 2.772714181078805,
+          "pass": true
+        },
+        "bandRatio": 0.8930807366967809,
+        "rgbDifference": 2.390817901234568,
+        "regionRatio": 0.6629979429681356
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "axis": "v",
+        "roughness": {
+          "min": 0.8827593588113262,
+          "max": 0.9873413615950347,
+          "baseline": 2.167592505613963,
+          "pass": true
+        },
+        "bandRatio": 0.6861127945197786,
+        "rgbDifference": 1.7877121913580247,
+        "regionRatio": 0.7564109088641391
+      }
+    ],
+    "outerEdges": [
+      {
+        "region": 8,
+        "side": "w",
+        "roughness": {
+          "min": 1.0157964291238386,
+          "max": 1.7892101625446997,
+          "baseline": 1.5384926508974146,
+          "pass": true
+        }
+      },
+      {
+        "region": 8,
+        "side": "n",
+        "roughness": {
+          "min": 0.665330707869349,
+          "max": 0.8979418539001129,
+          "baseline": 2.8156568439056477,
+          "pass": true
+        }
+      },
+      {
+        "region": 1,
+        "side": "n",
+        "roughness": {
+          "min": 0.8432121173601336,
+          "max": 1.272415407635621,
+          "baseline": 2.6116718680908284,
+          "pass": true
+        }
+      },
+      {
+        "region": 2,
+        "side": "e",
+        "roughness": {
+          "min": 0.763301084183494,
+          "max": 0.9951698701392585,
+          "baseline": 2.4302799988676003,
+          "pass": true
+        }
+      },
+      {
+        "region": 2,
+        "side": "n",
+        "roughness": {
+          "min": 0.7132297537048439,
+          "max": 0.9541158760458881,
+          "baseline": 2.900616850083073,
+          "pass": true
+        }
+      },
+      {
+        "region": 7,
+        "side": "w",
+        "roughness": {
+          "min": 0.6963619566259985,
+          "max": 0.9469982065241911,
+          "baseline": 2.3320877231933452,
+          "pass": true
+        }
+      },
+      {
+        "region": 3,
+        "side": "e",
+        "roughness": {
+          "min": 0.8525087555350621,
+          "max": 0.9051314892112817,
+          "baseline": 2.435349623362223,
+          "pass": true
+        }
+      },
+      {
+        "region": 6,
+        "side": "w",
+        "roughness": {
+          "min": 0.7712844405493658,
+          "max": 1.0238530702951143,
+          "baseline": 2.6363288406972534,
+          "pass": true
+        }
+      },
+      {
+        "region": 6,
+        "side": "s",
+        "roughness": {
+          "min": 0.7670552657085917,
+          "max": 1.3922520514058534,
+          "baseline": 1.861206126709779,
+          "pass": true
+        }
+      },
+      {
+        "region": 5,
+        "side": "s",
+        "roughness": {
+          "min": 0.5245641647906271,
+          "max": 0.7604638289983335,
+          "baseline": 6.433817185461521,
+          "pass": true
+        }
+      },
+      {
+        "region": 4,
+        "side": "e",
+        "roughness": {
+          "min": 0.8254942022693368,
+          "max": 0.8922048182908581,
+          "baseline": 2.88193721793316,
+          "pass": true
+        }
+      },
+      {
+        "region": 4,
+        "side": "s",
+        "roughness": {
+          "min": 0.7926735426214846,
+          "max": 0.9110067759446567,
+          "baseline": 3.676125801478823,
+          "pass": true
+        }
+      }
+    ],
+    "compositionSeams": [
+      {
+        "index": 0,
+        "axis": "v",
+        "positionPx": 14336,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8320174499685397,
+          "max": 1.103994757492895,
+          "baseline": 6.7688727881759405,
+          "pass": true
+        }
+      },
+      {
+        "index": 1,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9696852212747694,
+          "max": 1.1164504775189408,
+          "baseline": 4.232219468802214,
+          "pass": true
+        }
+      },
+      {
+        "index": 2,
+        "axis": "v",
+        "positionPx": 16384,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8031139678697595,
+          "max": 1.0425319557629011,
+          "baseline": 5.302985597401857,
+          "pass": true
+        }
+      },
+      {
+        "index": 3,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9461027362996327,
+          "max": 1.0891294291508713,
+          "baseline": 5.571660939604044,
+          "pass": true
+        }
+      },
+      {
+        "index": 4,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9186368631004488,
+          "max": 1.0390907632112805,
+          "baseline": 3.777446969412267,
+          "pass": true
+        }
+      },
+      {
+        "index": 5,
+        "axis": "v",
+        "positionPx": 14336,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8674595435548742,
+          "max": 1.0961433193372336,
+          "baseline": 6.218629963696003,
+          "pass": true
+        }
+      },
+      {
+        "index": 6,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 1.0317617494176932,
+          "max": 1.4253825963149946,
+          "baseline": 3.1953800907358527,
+          "pass": true
+        }
+      },
+      {
+        "index": 7,
+        "axis": "v",
+        "positionPx": 16384,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8655646213181739,
+          "max": 1.0687940783530845,
+          "baseline": 6.849404791370034,
+          "pass": true
+        }
+      },
+      {
+        "index": 8,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9605712024361093,
+          "max": 1.1277961581787284,
+          "baseline": 4.619429226964712,
+          "pass": true
+        }
+      },
+      {
+        "index": 9,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9472138396650931,
+          "max": 1.0426569467379856,
+          "baseline": 2.9345926474779844,
+          "pass": true
+        }
+      },
+      {
+        "index": 10,
+        "axis": "v",
+        "positionPx": 14336,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8128828229400628,
+          "max": 1.0421560734902693,
+          "baseline": 3.2810914739966393,
+          "pass": true
+        }
+      },
+      {
+        "index": 11,
+        "axis": "h",
+        "positionPx": 8704,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9076131579375573,
+          "max": 1.1161213110941532,
+          "baseline": 1.8274174109101295,
+          "pass": true
+        }
+      },
+      {
+        "index": 12,
+        "axis": "v",
+        "positionPx": 16384,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8356349641286844,
+          "max": 1.0865790742593717,
+          "baseline": 6.037572408095002,
+          "pass": true
+        }
+      },
+      {
+        "index": 13,
+        "axis": "h",
+        "positionPx": 8704,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9309836917960249,
+          "max": 1.0793535900222115,
+          "baseline": 4.626457377336919,
+          "pass": true
+        }
+      },
+      {
+        "index": 14,
+        "axis": "h",
+        "positionPx": 8704,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9808114003676752,
+          "max": 1.0715090494081858,
+          "baseline": 5.463718827813864,
+          "pass": true
+        }
+      },
+      {
+        "index": 15,
+        "axis": "v",
+        "positionPx": 14336,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8960785316284948,
+          "max": 1.0319963746561611,
+          "baseline": 4.183421747758985,
+          "pass": true
+        }
+      },
+      {
+        "index": 16,
+        "axis": "h",
+        "positionPx": 8576,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9434852025488314,
+          "max": 1.1337288108259524,
+          "baseline": 1.9342685546725988,
+          "pass": true
+        }
+      },
+      {
+        "index": 17,
+        "axis": "v",
+        "positionPx": 16384,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8338722193874167,
+          "max": 1.064241877973745,
+          "baseline": 6.738529108464718,
+          "pass": true
+        }
+      },
+      {
+        "index": 18,
+        "axis": "h",
+        "positionPx": 8576,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.951928035601197,
+          "max": 1.1537763751288486,
+          "baseline": 3.66489982791245,
+          "pass": true
+        }
+      },
+      {
+        "index": 19,
+        "axis": "h",
+        "positionPx": 8576,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9230960131188728,
+          "max": 1.1978867562883762,
+          "baseline": 4.643460501916707,
+          "pass": true
+        }
+      },
+      {
+        "index": 20,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8302706340649899,
+          "max": 1.0935932925345382,
+          "baseline": 2.3892673766240478,
+          "pass": true
+        }
+      },
+      {
+        "index": 21,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9355016240950325,
+          "max": 1.1441870591296086,
+          "baseline": 2.03930907510221,
+          "pass": true
+        }
+      },
+      {
+        "index": 22,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9396913452678786,
+          "max": 1.0932773398460298,
+          "baseline": 1.7143677603453398,
+          "pass": true
+        }
+      },
+      {
+        "index": 23,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.9639344913308472,
+          "max": 1.0779703168686876,
+          "baseline": 2.386478204280138,
+          "pass": true
+        }
+      },
+      {
+        "index": 24,
+        "axis": "h",
+        "positionPx": 5248,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.8980535540957334,
+          "max": 0.9748130933136435,
+          "baseline": 2.4218117352575064,
+          "pass": true
+        }
+      },
+      {
+        "index": 25,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9350895379414573,
+          "max": 1.0559068500883533,
+          "baseline": 2.211623163893819,
+          "pass": true
+        }
+      },
+      {
+        "index": 26,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.8202094839471942,
+          "max": 0.9942996125455039,
+          "baseline": 1.9852225743234158,
+          "pass": true
+        }
+      },
+      {
+        "index": 27,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9570358615501043,
+          "max": 1.1041821667827139,
+          "baseline": 2.580380115658045,
+          "pass": true
+        }
+      },
+      {
+        "index": 28,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.8912969470969934,
+          "max": 1.093062627736417,
+          "baseline": 2.5461831372231245,
+          "pass": true
+        }
+      },
+      {
+        "index": 29,
+        "axis": "h",
+        "positionPx": 5120,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9407475583211399,
+          "max": 1.016105279509503,
+          "baseline": 2.4735101591795683,
+          "pass": true
+        }
+      },
+      {
+        "index": 30,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9491178306318333,
+          "max": 1.137191794958496,
+          "baseline": 2.4405913213267922,
+          "pass": true
+        }
+      },
+      {
+        "index": 31,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9225459517831001,
+          "max": 1.0845380368104125,
+          "baseline": 3.5438387654721737,
+          "pass": true
+        }
+      },
+      {
+        "index": 32,
+        "axis": "h",
+        "positionPx": 1536,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9009951489600191,
+          "max": 1.099725201580222,
+          "baseline": 2.678643842227757,
+          "pass": true
+        }
+      },
+      {
+        "index": 32,
+        "axis": "h",
+        "positionPx": 1536,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8946371640095612,
+          "max": 1.129733985742128,
+          "baseline": 3.4612390995025635,
+          "pass": true
+        }
+      },
+      {
+        "index": 33,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          704,
+          2752
+        ],
+        "roughness": {
+          "min": 0.9534183463878927,
+          "max": 1.1102599297380813,
+          "baseline": 3.0626725824549794,
+          "pass": true
+        }
+      },
+      {
+        "index": 34,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          704,
+          2752
+        ],
+        "roughness": {
+          "min": 0.9077999754854622,
+          "max": 1.075677462048358,
+          "baseline": 2.946940259076655,
+          "pass": true
+        }
+      },
+      {
+        "index": 35,
+        "axis": "h",
+        "positionPx": 960,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9486822209341237,
+          "max": 1.1161707304315536,
+          "baseline": 4.979251142591238,
+          "pass": true
+        }
+      },
+      {
+        "index": 35,
+        "axis": "h",
+        "positionPx": 960,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9425513662832068,
+          "max": 1.1736733323758377,
+          "baseline": 4.780551404692233,
+          "pass": true
+        }
+      },
+      {
+        "index": 36,
+        "axis": "h",
+        "positionPx": 2496,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9279893110109386,
+          "max": 1.0597646527452091,
+          "baseline": 4.1120527582243085,
+          "pass": true
+        }
+      },
+      {
+        "index": 36,
+        "axis": "h",
+        "positionPx": 2496,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8778097566061568,
+          "max": 1.039125772490438,
+          "baseline": 2.5212902016937733,
+          "pass": true
+        }
+      },
+      {
+        "index": 37,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9420221649632156,
+          "max": 1.0806531312874168,
+          "baseline": 2.936390621587634,
+          "pass": true
+        }
+      },
+      {
+        "index": 38,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8986685145081228,
+          "max": 1.044137465873744,
+          "baseline": 2.376206644810736,
+          "pass": true
+        }
+      },
+      {
+        "index": 39,
+        "axis": "h",
+        "positionPx": 1920,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.8990951461828619,
+          "max": 1.0535286738644538,
+          "baseline": 2.2796492259949446,
+          "pass": true
+        }
+      },
+      {
+        "index": 39,
+        "axis": "h",
+        "positionPx": 1920,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9203460056900274,
+          "max": 1.0673144881746064,
+          "baseline": 5.868814648129046,
+          "pass": true
+        }
+      },
+      {
+        "index": 40,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9026973427740648,
+          "max": 1.0373643535756032,
+          "baseline": 2.241089118644595,
+          "pass": true
+        }
+      },
+      {
+        "index": 41,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9282396279611403,
+          "max": 1.0624848970712064,
+          "baseline": 1.8721040971577168,
+          "pass": true
+        }
+      },
+      {
+        "index": 42,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9278656866768688,
+          "max": 1.1310310819847917,
+          "baseline": 2.8844561632722616,
+          "pass": true
+        }
+      },
+      {
+        "index": 42,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9887583100935871,
+          "max": 1.1483015385601698,
+          "baseline": 2.3846159111708403,
+          "pass": true
+        }
+      },
+      {
+        "index": 43,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9062108034039635,
+          "max": 1.0438273788381902,
+          "baseline": 2.6221264451742172,
+          "pass": true
+        }
+      },
+      {
+        "index": 44,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.964489643872599,
+          "max": 1.0554186869548274,
+          "baseline": 2.196082110516727,
+          "pass": true
+        }
+      },
+      {
+        "index": 45,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9574033342742474,
+          "max": 1.10752692127664,
+          "baseline": 3.5073385778814554,
+          "pass": true
+        }
+      },
+      {
+        "index": 45,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9752742342104035,
+          "max": 1.1754233829401015,
+          "baseline": 4.250518750399351,
+          "pass": true
+        }
+      },
+      {
+        "index": 46,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9472389311700926,
+          "max": 1.0851208354111581,
+          "baseline": 3.573949221521616,
+          "pass": true
+        }
+      },
+      {
+        "index": 46,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8579850334984211,
+          "max": 1.4528938871367887,
+          "baseline": 3.8807690171524882,
+          "pass": true
+        }
+      },
+      {
+        "index": 47,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9360074801977212,
+          "max": 1.0737327589510102,
+          "baseline": 2.4902070704847574,
+          "pass": true
+        }
+      },
+      {
+        "index": 48,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9218038150893021,
+          "max": 1.1145192763228264,
+          "baseline": 2.0849898271262646,
+          "pass": true
+        }
+      },
+      {
+        "index": 49,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9332122961114138,
+          "max": 1.064924550141962,
+          "baseline": 2.4788871370255947,
+          "pass": true
+        }
+      },
+      {
+        "index": 49,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8993598933776353,
+          "max": 1.1431633681609519,
+          "baseline": 2.233467096462846,
+          "pass": true
+        }
+      },
+      {
+        "index": 50,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8707802348714131,
+          "max": 1.0784921791320974,
+          "baseline": 1.82929424662143,
+          "pass": true
+        }
+      },
+      {
+        "index": 51,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8724022408142097,
+          "max": 1.0167421878360032,
+          "baseline": 1.9948064908385277,
+          "pass": true
+        }
+      },
+      {
+        "index": 52,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9392038107879547,
+          "max": 1.1261131704651368,
+          "baseline": 3.3266149824485183,
+          "pass": true
+        }
+      },
+      {
+        "index": 52,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.7283080167018999,
+          "max": 0.9306328034642495,
+          "baseline": 4.279709027148783,
+          "pass": true
+        }
+      },
+      {
+        "index": 53,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.8271133534740239,
+          "max": 1.0809980468423603,
+          "baseline": 2.185593320056796,
+          "pass": true
+        }
+      },
+      {
+        "index": 54,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.8506929159561475,
+          "max": 1.0207943429287167,
+          "baseline": 2.0493387514725327,
+          "pass": true
+        }
+      },
+      {
+        "index": 55,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.862494767951719,
+          "max": 1.0972716314404807,
+          "baseline": 3.064636217430234,
+          "pass": true
+        }
+      },
+      {
+        "index": 55,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8951544466093023,
+          "max": 1.0626518225453787,
+          "baseline": 2.9297642121091485,
+          "pass": true
+        }
+      },
+      {
+        "index": 56,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.7947268168669964,
+          "max": 1.0944073321155203,
+          "baseline": 4.0074761249125,
+          "pass": true
+        }
+      },
+      {
+        "index": 56,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8632166392279601,
+          "max": 1.169232817252473,
+          "baseline": 3.3741895854473114,
+          "pass": true
+        }
+      },
+      {
+        "index": 57,
+        "axis": "v",
+        "positionPx": 5888,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8262133976399271,
+          "max": 1.107552883649955,
+          "baseline": 2.263991940766573,
+          "pass": true
+        }
+      },
+      {
+        "index": 58,
+        "axis": "v",
+        "positionPx": 6400,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8531112569632016,
+          "max": 1.0108249718407776,
+          "baseline": 2.246423000469804,
+          "pass": true
+        }
+      },
+      {
+        "index": 59,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9379675857341736,
+          "max": 1.0914883023570467,
+          "baseline": 3.0174763705581427,
+          "pass": true
+        }
+      },
+      {
+        "index": 59,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9991185758362497,
+          "max": 1.1982507618922171,
+          "baseline": 5.400324651971459,
+          "pass": true
+        }
+      },
+      {
+        "index": 60,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9678622258911144,
+          "max": 1.0908681680240642,
+          "baseline": 2.031030537560582,
+          "pass": true
+        }
+      },
+      {
+        "index": 61,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.8670848489627678,
+          "max": 1.0379365860663599,
+          "baseline": 1.8123284569010139,
+          "pass": true
+        }
+      },
+      {
+        "index": 62,
+        "axis": "h",
+        "positionPx": 1536,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8997759770063745,
+          "max": 1.0364588848210674,
+          "baseline": 3.0747310761362314,
+          "pass": true
+        }
+      },
+      {
+        "index": 62,
+        "axis": "h",
+        "positionPx": 1536,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9437780715387966,
+          "max": 1.090621204672984,
+          "baseline": 3.3847031546756625,
+          "pass": true
+        }
+      },
+      {
+        "index": 63,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          704,
+          2752
+        ],
+        "roughness": {
+          "min": 0.9356315962855603,
+          "max": 1.1340859448986327,
+          "baseline": 2.001899290829897,
+          "pass": true
+        }
+      },
+      {
+        "index": 64,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          704,
+          2752
+        ],
+        "roughness": {
+          "min": 0.9009305958307575,
+          "max": 1.080004805531924,
+          "baseline": 1.9788520680740476,
+          "pass": true
+        }
+      },
+      {
+        "index": 65,
+        "axis": "h",
+        "positionPx": 960,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8598614365132062,
+          "max": 1.0437318266194409,
+          "baseline": 2.339339421130717,
+          "pass": true
+        }
+      },
+      {
+        "index": 65,
+        "axis": "h",
+        "positionPx": 960,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8974312519172222,
+          "max": 1.149388602405999,
+          "baseline": 2.335019502788782,
+          "pass": true
+        }
+      },
+      {
+        "index": 66,
+        "axis": "h",
+        "positionPx": 2496,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8030466909363971,
+          "max": 1.1222488782933386,
+          "baseline": 4.901141461916268,
+          "pass": true
+        }
+      },
+      {
+        "index": 66,
+        "axis": "h",
+        "positionPx": 2496,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9170372201272338,
+          "max": 1.101497773246984,
+          "baseline": 3.5318188555538654,
+          "pass": true
+        }
+      },
+      {
+        "index": 67,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9743329825965654,
+          "max": 1.1061884212035917,
+          "baseline": 2.2343096658587456,
+          "pass": true
+        }
+      },
+      {
+        "index": 68,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9149318898277479,
+          "max": 1.0764451298535334,
+          "baseline": 2.1016999194398522,
+          "pass": true
+        }
+      },
+      {
+        "index": 69,
+        "axis": "h",
+        "positionPx": 1920,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9977987804736067,
+          "max": 1.1996694343261465,
+          "baseline": 3.8372705187648535,
+          "pass": true
+        }
+      },
+      {
+        "index": 69,
+        "axis": "h",
+        "positionPx": 1920,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8931303156785326,
+          "max": 1.2270989952595261,
+          "baseline": 5.274470437318087,
+          "pass": true
+        }
+      },
+      {
+        "index": 70,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8681754456706016,
+          "max": 1.1079509938818979,
+          "baseline": 1.2533987453207374,
+          "pass": true
+        }
+      },
+      {
+        "index": 71,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9050949294851924,
+          "max": 1.0403009063854833,
+          "baseline": 1.3093999912962317,
+          "pass": true
+        }
+      },
+      {
+        "index": 72,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8999426172248045,
+          "max": 1.1649359811354574,
+          "baseline": 2.5967354513704777,
+          "pass": true
+        }
+      },
+      {
+        "index": 72,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9873692716543357,
+          "max": 1.167533818884109,
+          "baseline": 3.7700054068118334,
+          "pass": true
+        }
+      },
+      {
+        "index": 73,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.903512317768232,
+          "max": 1.1011653768139007,
+          "baseline": 1.233392110094428,
+          "pass": true
+        }
+      },
+      {
+        "index": 74,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9257220871624263,
+          "max": 1.0532766038561616,
+          "baseline": 1.387516738846898,
+          "pass": true
+        }
+      },
+      {
+        "index": 75,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9433618487915273,
+          "max": 1.1119425684432653,
+          "baseline": 2.680575143545866,
+          "pass": true
+        }
+      },
+      {
+        "index": 75,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 1.0822209995580838,
+          "max": 1.3227597830698348,
+          "baseline": 3.715118093416095,
+          "pass": true
+        }
+      },
+      {
+        "index": 76,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9345872285713853,
+          "max": 1.1990277477844367,
+          "baseline": 3.56755899079144,
+          "pass": true
+        }
+      },
+      {
+        "index": 76,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.971989631834935,
+          "max": 1.1483031878862786,
+          "baseline": 4.099864622578025,
+          "pass": true
+        }
+      },
+      {
+        "index": 77,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.903073534901082,
+          "max": 1.1889371757601368,
+          "baseline": 1.3667009798809886,
+          "pass": true
+        }
+      },
+      {
+        "index": 78,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9318100826738768,
+          "max": 1.1011858095380387,
+          "baseline": 1.6904245261102915,
+          "pass": true
+        }
+      },
+      {
+        "index": 79,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.867372913910021,
+          "max": 1.1322051916004412,
+          "baseline": 4.680805837735534,
+          "pass": true
+        }
+      },
+      {
+        "index": 79,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9849509525209852,
+          "max": 1.0662632995378027,
+          "baseline": 4.498120490461588,
+          "pass": true
+        }
+      },
+      {
+        "index": 80,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9429413645344333,
+          "max": 1.1425522680684885,
+          "baseline": 1.2184677394106984,
+          "pass": true
+        }
+      },
+      {
+        "index": 81,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9560570053992284,
+          "max": 1.0971637735050517,
+          "baseline": 2.170321349054575,
+          "pass": true
+        }
+      },
+      {
+        "index": 82,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 1.0231825911115369,
+          "max": 1.202823557231724,
+          "baseline": 1.6621495429426432,
+          "pass": true
+        }
+      },
+      {
+        "index": 82,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.7657632045417911,
+          "max": 0.9451427307777944,
+          "baseline": 2.0063758259639144,
+          "pass": true
+        }
+      },
+      {
+        "index": 83,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.91499592920633,
+          "max": 1.079927790096661,
+          "baseline": 1.8240708969533443,
+          "pass": true
+        }
+      },
+      {
+        "index": 84,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.9103211806480245,
+          "max": 1.1151602242921825,
+          "baseline": 2.2383383866399527,
+          "pass": true
+        }
+      },
+      {
+        "index": 85,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9933998494251444,
+          "max": 1.1348547172766583,
+          "baseline": 2.212261714041233,
+          "pass": true
+        }
+      },
+      {
+        "index": 85,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8329133696350913,
+          "max": 1.0283408233180327,
+          "baseline": 2.7932837456464767,
+          "pass": true
+        }
+      },
+      {
+        "index": 86,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9048464043046821,
+          "max": 1.095571790007786,
+          "baseline": 2.662981864064932,
+          "pass": true
+        }
+      },
+      {
+        "index": 86,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9208673461608828,
+          "max": 1.0225152345030961,
+          "baseline": 3.8584045451134443,
+          "pass": true
+        }
+      },
+      {
+        "index": 87,
+        "axis": "v",
+        "positionPx": 12032,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8980932831664274,
+          "max": 1.0493227012273916,
+          "baseline": 1.9887200323864818,
+          "pass": true
+        }
+      },
+      {
+        "index": 88,
+        "axis": "v",
+        "positionPx": 12544,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9632904032349718,
+          "max": 1.158934957071278,
+          "baseline": 2.215065147727728,
+          "pass": true
+        }
+      },
+      {
+        "index": 89,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9248158901420971,
+          "max": 1.0500742478305745,
+          "baseline": 1.739399523474276,
+          "pass": true
+        }
+      },
+      {
+        "index": 89,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9359728901837736,
+          "max": 1.0552666227154928,
+          "baseline": 3.004861510358751,
+          "pass": true
+        }
+      },
+      {
+        "index": 90,
+        "axis": "v",
+        "positionPx": 1536,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9259790980331046,
+          "max": 1.0291042484656945,
+          "baseline": 2.221124002709985,
+          "pass": true
+        }
+      },
+      {
+        "index": 90,
+        "axis": "v",
+        "positionPx": 1536,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 1.0533753928775238,
+          "max": 1.1765123566892788,
+          "baseline": 2.329440588131547,
+          "pass": true
+        }
+      },
+      {
+        "index": 91,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9650636739511596,
+          "max": 1.1118344162564902,
+          "baseline": 3.3625631825998425,
+          "pass": true
+        }
+      },
+      {
+        "index": 92,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9517392286673463,
+          "max": 1.1144763130547142,
+          "baseline": 2.6425772327929735,
+          "pass": true
+        }
+      },
+      {
+        "index": 93,
+        "axis": "v",
+        "positionPx": 1152,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8705689044412104,
+          "max": 1.0715240352215252,
+          "baseline": 2.7865531286224723,
+          "pass": true
+        }
+      },
+      {
+        "index": 93,
+        "axis": "v",
+        "positionPx": 1152,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9417384461667524,
+          "max": 1.115275377535695,
+          "baseline": 1.717383936047554,
+          "pass": true
+        }
+      },
+      {
+        "index": 94,
+        "axis": "v",
+        "positionPx": 2688,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.984675494249043,
+          "max": 1.1230657966026065,
+          "baseline": 2.851173786446452,
+          "pass": true
+        }
+      },
+      {
+        "index": 94,
+        "axis": "v",
+        "positionPx": 2688,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8957211468075063,
+          "max": 1.147265740016707,
+          "baseline": 1.6564126573503017,
+          "pass": true
+        }
+      },
+      {
+        "index": 95,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          896,
+          2944
+        ],
+        "roughness": {
+          "min": 0.8944745894752567,
+          "max": 1.0996084753544537,
+          "baseline": 3.653326829895377,
+          "pass": true
+        }
+      },
+      {
+        "index": 96,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          896,
+          2944
+        ],
+        "roughness": {
+          "min": 0.9620813820826108,
+          "max": 1.07980362785338,
+          "baseline": 3.373408413492143,
+          "pass": true
+        }
+      },
+      {
+        "index": 97,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8964988716226018,
+          "max": 1.0504238255325498,
+          "baseline": 2.9006129018962383,
+          "pass": true
+        }
+      },
+      {
+        "index": 97,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.941520330926742,
+          "max": 1.0766518938790153,
+          "baseline": 1.859301428310573,
+          "pass": true
+        }
+      },
+      {
+        "index": 98,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9249680120426514,
+          "max": 1.0732138292488922,
+          "baseline": 2.40070928260684,
+          "pass": true
+        }
+      },
+      {
+        "index": 98,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.913183883496424,
+          "max": 1.0534316883425605,
+          "baseline": 1.7466471986845136,
+          "pass": true
+        }
+      },
+      {
+        "index": 99,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.8884448043975921,
+          "max": 1.0541436090366758,
+          "baseline": 2.800867598503828,
+          "pass": true
+        }
+      },
+      {
+        "index": 100,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.9475943121847302,
+          "max": 1.0943815523815075,
+          "baseline": 2.856217491440475,
+          "pass": true
+        }
+      },
+      {
+        "index": 101,
+        "axis": "v",
+        "positionPx": 3456,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9368634958923284,
+          "max": 1.10318216343057,
+          "baseline": 3.200976640917361,
+          "pass": true
+        }
+      },
+      {
+        "index": 101,
+        "axis": "v",
+        "positionPx": 3456,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 1.0008110620326085,
+          "max": 1.1295727373979185,
+          "baseline": 1.9720745710656047,
+          "pass": true
+        }
+      },
+      {
+        "index": 102,
+        "axis": "v",
+        "positionPx": 4992,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8832922617531431,
+          "max": 1.008424075439968,
+          "baseline": 2.6866723066195846,
+          "pass": true
+        }
+      },
+      {
+        "index": 102,
+        "axis": "v",
+        "positionPx": 4992,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9655543728754977,
+          "max": 1.0521891640385133,
+          "baseline": 1.5145877487957478,
+          "pass": true
+        }
+      },
+      {
+        "index": 103,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          3200,
+          5248
+        ],
+        "roughness": {
+          "min": 0.8414905399990407,
+          "max": 1.0182207970325017,
+          "baseline": 2.1820394452661276,
+          "pass": true
+        }
+      },
+      {
+        "index": 104,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          3200,
+          5248
+        ],
+        "roughness": {
+          "min": 0.9033874028117832,
+          "max": 1.0732037540742312,
+          "baseline": 2.653884422034025,
+          "pass": true
+        }
+      },
+      {
+        "index": 105,
+        "axis": "v",
+        "positionPx": 4608,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9019174158959153,
+          "max": 1.0351749605480431,
+          "baseline": 1.4665466584265232,
+          "pass": true
+        }
+      },
+      {
+        "index": 105,
+        "axis": "v",
+        "positionPx": 4608,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9517891202881947,
+          "max": 1.0781642290697075,
+          "baseline": 1.2909913659095764,
+          "pass": true
+        }
+      },
+      {
+        "index": 106,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9215709159087007,
+          "max": 1.1337601363256893,
+          "baseline": 2.3746816385537386,
+          "pass": true
+        }
+      },
+      {
+        "index": 107,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.8480069013768115,
+          "max": 1.0143093478953964,
+          "baseline": 2.7402518689632416,
+          "pass": true
+        }
+      },
+      {
+        "index": 108,
+        "axis": "v",
+        "positionPx": 7680,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9176713854949412,
+          "max": 1.011222338794696,
+          "baseline": 2.1042811572551727,
+          "pass": true
+        }
+      },
+      {
+        "index": 108,
+        "axis": "v",
+        "positionPx": 7680,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9035904448269549,
+          "max": 1.019403345338463,
+          "baseline": 2.6685422649607062,
+          "pass": true
+        }
+      },
+      {
+        "index": 109,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9639158576517664,
+          "max": 1.1563849299829838,
+          "baseline": 2.904763674363494,
+          "pass": true
+        }
+      },
+      {
+        "index": 110,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8181313786878693,
+          "max": 1.0477362540994775,
+          "baseline": 3.6248860340565443,
+          "pass": true
+        }
+      },
+      {
+        "index": 111,
+        "axis": "v",
+        "positionPx": 7296,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9192882608102257,
+          "max": 1.0881349426676168,
+          "baseline": 2.7263426817953587,
+          "pass": true
+        }
+      },
+      {
+        "index": 111,
+        "axis": "v",
+        "positionPx": 7296,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9265749933330633,
+          "max": 1.069386451863305,
+          "baseline": 2.0058757960796356,
+          "pass": true
+        }
+      },
+      {
+        "index": 112,
+        "axis": "v",
+        "positionPx": 8832,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9463815348428228,
+          "max": 1.0682039206328668,
+          "baseline": 2.191533252596855,
+          "pass": true
+        }
+      },
+      {
+        "index": 112,
+        "axis": "v",
+        "positionPx": 8832,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.874868092060697,
+          "max": 1.0129207350056564,
+          "baseline": 2.732523246668279,
+          "pass": true
+        }
+      },
+      {
+        "index": 113,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          7040,
+          9088
+        ],
+        "roughness": {
+          "min": 1.0120708056767578,
+          "max": 1.3566766989867867,
+          "baseline": 3.7020772472023964,
+          "pass": true
+        }
+      },
+      {
+        "index": 114,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          7040,
+          9088
+        ],
+        "roughness": {
+          "min": 0.8477118346917966,
+          "max": 1.106170850081829,
+          "baseline": 4.038732174783945,
+          "pass": true
+        }
+      },
+      {
+        "index": 115,
+        "axis": "v",
+        "positionPx": 8448,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9576514124158939,
+          "max": 1.0765915412937794,
+          "baseline": 2.5626032780855894,
+          "pass": true
+        }
+      },
+      {
+        "index": 115,
+        "axis": "v",
+        "positionPx": 8448,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9501839038096729,
+          "max": 1.2163505318001047,
+          "baseline": 2.649438828229904,
+          "pass": true
+        }
+      },
+      {
+        "index": 116,
+        "axis": "v",
+        "positionPx": 9984,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9209674406049043,
+          "max": 1.0530800599839436,
+          "baseline": 3.1848821258172393,
+          "pass": true
+        }
+      },
+      {
+        "index": 116,
+        "axis": "v",
+        "positionPx": 9984,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8854602822501648,
+          "max": 0.981057361585759,
+          "baseline": 3.4965075878426433,
+          "pass": true
+        }
+      },
+      {
+        "index": 117,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          8192,
+          10240
+        ],
+        "roughness": {
+          "min": 0.9424163768908881,
+          "max": 1.223729568117107,
+          "baseline": 4.912583351135254,
+          "pass": true
+        }
+      },
+      {
+        "index": 118,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          8192,
+          10240
+        ],
+        "roughness": {
+          "min": 0.840546547266183,
+          "max": 1.000175280734238,
+          "baseline": 4.136281223967671,
+          "pass": true
+        }
+      },
+      {
+        "index": 119,
+        "axis": "v",
+        "positionPx": 9600,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8623505441664607,
+          "max": 1.0815230477088154,
+          "baseline": 3.0399924935773015,
+          "pass": true
+        }
+      },
+      {
+        "index": 119,
+        "axis": "v",
+        "positionPx": 9600,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9515655516202561,
+          "max": 1.1072822192750893,
+          "baseline": 2.4780188761651516,
+          "pass": true
+        }
+      },
+      {
+        "index": 120,
+        "axis": "v",
+        "positionPx": 11136,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8672644173309182,
+          "max": 1.0705524058191345,
+          "baseline": 3.293650188483298,
+          "pass": true
+        }
+      },
+      {
+        "index": 120,
+        "axis": "v",
+        "positionPx": 11136,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9343478270750728,
+          "max": 1.0707877262310541,
+          "baseline": 3.6930518336594105,
+          "pass": true
+        }
+      },
+      {
+        "index": 121,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          9344,
+          11392
+        ],
+        "roughness": {
+          "min": 0.7675539271531466,
+          "max": 1.0410609242409476,
+          "baseline": 4.982911557890475,
+          "pass": true
+        }
+      },
+      {
+        "index": 122,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          9344,
+          11392
+        ],
+        "roughness": {
+          "min": 0.954956066320278,
+          "max": 1.0857218468065588,
+          "baseline": 3.829442173242569,
+          "pass": true
+        }
+      },
+      {
+        "index": 123,
+        "axis": "v",
+        "positionPx": 10752,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9025570687112634,
+          "max": 1.0434867805550052,
+          "baseline": 2.6275996174663305,
+          "pass": true
+        }
+      },
+      {
+        "index": 123,
+        "axis": "v",
+        "positionPx": 10752,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9037789623468555,
+          "max": 1.0531753114561215,
+          "baseline": 4.237099298276007,
+          "pass": true
+        }
+      },
+      {
+        "index": 124,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8244367222831516,
+          "max": 1.0243653563151665,
+          "baseline": 4.284774802625179,
+          "pass": true
+        }
+      },
+      {
+        "index": 125,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8704931662130344,
+          "max": 1.0983676841814245,
+          "baseline": 3.46793813444674,
+          "pass": true
+        }
+      },
+      {
+        "index": 126,
+        "axis": "v",
+        "positionPx": 13824,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8883781688496131,
+          "max": 1.0609500328841983,
+          "baseline": 2.1626794589683414,
+          "pass": true
+        }
+      },
+      {
+        "index": 126,
+        "axis": "v",
+        "positionPx": 13824,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9413253036279584,
+          "max": 0.996790230934976,
+          "baseline": 3.4097464587539434,
+          "pass": true
+        }
+      },
+      {
+        "index": 127,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9704310187341756,
+          "max": 1.1442969382477282,
+          "baseline": 2.9500805670395494,
+          "pass": true
+        }
+      },
+      {
+        "index": 128,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8755356063268529,
+          "max": 1.0488764373770947,
+          "baseline": 3.999049896374345,
+          "pass": true
+        }
+      },
+      {
+        "index": 129,
+        "axis": "v",
+        "positionPx": 13440,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9494546147994664,
+          "max": 1.0762914231881477,
+          "baseline": 1.9220995148643851,
+          "pass": true
+        }
+      },
+      {
+        "index": 129,
+        "axis": "v",
+        "positionPx": 13440,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9779694743899748,
+          "max": 1.1216887062007734,
+          "baseline": 2.33534593321383,
+          "pass": true
+        }
+      },
+      {
+        "index": 130,
+        "axis": "v",
+        "positionPx": 14976,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9435960909558873,
+          "max": 1.0619013491358948,
+          "baseline": 4.429752171970904,
+          "pass": true
+        }
+      },
+      {
+        "index": 130,
+        "axis": "v",
+        "positionPx": 14976,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9486279748750817,
+          "max": 1.0392057105342254,
+          "baseline": 3.06913023814559,
+          "pass": true
+        }
+      },
+      {
+        "index": 131,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          13184,
+          15232
+        ],
+        "roughness": {
+          "min": 0.8160655915855899,
+          "max": 1.1509450354019761,
+          "baseline": 3.2716240882873535,
+          "pass": true
+        }
+      },
+      {
+        "index": 132,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          13184,
+          15232
+        ],
+        "roughness": {
+          "min": 0.9398417079688443,
+          "max": 1.057394912098367,
+          "baseline": 5.113132199272513,
+          "pass": true
+        }
+      },
+      {
+        "index": 133,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.8572517529451286,
+          "max": 1.0907657732272602,
+          "baseline": 3.6478659007698298,
+          "pass": true
+        }
+      },
+      {
+        "index": 133,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8605031832821579,
+          "max": 1.0432341369258031,
+          "baseline": 2.781128877773881,
+          "pass": true
+        }
+      },
+      {
+        "index": 134,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9440720877814522,
+          "max": 1.0527734087984792,
+          "baseline": 3.911242346279323,
+          "pass": true
+        }
+      },
+      {
+        "index": 134,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9974171986393472,
+          "max": 1.0893594430733442,
+          "baseline": 3.637113466858864,
+          "pass": true
+        }
+      },
+      {
+        "index": 135,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9123789985726215,
+          "max": 1.1812691076075295,
+          "baseline": 3.943456891924143,
+          "pass": true
+        }
+      },
+      {
+        "index": 136,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9199903474482403,
+          "max": 1.0889586227826824,
+          "baseline": 4.367641618475318,
+          "pass": true
+        }
+      },
+      {
+        "index": 137,
+        "axis": "v",
+        "positionPx": 15744,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9331413213960398,
+          "max": 1.048477295135131,
+          "baseline": 3.4831717535853386,
+          "pass": true
+        }
+      },
+      {
+        "index": 137,
+        "axis": "v",
+        "positionPx": 15744,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9417679682852138,
+          "max": 1.0403519209873537,
+          "baseline": 3.673995217308402,
+          "pass": true
+        }
+      },
+      {
+        "index": 138,
+        "axis": "v",
+        "positionPx": 17280,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9297668454067514,
+          "max": 1.1030136511692992,
+          "baseline": 3.0838383724913,
+          "pass": true
+        }
+      },
+      {
+        "index": 138,
+        "axis": "v",
+        "positionPx": 17280,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9485088400022935,
+          "max": 1.0453991606917115,
+          "baseline": 3.6839095428586006,
+          "pass": true
+        }
+      },
+      {
+        "index": 139,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          15488,
+          17536
+        ],
+        "roughness": {
+          "min": 0.8821421980287765,
+          "max": 1.1635050886171785,
+          "baseline": 3.5160677917301655,
+          "pass": true
+        }
+      },
+      {
+        "index": 140,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          15488,
+          17536
+        ],
+        "roughness": {
+          "min": 0.8741509967244204,
+          "max": 1.0994693735897232,
+          "baseline": 3.828967982903123,
+          "pass": true
+        }
+      },
+      {
+        "index": 141,
+        "axis": "v",
+        "positionPx": 16896,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.91194476356406,
+          "max": 1.0617844271086476,
+          "baseline": 2.334665705449879,
+          "pass": true
+        }
+      },
+      {
+        "index": 141,
+        "axis": "v",
+        "positionPx": 16896,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9348272797303616,
+          "max": 1.0648085454583585,
+          "baseline": 3.7281155437231064,
+          "pass": true
+        }
+      },
+      {
+        "index": 142,
+        "axis": "h",
+        "positionPx": 3200,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.8448735387149314,
+          "max": 1.105014953357287,
+          "baseline": 3.919301390647888,
+          "pass": true
+        }
+      },
+      {
+        "index": 143,
+        "axis": "h",
+        "positionPx": 3712,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9868392112339526,
+          "max": 1.1379276548085455,
+          "baseline": 3.85092730820179,
+          "pass": true
+        }
+      },
+      {
+        "index": 144,
+        "axis": "v",
+        "positionPx": 1536,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9550804790244528,
+          "max": 1.0716941322104,
+          "baseline": 2.2574876714497805,
+          "pass": true
+        }
+      },
+      {
+        "index": 144,
+        "axis": "v",
+        "positionPx": 1536,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8842293264940568,
+          "max": 1.0447982399326246,
+          "baseline": 2.2275460390374064,
+          "pass": true
+        }
+      },
+      {
+        "index": 145,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.9514285244207311,
+          "max": 1.128142847348306,
+          "baseline": 4.821012258529663,
+          "pass": true
+        }
+      },
+      {
+        "index": 146,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          0,
+          2048
+        ],
+        "roughness": {
+          "min": 0.95804885091242,
+          "max": 1.1060720931707855,
+          "baseline": 3.3816248904913664,
+          "pass": true
+        }
+      },
+      {
+        "index": 147,
+        "axis": "v",
+        "positionPx": 1152,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9087454619007062,
+          "max": 1.0710364537798678,
+          "baseline": 2.376691211014986,
+          "pass": true
+        }
+      },
+      {
+        "index": 147,
+        "axis": "v",
+        "positionPx": 1152,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9712500955666498,
+          "max": 1.028994923654658,
+          "baseline": 2.423574959859252,
+          "pass": true
+        }
+      },
+      {
+        "index": 148,
+        "axis": "v",
+        "positionPx": 2688,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9493338400083778,
+          "max": 1.101888966657816,
+          "baseline": 1.6699023880064487,
+          "pass": true
+        }
+      },
+      {
+        "index": 148,
+        "axis": "v",
+        "positionPx": 2688,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9034073083712426,
+          "max": 1.0540762684360332,
+          "baseline": 1.9830616554245353,
+          "pass": true
+        }
+      },
+      {
+        "index": 149,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          896,
+          2944
+        ],
+        "roughness": {
+          "min": 0.9275650950577368,
+          "max": 1.2362447885850845,
+          "baseline": 4.051720095798373,
+          "pass": true
+        }
+      },
+      {
+        "index": 150,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          896,
+          2944
+        ],
+        "roughness": {
+          "min": 0.8812521492587898,
+          "max": 1.0573244328572113,
+          "baseline": 3.293062774464488,
+          "pass": true
+        }
+      },
+      {
+        "index": 151,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9817302563250156,
+          "max": 1.0612914920372394,
+          "baseline": 1.4691086700186133,
+          "pass": true
+        }
+      },
+      {
+        "index": 151,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8773799607890009,
+          "max": 1.0873869430022005,
+          "baseline": 1.9031439861282706,
+          "pass": true
+        }
+      },
+      {
+        "index": 152,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9420105311992911,
+          "max": 1.0658017765311885,
+          "baseline": 2.1934264693409204,
+          "pass": true
+        }
+      },
+      {
+        "index": 152,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9110553490458767,
+          "max": 1.0583978755220105,
+          "baseline": 2.504294965416193,
+          "pass": true
+        }
+      },
+      {
+        "index": 153,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.9675886866976251,
+          "max": 1.1744703622388413,
+          "baseline": 4.313739584758878,
+          "pass": true
+        }
+      },
+      {
+        "index": 154,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          2048,
+          4096
+        ],
+        "roughness": {
+          "min": 0.9362342206609144,
+          "max": 1.049737673510082,
+          "baseline": 2.60303758084774,
+          "pass": true
+        }
+      },
+      {
+        "index": 155,
+        "axis": "v",
+        "positionPx": 3456,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9221454674333253,
+          "max": 1.0960266392338178,
+          "baseline": 2.160652205348015,
+          "pass": true
+        }
+      },
+      {
+        "index": 155,
+        "axis": "v",
+        "positionPx": 3456,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8714889283013172,
+          "max": 1.079992090383903,
+          "baseline": 2.209171399474144,
+          "pass": true
+        }
+      },
+      {
+        "index": 156,
+        "axis": "v",
+        "positionPx": 4992,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.89646550171263,
+          "max": 1.0961210394940875,
+          "baseline": 2.1885371766984463,
+          "pass": true
+        }
+      },
+      {
+        "index": 156,
+        "axis": "v",
+        "positionPx": 4992,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.909617399474524,
+          "max": 1.0735075615267293,
+          "baseline": 1.6640612548217177,
+          "pass": true
+        }
+      },
+      {
+        "index": 157,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          3200,
+          5248
+        ],
+        "roughness": {
+          "min": 0.8877052756914191,
+          "max": 1.0439369731419434,
+          "baseline": 4.9953566659241915,
+          "pass": true
+        }
+      },
+      {
+        "index": 158,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          3200,
+          5248
+        ],
+        "roughness": {
+          "min": 0.8635134302275028,
+          "max": 1.143652754699841,
+          "baseline": 2.5236459393054247,
+          "pass": true
+        }
+      },
+      {
+        "index": 159,
+        "axis": "v",
+        "positionPx": 4608,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.844618723575191,
+          "max": 1.1152013270082701,
+          "baseline": 1.9065619353204966,
+          "pass": true
+        }
+      },
+      {
+        "index": 159,
+        "axis": "v",
+        "positionPx": 4608,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9122998822103869,
+          "max": 1.081963000604945,
+          "baseline": 1.6107308063656092,
+          "pass": true
+        }
+      },
+      {
+        "index": 160,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.7727583732174884,
+          "max": 1.0553864105385002,
+          "baseline": 4.249426435679197,
+          "pass": true
+        }
+      },
+      {
+        "index": 161,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9853493670557231,
+          "max": 1.1203671109417472,
+          "baseline": 2.538849199190736,
+          "pass": true
+        }
+      },
+      {
+        "index": 162,
+        "axis": "v",
+        "positionPx": 7680,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9204609336797173,
+          "max": 1.0612494753538118,
+          "baseline": 2.195380593650043,
+          "pass": true
+        }
+      },
+      {
+        "index": 162,
+        "axis": "v",
+        "positionPx": 7680,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9505092788217117,
+          "max": 1.0846932524838555,
+          "baseline": 2.07025433704257,
+          "pass": true
+        }
+      },
+      {
+        "index": 163,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9231341902115536,
+          "max": 1.2831059750727605,
+          "baseline": 4.692551417276263,
+          "pass": true
+        }
+      },
+      {
+        "index": 164,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9419384440661536,
+          "max": 1.0842247254064674,
+          "baseline": 2.9121194314211607,
+          "pass": true
+        }
+      },
+      {
+        "index": 165,
+        "axis": "v",
+        "positionPx": 7296,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.912665052493818,
+          "max": 1.1281232010196622,
+          "baseline": 2.8627513516694307,
+          "pass": true
+        }
+      },
+      {
+        "index": 165,
+        "axis": "v",
+        "positionPx": 7296,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9287882971589371,
+          "max": 1.1641180963180136,
+          "baseline": 2.9605056466534734,
+          "pass": true
+        }
+      },
+      {
+        "index": 166,
+        "axis": "v",
+        "positionPx": 8832,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8320155022733876,
+          "max": 1.1619275422681565,
+          "baseline": 3.888675980269909,
+          "pass": true
+        }
+      },
+      {
+        "index": 166,
+        "axis": "v",
+        "positionPx": 8832,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9261864346133786,
+          "max": 1.1774303403827973,
+          "baseline": 2.6878839498385787,
+          "pass": true
+        }
+      },
+      {
+        "index": 167,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          7040,
+          9088
+        ],
+        "roughness": {
+          "min": 0.8387553989774466,
+          "max": 1.1700962421734311,
+          "baseline": 4.341378360055387,
+          "pass": true
+        }
+      },
+      {
+        "index": 168,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          7040,
+          9088
+        ],
+        "roughness": {
+          "min": 0.8761297100672981,
+          "max": 1.0706477481817227,
+          "baseline": 2.792256019078195,
+          "pass": true
+        }
+      },
+      {
+        "index": 169,
+        "axis": "v",
+        "positionPx": 8448,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8646551047259372,
+          "max": 1.1584684981149833,
+          "baseline": 3.8440495245158672,
+          "pass": true
+        }
+      },
+      {
+        "index": 169,
+        "axis": "v",
+        "positionPx": 8448,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.939883240133263,
+          "max": 1.157143496610666,
+          "baseline": 2.2809553230181336,
+          "pass": true
+        }
+      },
+      {
+        "index": 170,
+        "axis": "v",
+        "positionPx": 9984,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.878126576497359,
+          "max": 1.0391579801125237,
+          "baseline": 3.4996837843209505,
+          "pass": true
+        }
+      },
+      {
+        "index": 170,
+        "axis": "v",
+        "positionPx": 9984,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9242929573726982,
+          "max": 1.0566355510674095,
+          "baseline": 1.9491694755852222,
+          "pass": true
+        }
+      },
+      {
+        "index": 171,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          8192,
+          10240
+        ],
+        "roughness": {
+          "min": 0.9108661760825439,
+          "max": 1.1231462075623233,
+          "baseline": 3.3546273121610284,
+          "pass": true
+        }
+      },
+      {
+        "index": 172,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          8192,
+          10240
+        ],
+        "roughness": {
+          "min": 0.7064929161615976,
+          "max": 1.0681906781339439,
+          "baseline": 4.201736674644053,
+          "pass": true
+        }
+      },
+      {
+        "index": 173,
+        "axis": "v",
+        "positionPx": 9600,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8782711253837293,
+          "max": 1.051802498455206,
+          "baseline": 3.144212937913835,
+          "pass": true
+        }
+      },
+      {
+        "index": 173,
+        "axis": "v",
+        "positionPx": 9600,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9245825257478544,
+          "max": 1.0842853431292045,
+          "baseline": 2.550944953225553,
+          "pass": true
+        }
+      },
+      {
+        "index": 174,
+        "axis": "v",
+        "positionPx": 11136,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8770590406685451,
+          "max": 1.0650289592320479,
+          "baseline": 2.565172710455954,
+          "pass": true
+        }
+      },
+      {
+        "index": 174,
+        "axis": "v",
+        "positionPx": 11136,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9291084696856674,
+          "max": 1.0977116014701962,
+          "baseline": 1.2900803033262491,
+          "pass": true
+        }
+      },
+      {
+        "index": 175,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          9344,
+          11392
+        ],
+        "roughness": {
+          "min": 1.0276654436548391,
+          "max": 1.1443811218483793,
+          "baseline": 2.734494011849165,
+          "pass": true
+        }
+      },
+      {
+        "index": 176,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          9344,
+          11392
+        ],
+        "roughness": {
+          "min": 0.762418924023164,
+          "max": 1.0961615699706453,
+          "baseline": 3.3126029781997204,
+          "pass": true
+        }
+      },
+      {
+        "index": 177,
+        "axis": "v",
+        "positionPx": 10752,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.8636868906873914,
+          "max": 1.0480556097242597,
+          "baseline": 2.709363811649382,
+          "pass": true
+        }
+      },
+      {
+        "index": 177,
+        "axis": "v",
+        "positionPx": 10752,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9146391379208154,
+          "max": 1.0816422720444705,
+          "baseline": 1.3971789497882128,
+          "pass": true
+        }
+      },
+      {
+        "index": 178,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9029199721530048,
+          "max": 1.0686439096481417,
+          "baseline": 2.6085089929401875,
+          "pass": true
+        }
+      },
+      {
+        "index": 179,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8254847236313406,
+          "max": 1.0916617211200585,
+          "baseline": 1.9480160735547543,
+          "pass": true
+        }
+      },
+      {
+        "index": 180,
+        "axis": "v",
+        "positionPx": 13824,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9348967988702127,
+          "max": 0.9959628455169259,
+          "baseline": 3.964359998703003,
+          "pass": true
+        }
+      },
+      {
+        "index": 180,
+        "axis": "v",
+        "positionPx": 13824,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.969267795430717,
+          "max": 1.0413149954135492,
+          "baseline": 2.5153046119958162,
+          "pass": true
+        }
+      },
+      {
+        "index": 181,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9273636714499297,
+          "max": 1.078327860604262,
+          "baseline": 3.7049362789839506,
+          "pass": true
+        }
+      },
+      {
+        "index": 182,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8928109518959942,
+          "max": 1.0520245289096626,
+          "baseline": 3.576870495453477,
+          "pass": true
+        }
+      },
+      {
+        "index": 183,
+        "axis": "v",
+        "positionPx": 13440,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9939917153172418,
+          "max": 1.1017322420670614,
+          "baseline": 2.861315516754985,
+          "pass": true
+        }
+      },
+      {
+        "index": 183,
+        "axis": "v",
+        "positionPx": 13440,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9694815268775189,
+          "max": 1.033582309218494,
+          "baseline": 2.133162568323314,
+          "pass": true
+        }
+      },
+      {
+        "index": 184,
+        "axis": "v",
+        "positionPx": 14976,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9942253328022006,
+          "max": 1.0957527633180206,
+          "baseline": 3.351254953071475,
+          "pass": true
+        }
+      },
+      {
+        "index": 184,
+        "axis": "v",
+        "positionPx": 14976,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9271111530379001,
+          "max": 1.0433561880030526,
+          "baseline": 4.03847380168736,
+          "pass": true
+        }
+      },
+      {
+        "index": 185,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          13184,
+          15232
+        ],
+        "roughness": {
+          "min": 0.9670111199260816,
+          "max": 1.0503714795869366,
+          "baseline": 4.943049700930715,
+          "pass": true
+        }
+      },
+      {
+        "index": 186,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          13184,
+          15232
+        ],
+        "roughness": {
+          "min": 0.8968531251664067,
+          "max": 1.0239771411717282,
+          "baseline": 3.4884011447429657,
+          "pass": true
+        }
+      },
+      {
+        "index": 187,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9027896315435565,
+          "max": 1.037525460599663,
+          "baseline": 3.505020920187235,
+          "pass": true
+        }
+      },
+      {
+        "index": 187,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9326879360519079,
+          "max": 1.0134052062332513,
+          "baseline": 2.8023605654016137,
+          "pass": true
+        }
+      },
+      {
+        "index": 188,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.958719706709857,
+          "max": 1.0476182437002888,
+          "baseline": 4.526451215147972,
+          "pass": true
+        }
+      },
+      {
+        "index": 188,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9729532098776077,
+          "max": 1.1013255499864993,
+          "baseline": 3.144147854298353,
+          "pass": true
+        }
+      },
+      {
+        "index": 189,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 1.0158161235812828,
+          "max": 1.07836082568466,
+          "baseline": 5.069539332762361,
+          "pass": true
+        }
+      },
+      {
+        "index": 190,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          14336,
+          16384
+        ],
+        "roughness": {
+          "min": 0.9862297818890543,
+          "max": 1.1122897075224252,
+          "baseline": 4.954007085412741,
+          "pass": true
+        }
+      },
+      {
+        "index": 191,
+        "axis": "v",
+        "positionPx": 15744,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9082820371965115,
+          "max": 1.028131072430843,
+          "baseline": 4.004858249798417,
+          "pass": true
+        }
+      },
+      {
+        "index": 191,
+        "axis": "v",
+        "positionPx": 15744,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9290289278092617,
+          "max": 1.053116270691246,
+          "baseline": 3.2642523841932416,
+          "pass": true
+        }
+      },
+      {
+        "index": 192,
+        "axis": "v",
+        "positionPx": 17280,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9530330894191692,
+          "max": 1.018461922844316,
+          "baseline": 3.60343976598233,
+          "pass": true
+        }
+      },
+      {
+        "index": 192,
+        "axis": "v",
+        "positionPx": 17280,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9350992752355622,
+          "max": 1.0039746344192806,
+          "baseline": 3.1477446295320988,
+          "pass": true
+        }
+      },
+      {
+        "index": 193,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          15488,
+          17536
+        ],
+        "roughness": {
+          "min": 0.9664044256141949,
+          "max": 1.055380179965238,
+          "baseline": 5.581708727404475,
+          "pass": true
+        }
+      },
+      {
+        "index": 194,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          15488,
+          17536
+        ],
+        "roughness": {
+          "min": 0.9719509026945391,
+          "max": 1.1243375444112074,
+          "baseline": 5.534596212208271,
+          "pass": true
+        }
+      },
+      {
+        "index": 195,
+        "axis": "v",
+        "positionPx": 16896,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9165638285159812,
+          "max": 1.0139656843108025,
+          "baseline": 3.5991184283047915,
+          "pass": true
+        }
+      },
+      {
+        "index": 195,
+        "axis": "v",
+        "positionPx": 16896,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9202246844517087,
+          "max": 1.0503024290132004,
+          "baseline": 3.204394482076168,
+          "pass": true
+        }
+      },
+      {
+        "index": 196,
+        "axis": "h",
+        "positionPx": 6656,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9457769283160564,
+          "max": 1.0213468299724846,
+          "baseline": 4.820194685831666,
+          "pass": true
+        }
+      },
+      {
+        "index": 197,
+        "axis": "h",
+        "positionPx": 7168,
+        "piece": [
+          16384,
+          18432
+        ],
+        "roughness": {
+          "min": 0.9749664819066328,
+          "max": 1.099668431313185,
+          "baseline": 4.491339091211557,
+          "pass": true
+        }
+      },
+      {
+        "index": 198,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9061244644825724,
+          "max": 1.0288995398262444,
+          "baseline": 3.6098931692540646,
+          "pass": true
+        }
+      },
+      {
+        "index": 199,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.8605031832821579,
+          "max": 1.0432341369258031,
+          "baseline": 2.781128877773881,
+          "pass": true
+        }
+      },
+      {
+        "index": 200,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 0.9815520967898941,
+          "max": 1.175699595423271,
+          "baseline": 5.24789666198194,
+          "pass": true
+        }
+      },
+      {
+        "index": 201,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9315874492253536,
+          "max": 1.0492238158675684,
+          "baseline": 3.6217076051980257,
+          "pass": true
+        }
+      },
+      {
+        "index": 202,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.8927829270267404,
+          "max": 1.0105480065508983,
+          "baseline": 3.1265560127794743,
+          "pass": true
+        }
+      },
+      {
+        "index": 203,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 1.00179791605609,
+          "max": 1.127838618984883,
+          "baseline": 5.613322509452701,
+          "pass": true
+        }
+      },
+      {
+        "index": 204,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 0.9698857958079993,
+          "max": 1.1189682106606447,
+          "baseline": 5.59357576072216,
+          "pass": true
+        }
+      },
+      {
+        "index": 205,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9439215380502303,
+          "max": 1.0732245688439228,
+          "baseline": 4.059043051674962,
+          "pass": true
+        }
+      },
+      {
+        "index": 206,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9027896315435565,
+          "max": 1.037525460599663,
+          "baseline": 3.505020920187235,
+          "pass": true
+        }
+      },
+      {
+        "index": 207,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 1.0034497176896036,
+          "max": 1.0632222427905549,
+          "baseline": 6.043758738785982,
+          "pass": true
+        }
+      },
+      {
+        "index": 208,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9974171986393472,
+          "max": 1.0893594430733442,
+          "baseline": 3.637113466858864,
+          "pass": true
+        }
+      },
+      {
+        "index": 209,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.926218505989128,
+          "max": 1.029087504808113,
+          "baseline": 3.6058459132909775,
+          "pass": true
+        }
+      },
+      {
+        "index": 210,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9340524262626926,
+          "max": 1.0457269532182614,
+          "baseline": 5.029420332983136,
+          "pass": true
+        }
+      },
+      {
+        "index": 211,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9622882334194799,
+          "max": 1.0636437214286438,
+          "baseline": 3.7032975368201733,
+          "pass": true
+        }
+      },
+      {
+        "index": 212,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9812841185063889,
+          "max": 1.0818088673909765,
+          "baseline": 3.5534961242228746,
+          "pass": true
+        }
+      },
+      {
+        "index": 213,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9110701830450183,
+          "max": 1.0317019824499734,
+          "baseline": 5.3790325075387955,
+          "pass": true
+        }
+      },
+      {
+        "index": 214,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9852360446486085,
+          "max": 1.0213073642948178,
+          "baseline": 5.616463242098689,
+          "pass": true
+        }
+      },
+      {
+        "index": 215,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.958719706709857,
+          "max": 1.0476182437002888,
+          "baseline": 4.526451215147972,
+          "pass": true
+        }
+      },
+      {
+        "index": 216,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.972788673436659,
+          "max": 1.0450479630715819,
+          "baseline": 3.9156493674963713,
+          "pass": true
+        }
+      },
+      {
+        "index": 217,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.936828450075956,
+          "max": 1.0419788758017385,
+          "baseline": 4.693670764565468,
+          "pass": true
+        }
+      },
+      {
+        "index": 218,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9474771848675766,
+          "max": 1.0492934696872438,
+          "baseline": 2.0995250549167395,
+          "pass": true
+        }
+      },
+      {
+        "index": 219,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9326879360519079,
+          "max": 1.0134052062332513,
+          "baseline": 2.8023605654016137,
+          "pass": true
+        }
+      },
+      {
+        "index": 220,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 0.9028124671316415,
+          "max": 0.9973527598950763,
+          "baseline": 2.72110940143466,
+          "pass": true
+        }
+      },
+      {
+        "index": 221,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.9589260323432913,
+          "max": 1.0938459641770988,
+          "baseline": 1.9159570867195725,
+          "pass": true
+        }
+      },
+      {
+        "index": 222,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.9506295684666269,
+          "max": 1.0267347814650722,
+          "baseline": 2.666519624181092,
+          "pass": true
+        }
+      },
+      {
+        "index": 223,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 0.9710036378767898,
+          "max": 1.083690664809904,
+          "baseline": 3.4942783396691084,
+          "pass": true
+        }
+      },
+      {
+        "index": 224,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 0.9440160915298873,
+          "max": 1.0024170509486143,
+          "baseline": 4.205870053730905,
+          "pass": true
+        }
+      },
+      {
+        "index": 225,
+        "axis": "v",
+        "positionPx": 14080,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9690058214942039,
+          "max": 1.0611834852367175,
+          "baseline": 2.100806012749672,
+          "pass": true
+        }
+      },
+      {
+        "index": 226,
+        "axis": "v",
+        "positionPx": 14592,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9000623865634914,
+          "max": 1.103747051283602,
+          "baseline": 2.8696033665910363,
+          "pass": true
+        }
+      },
+      {
+        "index": 227,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          13312,
+          15360
+        ],
+        "roughness": {
+          "min": 1.1554425650476896,
+          "max": 1.234733358088943,
+          "baseline": 3.9192609898746014,
+          "pass": true
+        }
+      },
+      {
+        "index": 228,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9729532098776077,
+          "max": 1.1013255499864993,
+          "baseline": 3.144147854298353,
+          "pass": true
+        }
+      },
+      {
+        "index": 229,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9956585260172626,
+          "max": 1.069286353460426,
+          "baseline": 3.340354785323143,
+          "pass": true
+        }
+      },
+      {
+        "index": 230,
+        "axis": "h",
+        "positionPx": 8448,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9092257582283672,
+          "max": 1.0043855511054305,
+          "baseline": 5.2307996191084385,
+          "pass": true
+        }
+      },
+      {
+        "index": 231,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.9517822266658253,
+          "max": 1.1192821672497406,
+          "baseline": 2.9454507818445563,
+          "pass": true
+        }
+      },
+      {
+        "index": 232,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          7616,
+          9664
+        ],
+        "roughness": {
+          "min": 0.9331880786706054,
+          "max": 1.0371011837174657,
+          "baseline": 3.0513213146477938,
+          "pass": true
+        }
+      },
+      {
+        "index": 233,
+        "axis": "h",
+        "positionPx": 7872,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 1.0078908722422164,
+          "max": 1.1572638445570405,
+          "baseline": 5.468876073136926,
+          "pass": true
+        }
+      },
+      {
+        "index": 234,
+        "axis": "h",
+        "positionPx": 9408,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9433525102305254,
+          "max": 1.0431722125149376,
+          "baseline": 4.08945204783231,
+          "pass": true
+        }
+      },
+      {
+        "index": 235,
+        "axis": "v",
+        "positionPx": 16128,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9780404486949615,
+          "max": 1.1021853871946876,
+          "baseline": 3.32636109739542,
+          "pass": true
+        }
+      },
+      {
+        "index": 236,
+        "axis": "v",
+        "positionPx": 16640,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9294466391329478,
+          "max": 1.0340067385688634,
+          "baseline": 3.3433935586363077,
+          "pass": true
+        }
+      },
+      {
+        "index": 237,
+        "axis": "h",
+        "positionPx": 8832,
+        "piece": [
+          15360,
+          17408
+        ],
+        "roughness": {
+          "min": 0.9823258735719357,
+          "max": 1.0955419881858666,
+          "baseline": 4.893969480879605,
+          "pass": true
+        }
+      },
+      {
+        "index": 238,
+        "axis": "v",
+        "positionPx": 1792,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9272468954893672,
+          "max": 1.0758703275936516,
+          "baseline": 2.0510605508461595,
+          "pass": true
+        }
+      },
+      {
+        "index": 239,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.941520330926742,
+          "max": 1.0766518938790153,
+          "baseline": 1.859301428310573,
+          "pass": true
+        }
+      },
+      {
+        "index": 240,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          1024,
+          3072
+        ],
+        "roughness": {
+          "min": 0.8368609191890977,
+          "max": 1.0544794081762983,
+          "baseline": 2.084911245852709,
+          "pass": true
+        }
+      },
+      {
+        "index": 241,
+        "axis": "v",
+        "positionPx": 1792,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9049101476995233,
+          "max": 1.0537301833929666,
+          "baseline": 1.8606828302145004,
+          "pass": true
+        }
+      },
+      {
+        "index": 242,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9261964050679437,
+          "max": 1.062133907474427,
+          "baseline": 1.2722810432314873,
+          "pass": true
+        }
+      },
+      {
+        "index": 243,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          1024,
+          3072
+        ],
+        "roughness": {
+          "min": 0.9054669594252923,
+          "max": 1.0433494852999514,
+          "baseline": 1.8518861811608076,
+          "pass": true
+        }
+      },
+      {
+        "index": 244,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          1024,
+          3072
+        ],
+        "roughness": {
+          "min": 0.8608272106935119,
+          "max": 1.19095275096136,
+          "baseline": 3.0711396541446447,
+          "pass": true
+        }
+      },
+      {
+        "index": 245,
+        "axis": "v",
+        "positionPx": 1792,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9205624132006718,
+          "max": 1.0759106184498295,
+          "baseline": 2.2971120327711105,
+          "pass": true
+        }
+      },
+      {
+        "index": 246,
+        "axis": "v",
+        "positionPx": 2304,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9817302563250156,
+          "max": 1.0612914920372394,
+          "baseline": 1.4691086700186133,
+          "pass": true
+        }
+      },
+      {
+        "index": 247,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          1024,
+          3072
+        ],
+        "roughness": {
+          "min": 0.9018659492134389,
+          "max": 0.9899111741465602,
+          "baseline": 1.9548994898796082,
+          "pass": true
+        }
+      },
+      {
+        "index": 248,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.913183883496424,
+          "max": 1.0534316883425605,
+          "baseline": 1.7466471986845136,
+          "pass": true
+        }
+      },
+      {
+        "index": 249,
+        "axis": "v",
+        "positionPx": 4352,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9085944511504521,
+          "max": 1.079110448300684,
+          "baseline": 1.2817714661359787,
+          "pass": true
+        }
+      },
+      {
+        "index": 250,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          3072,
+          5120
+        ],
+        "roughness": {
+          "min": 0.9255978461280195,
+          "max": 1.0500923570146037,
+          "baseline": 2.2634320501238108,
+          "pass": true
+        }
+      },
+      {
+        "index": 251,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.8972300106955883,
+          "max": 1.049173854278481,
+          "baseline": 1.9565440732985735,
+          "pass": true
+        }
+      },
+      {
+        "index": 252,
+        "axis": "v",
+        "positionPx": 4352,
+        "piece": [
+          4160,
+          6208
+        ],
+        "roughness": {
+          "min": 0.9374537366181721,
+          "max": 1.0544322921636327,
+          "baseline": 1.5557269658893347,
+          "pass": true
+        }
+      },
+      {
+        "index": 253,
+        "axis": "h",
+        "positionPx": 4416,
+        "piece": [
+          3072,
+          5120
+        ],
+        "roughness": {
+          "min": 1.018365511664091,
+          "max": 1.1364912516108117,
+          "baseline": 2.655146412551403,
+          "pass": true
+        }
+      },
+      {
+        "index": 254,
+        "axis": "h",
+        "positionPx": 5952,
+        "piece": [
+          3072,
+          5120
+        ],
+        "roughness": {
+          "min": 0.8818062856973191,
+          "max": 1.0622980942795763,
+          "baseline": 3.6872600335627794,
+          "pass": true
+        }
+      },
+      {
+        "index": 255,
+        "axis": "v",
+        "positionPx": 3840,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9420105311992911,
+          "max": 1.0658017765311885,
+          "baseline": 2.1934264693409204,
+          "pass": true
+        }
+      },
+      {
+        "index": 256,
+        "axis": "v",
+        "positionPx": 4352,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.898394686161921,
+          "max": 1.0309950820097644,
+          "baseline": 1.7675382401794195,
+          "pass": true
+        }
+      },
+      {
+        "index": 257,
+        "axis": "h",
+        "positionPx": 5376,
+        "piece": [
+          3072,
+          5120
+        ],
+        "roughness": {
+          "min": 0.9138347178739017,
+          "max": 1.0721937440205254,
+          "baseline": 2.341343166306615,
+          "pass": true
+        }
+      },
+      {
+        "index": 258,
+        "axis": "v",
+        "positionPx": 7680,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9444468495425606,
+          "max": 1.0486558757408895,
+          "baseline": 2.755281480960548,
+          "pass": true
+        }
+      },
+      {
+        "index": 259,
+        "axis": "h",
+        "positionPx": 9856,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8650619917662259,
+          "max": 1.160656189284081,
+          "baseline": 3.0111930333077908,
+          "pass": true
+        }
+      },
+      {
+        "index": 260,
+        "axis": "v",
+        "positionPx": 7296,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9381838610828144,
+          "max": 1.0658344066964436,
+          "baseline": 3.536626116372645,
+          "pass": true
+        }
+      },
+      {
+        "index": 261,
+        "axis": "v",
+        "positionPx": 8832,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9369722900114964,
+          "max": 1.0241086389170428,
+          "baseline": 2.764684271067381,
+          "pass": true
+        }
+      },
+      {
+        "index": 262,
+        "axis": "h",
+        "positionPx": 9856,
+        "piece": [
+          7040,
+          9088
+        ],
+        "roughness": {
+          "min": 0.8530912555558986,
+          "max": 1.0979584202651107,
+          "baseline": 2.992869196459651,
+          "pass": true
+        }
+      },
+      {
+        "index": 263,
+        "axis": "v",
+        "positionPx": 8448,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 1.0382643842380972,
+          "max": 1.1416505049060355,
+          "baseline": 2.4364878088235855,
+          "pass": true
+        }
+      },
+      {
+        "index": 264,
+        "axis": "v",
+        "positionPx": 9984,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9296976482375792,
+          "max": 1.0693742289445989,
+          "baseline": 3.32576035708189,
+          "pass": true
+        }
+      },
+      {
+        "index": 265,
+        "axis": "h",
+        "positionPx": 9856,
+        "piece": [
+          8192,
+          10240
+        ],
+        "roughness": {
+          "min": 0.883502822076085,
+          "max": 1.0384317151097375,
+          "baseline": 3.8232156857848167,
+          "pass": true
+        }
+      },
+      {
+        "index": 266,
+        "axis": "v",
+        "positionPx": 9600,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9540046431758882,
+          "max": 1.1250340089500086,
+          "baseline": 3.1386724608018994,
+          "pass": true
+        }
+      },
+      {
+        "index": 267,
+        "axis": "v",
+        "positionPx": 11136,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8989076200535601,
+          "max": 1.0750364297439792,
+          "baseline": 2.320340800099075,
+          "pass": true
+        }
+      },
+      {
+        "index": 268,
+        "axis": "h",
+        "positionPx": 9856,
+        "piece": [
+          9344,
+          11392
+        ],
+        "roughness": {
+          "min": 0.9264025302552263,
+          "max": 1.1487435188161215,
+          "baseline": 3.825180394575,
+          "pass": true
+        }
+      },
+      {
+        "index": 269,
+        "axis": "v",
+        "positionPx": 10752,
+        "piece": [
+          8320,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9426464106356602,
+          "max": 1.0748435711052131,
+          "baseline": 2.4660724401474,
+          "pass": true
+        }
+      },
+      {
+        "index": 270,
+        "axis": "h",
+        "positionPx": 9856,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9628134183421206,
+          "max": 1.2953045422733047,
+          "baseline": 3.7380864135921,
+          "pass": true
+        }
+      },
+      {
+        "index": 271,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9430155769498901,
+          "max": 1.0827366341798927,
+          "baseline": 2.647376488894224,
+          "pass": true
+        }
+      },
+      {
+        "index": 271,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9272721874435196,
+          "max": 1.0362731441163904,
+          "baseline": 2.3195700608193874,
+          "pass": true
+        }
+      },
+      {
+        "index": 272,
+        "axis": "v",
+        "positionPx": 9472,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9396868956267681,
+          "max": 1.122733500104804,
+          "baseline": 3.226440700702369,
+          "pass": true
+        }
+      },
+      {
+        "index": 272,
+        "axis": "v",
+        "positionPx": 9472,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.95035903900251,
+          "max": 1.0712987785560804,
+          "baseline": 2.2757669864222407,
+          "pass": true
+        }
+      },
+      {
+        "index": 273,
+        "axis": "h",
+        "positionPx": 3264,
+        "piece": [
+          7168,
+          9472
+        ],
+        "roughness": {
+          "min": 0.804685595324626,
+          "max": 1.1737044867806723,
+          "baseline": 4.5239254484574,
+          "pass": true
+        }
+      },
+      {
+        "index": 274,
+        "axis": "h",
+        "positionPx": 4800,
+        "piece": [
+          7168,
+          9472
+        ],
+        "roughness": {
+          "min": 0.9093215164027925,
+          "max": 1.0522962118146462,
+          "baseline": 2.2363499601682024,
+          "pass": true
+        }
+      },
+      {
+        "index": 275,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          0,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9431529290114109,
+          "max": 1.0926160316969948,
+          "baseline": 2.89731890073529,
+          "pass": true
+        }
+      },
+      {
+        "index": 275,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.980198698573531,
+          "max": 1.1534204099232448,
+          "baseline": 4.175034616142511,
+          "pass": true
+        }
+      },
+      {
+        "index": 276,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          0,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9153811134963169,
+          "max": 1.1133836614289805,
+          "baseline": 2.181067713432842,
+          "pass": true
+        }
+      },
+      {
+        "index": 276,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          3456,
+          5504
+        ],
+        "roughness": {
+          "min": 0.9421412229756957,
+          "max": 1.055575350809796,
+          "baseline": 3.3354098554700613,
+          "pass": true
+        }
+      },
+      {
+        "index": 277,
+        "axis": "h",
+        "positionPx": 4096,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9134011068147962,
+          "max": 1.2384843962186205,
+          "baseline": 3.1775404466316104,
+          "pass": true
+        }
+      },
+      {
+        "index": 277,
+        "axis": "h",
+        "positionPx": 4096,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9681650566258163,
+          "max": 1.1535006850399336,
+          "baseline": 3.703263785690069,
+          "pass": true
+        }
+      },
+      {
+        "index": 278,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9546553670009313,
+          "max": 1.0992843777646635,
+          "baseline": 3.681852215901017,
+          "pass": true
+        }
+      },
+      {
+        "index": 278,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          3456,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9594479929427332,
+          "max": 1.1167132905291135,
+          "baseline": 3.520197556526573,
+          "pass": true
+        }
+      },
+      {
+        "index": 278,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8826619201616427,
+          "max": 1.0666269766796312,
+          "baseline": 1.5949766635894775,
+          "pass": true
+        }
+      },
+      {
+        "index": 279,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9085671510720392,
+          "max": 1.1452492972361987,
+          "baseline": 2.385341945104301,
+          "pass": true
+        }
+      },
+      {
+        "index": 279,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          3456,
+          6912
+        ],
+        "roughness": {
+          "min": 0.962612054528406,
+          "max": 1.0698571223981361,
+          "baseline": 3.869786999843739,
+          "pass": true
+        }
+      },
+      {
+        "index": 279,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9295688977992743,
+          "max": 1.0391318730573706,
+          "baseline": 2.690232156775892,
+          "pass": true
+        }
+      },
+      {
+        "index": 280,
+        "axis": "h",
+        "positionPx": 3136,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.8311663421917764,
+          "max": 1.037435861857846,
+          "baseline": 4.41927576623857,
+          "pass": true
+        }
+      },
+      {
+        "index": 280,
+        "axis": "h",
+        "positionPx": 3136,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8660114628755345,
+          "max": 1.1627800532201649,
+          "baseline": 2.7889773305505514,
+          "pass": true
+        }
+      },
+      {
+        "index": 281,
+        "axis": "h",
+        "positionPx": 7232,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.9288974559597138,
+          "max": 1.1656185858883108,
+          "baseline": 1.9950351063162088,
+          "pass": true
+        }
+      },
+      {
+        "index": 281,
+        "axis": "h",
+        "positionPx": 7232,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.8699596382622206,
+          "max": 1.1481390432923517,
+          "baseline": 3.957294289022684,
+          "pass": true
+        }
+      },
+      {
+        "index": 282,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9197402046606319,
+          "max": 1.0861265071703454,
+          "baseline": 3.1821742486208677,
+          "pass": true
+        }
+      },
+      {
+        "index": 282,
+        "axis": "v",
+        "positionPx": 11008,
+        "piece": [
+          6912,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9027286497924406,
+          "max": 1.018063794747659,
+          "baseline": 2.4097663561503095,
+          "pass": true
+        }
+      },
+      {
+        "index": 283,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9400122287854824,
+          "max": 1.0606938159589647,
+          "baseline": 4.296230073086917,
+          "pass": true
+        }
+      },
+      {
+        "index": 283,
+        "axis": "v",
+        "positionPx": 13568,
+        "piece": [
+          6912,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9470716934157639,
+          "max": 1.0419976327740306,
+          "baseline": 2.5315021960823625,
+          "pass": true
+        }
+      },
+      {
+        "index": 284,
+        "axis": "h",
+        "positionPx": 6272,
+        "piece": [
+          10240,
+          12288
+        ],
+        "roughness": {
+          "min": 0.7996998469873767,
+          "max": 0.9676355073769924,
+          "baseline": 2.183128522709012,
+          "pass": true
+        }
+      },
+      {
+        "index": 284,
+        "axis": "h",
+        "positionPx": 6272,
+        "piece": [
+          12288,
+          14336
+        ],
+        "roughness": {
+          "min": 0.9122445449242808,
+          "max": 1.0264254924345546,
+          "baseline": 3.207477204501629,
+          "pass": true
+        }
+      },
+      {
+        "index": 285,
+        "axis": "v",
+        "positionPx": 3072,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.923090622338102,
+          "max": 1.0344674858884182,
+          "baseline": 2.5743750873953104,
+          "pass": true
+        }
+      },
+      {
+        "index": 285,
+        "axis": "v",
+        "positionPx": 3072,
+        "piece": [
+          3456,
+          5760
+        ],
+        "roughness": {
+          "min": 0.9344677027658496,
+          "max": 1.064259282179017,
+          "baseline": 2.09386086381144,
+          "pass": true
+        }
+      },
+      {
+        "index": 286,
+        "axis": "h",
+        "positionPx": 2688,
+        "piece": [
+          0,
+          3072
+        ],
+        "roughness": {
+          "min": 0.8624238132171302,
+          "max": 1.015479865564187,
+          "baseline": 3.4683215133845806,
+          "pass": true
+        }
+      },
+      {
+        "index": 287,
+        "axis": "h",
+        "positionPx": 5760,
+        "piece": [
+          0,
+          3072
+        ],
+        "roughness": {
+          "min": 0.9341013504724723,
+          "max": 1.1220803580351963,
+          "baseline": 3.1864066092918315,
+          "pass": true
+        }
+      },
+      {
+        "index": 288,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9321809480926254,
+          "max": 1.0404541135192547,
+          "baseline": 3.315116141922772,
+          "pass": true
+        }
+      },
+      {
+        "index": 288,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          3456,
+          5760
+        ],
+        "roughness": {
+          "min": 0.8429189669945345,
+          "max": 1.0846327260541258,
+          "baseline": 2.292565675245391,
+          "pass": true
+        }
+      },
+      {
+        "index": 289,
+        "axis": "v",
+        "positionPx": 5120,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9453800599778859,
+          "max": 1.057665906154993,
+          "baseline": 2.75143938139081,
+          "pass": true
+        }
+      },
+      {
+        "index": 289,
+        "axis": "v",
+        "positionPx": 5120,
+        "piece": [
+          3456,
+          5760
+        ],
+        "roughness": {
+          "min": 0.9689505115900223,
+          "max": 1.1069144263842698,
+          "baseline": 1.9110411289665432,
+          "pass": true
+        }
+      },
+      {
+        "index": 290,
+        "axis": "h",
+        "positionPx": 2688,
+        "piece": [
+          2048,
+          5120
+        ],
+        "roughness": {
+          "min": 0.8625040358470479,
+          "max": 1.0216388374834031,
+          "baseline": 3.965970727304618,
+          "pass": true
+        }
+      },
+      {
+        "index": 291,
+        "axis": "h",
+        "positionPx": 5760,
+        "piece": [
+          2048,
+          5120
+        ],
+        "roughness": {
+          "min": 0.9813818140626145,
+          "max": 1.080262364513077,
+          "baseline": 3.2697687049706774,
+          "pass": true
+        }
+      },
+      {
+        "index": 292,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9516791389320453,
+          "max": 1.0674417576157824,
+          "baseline": 2.017669815570116,
+          "pass": true
+        }
+      },
+      {
+        "index": 292,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          3456,
+          5760
+        ],
+        "roughness": {
+          "min": 0.9444384054834398,
+          "max": 1.0723765338843074,
+          "baseline": 1.8727442423502603,
+          "pass": true
+        }
+      },
+      {
+        "index": 293,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          1408,
+          3456
+        ],
+        "roughness": {
+          "min": 0.9430155769498901,
+          "max": 1.0827366341798927,
+          "baseline": 2.647376488894224,
+          "pass": true
+        }
+      },
+      {
+        "index": 293,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          3456,
+          5760
+        ],
+        "roughness": {
+          "min": 0.9181695886395288,
+          "max": 1.0418929251623998,
+          "baseline": 2.348329335451126,
+          "pass": true
+        }
+      },
+      {
+        "index": 294,
+        "axis": "h",
+        "positionPx": 2688,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9439376535971105,
+          "max": 1.0529275644821456,
+          "baseline": 5.624701473861933,
+          "pass": true
+        }
+      },
+      {
+        "index": 294,
+        "axis": "h",
+        "positionPx": 2688,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9252186566328838,
+          "max": 1.158837059196967,
+          "baseline": 2.520476423203945,
+          "pass": true
+        }
+      },
+      {
+        "index": 295,
+        "axis": "h",
+        "positionPx": 5760,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.98422929516777,
+          "max": 1.0716992589216299,
+          "baseline": 3.3714137338101864,
+          "pass": true
+        }
+      },
+      {
+        "index": 295,
+        "axis": "h",
+        "positionPx": 5760,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8573454961395363,
+          "max": 1.0873761329864549,
+          "baseline": 5.5296034989878535,
+          "pass": true
+        }
+      },
+      {
+        "index": 296,
+        "axis": "v",
+        "positionPx": 3072,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9475808519874812,
+          "max": 1.122535011249717,
+          "baseline": 2.269836727529764,
+          "pass": true
+        }
+      },
+      {
+        "index": 296,
+        "axis": "v",
+        "positionPx": 3072,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8950588563957638,
+          "max": 1.0816960388083312,
+          "baseline": 2.3421147894114256,
+          "pass": true
+        }
+      },
+      {
+        "index": 297,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          0,
+          3072
+        ],
+        "roughness": {
+          "min": 0.857826185450806,
+          "max": 1.033149756565973,
+          "baseline": 2.112611309935649,
+          "pass": true
+        }
+      },
+      {
+        "index": 298,
+        "axis": "h",
+        "positionPx": 8064,
+        "piece": [
+          0,
+          3072
+        ],
+        "roughness": {
+          "min": 0.9614298988727341,
+          "max": 1.3008458277885397,
+          "baseline": 3.225211441516876,
+          "pass": true
+        }
+      },
+      {
+        "index": 299,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9350895379414573,
+          "max": 1.0559068500883533,
+          "baseline": 2.211623163893819,
+          "pass": true
+        }
+      },
+      {
+        "index": 299,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8814566535069156,
+          "max": 1.0480405871856322,
+          "baseline": 2.423837156035006,
+          "pass": true
+        }
+      },
+      {
+        "index": 300,
+        "axis": "v",
+        "positionPx": 5120,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9087831121278658,
+          "max": 1.0523943475927682,
+          "baseline": 2.3216199036687613,
+          "pass": true
+        }
+      },
+      {
+        "index": 300,
+        "axis": "v",
+        "positionPx": 5120,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9693819017240337,
+          "max": 1.1006237446289946,
+          "baseline": 2.0763830076903105,
+          "pass": true
+        }
+      },
+      {
+        "index": 301,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          2048,
+          5120
+        ],
+        "roughness": {
+          "min": 0.8654856352547856,
+          "max": 0.9897672355237481,
+          "baseline": 2.290230106562376,
+          "pass": true
+        }
+      },
+      {
+        "index": 302,
+        "axis": "h",
+        "positionPx": 8064,
+        "piece": [
+          2048,
+          5120
+        ],
+        "roughness": {
+          "min": 0.9099513509739254,
+          "max": 1.1593576129622991,
+          "baseline": 3.6131355476876097,
+          "pass": true
+        }
+      },
+      {
+        "index": 303,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.9570358615501043,
+          "max": 1.1041821667827139,
+          "baseline": 2.580380115658045,
+          "pass": true
+        }
+      },
+      {
+        "index": 303,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.9021419024619459,
+          "max": 1.1016009406237044,
+          "baseline": 2.1465638410300016,
+          "pass": true
+        }
+      },
+      {
+        "index": 304,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          4864,
+          6912
+        ],
+        "roughness": {
+          "min": 0.92548022997256,
+          "max": 1.0614676688024012,
+          "baseline": 3.0143765257671475,
+          "pass": true
+        }
+      },
+      {
+        "index": 304,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          6912,
+          8960
+        ],
+        "roughness": {
+          "min": 0.8814073385071209,
+          "max": 1.0546102343800081,
+          "baseline": 2.5403017979115248,
+          "pass": true
+        }
+      },
+      {
+        "index": 305,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9278656866768688,
+          "max": 1.1310310819847917,
+          "baseline": 2.8844561632722616,
+          "pass": true
+        }
+      },
+      {
+        "index": 305,
+        "axis": "h",
+        "positionPx": 4992,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9887583100935871,
+          "max": 1.1483015385601698,
+          "baseline": 2.3846159111708403,
+          "pass": true
+        }
+      },
+      {
+        "index": 306,
+        "axis": "h",
+        "positionPx": 8064,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.8869060426057219,
+          "max": 1.0137750316263556,
+          "baseline": 3.791603592224419,
+          "pass": true
+        }
+      },
+      {
+        "index": 306,
+        "axis": "h",
+        "positionPx": 8064,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.8437852475092733,
+          "max": 1.099171970448515,
+          "baseline": 3.971577967517078,
+          "pass": true
+        }
+      },
+      {
+        "index": 307,
+        "axis": "v",
+        "positionPx": 3072,
+        "piece": [
+          7296,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8759950317586139,
+          "max": 1.0780285278366615,
+          "baseline": 2.3631969441970186,
+          "pass": true
+        }
+      },
+      {
+        "index": 308,
+        "axis": "h",
+        "positionPx": 7296,
+        "piece": [
+          0,
+          3072
+        ],
+        "roughness": {
+          "min": 0.8354366475983366,
+          "max": 0.9738127437443631,
+          "baseline": 2.5828614433606467,
+          "pass": true
+        }
+      },
+      {
+        "index": 309,
+        "axis": "v",
+        "positionPx": 2048,
+        "piece": [
+          7296,
+          10368
+        ],
+        "roughness": {
+          "min": 0.8962976059126315,
+          "max": 1.0771854498303872,
+          "baseline": 2.415763607248664,
+          "pass": true
+        }
+      },
+      {
+        "index": 310,
+        "axis": "v",
+        "positionPx": 5120,
+        "piece": [
+          7296,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9743122693766785,
+          "max": 1.108959735228518,
+          "baseline": 2.396428209419052,
+          "pass": true
+        }
+      },
+      {
+        "index": 311,
+        "axis": "h",
+        "positionPx": 7296,
+        "piece": [
+          2048,
+          5120
+        ],
+        "roughness": {
+          "min": 0.7747115134882021,
+          "max": 0.944968709851654,
+          "baseline": 2.2525876748065152,
+          "pass": true
+        }
+      },
+      {
+        "index": 312,
+        "axis": "v",
+        "positionPx": 4096,
+        "piece": [
+          7296,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9418974243273398,
+          "max": 1.1238736750811735,
+          "baseline": 2.28557369671762,
+          "pass": true
+        }
+      },
+      {
+        "index": 313,
+        "axis": "v",
+        "positionPx": 7168,
+        "piece": [
+          7296,
+          10368
+        ],
+        "roughness": {
+          "min": 0.9324697268344283,
+          "max": 1.074696385994619,
+          "baseline": 2.790925422683358,
+          "pass": true
+        }
+      },
+      {
+        "index": 314,
+        "axis": "h",
+        "positionPx": 7296,
+        "piece": [
+          4096,
+          6144
+        ],
+        "roughness": {
+          "min": 0.9140464699855009,
+          "max": 1.0362448769919868,
+          "baseline": 2.6736274119466543,
+          "pass": true
+        }
+      },
+      {
+        "index": 314,
+        "axis": "h",
+        "positionPx": 7296,
+        "piece": [
+          6144,
+          8192
+        ],
+        "roughness": {
+          "min": 0.9494956741399615,
+          "max": 1.0911786159463313,
+          "baseline": 2.425753552466631,
+          "pass": true
+        }
+      }
+    ]
+  }
+}

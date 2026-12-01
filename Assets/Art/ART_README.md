@@ -4,25 +4,29 @@ This document tracks committed production art assets, their `ART-XXX` inventory 
 
 > Visual reference images belong in `docs/references/` and are **never** committed here as shipping art.
 
-## Current Shipping Runtime Assets (`v0.3.0`, 26 PNGs)
+## Current Shipping Runtime Assets (`v0.4.0`, 26 PNGs)
 
 Shipping runtime art consists of 26 PNGs across three `ART-XXX` families:
 
-- **8 `ART-018` perimeter mist sprites** (`Assets/Resources/Art/World/art018_mist_*.png`), reused byte-identical from `v0.2.0` (`OD3`).
-- **9 `ART-019` continuous regional ground plates** (`Assets/Resources/Art/Ground/ground_region_000.png`–`008.png`, `6144 × 3456` RGB8).
-- **9 `ART-020` extracted regional occluder atlases** (`Assets/Resources/Art/Occluders/occluders_region_000.png`–`008.png`, RGBA8; `418` registered occluders across `165` `Fade` and `253` `Solid` entries represented by `583` packed cutouts).
+- **8 `ART-018` perimeter mist sprites** (`Assets/Resources/Art/World/art018_mist_*.png`), reused byte-identical from `v0.2.0`/`v0.3.0` (`OD3`).
+- **9 `ART-019` refined continuous regional ground plates** (`Assets/Resources/Art/Ground/ground_region_000.png`–`008.png`, `6144 × 3456` RGB8).
+- **9 `ART-020` refined extracted regional occluder atlases** (`Assets/Resources/Art/Occluders/occluders_region_000.png`–`008.png`, RGBA8; `418` registered occluders across `165` `Fade` and `253` `Solid` entries represented by `583` unique packed cutouts, with `3` `8192 × 4096` atlases).
 
-All `ART-019` and `ART-020` files were derived from the owner-authorized `18432 × 10368` continuous 3×3 master composition (`320` px/wu, composed via 144 overlapping detailed crops) using OpenAI built-in image generation for ground cleanup/underpainting and transparent subject extraction, plus C#/System.Drawing registered cropping, padding, atlas packing, bounded border color correction, and lossless RGB8/RGBA8 sRGB PNG encoding. No third-party asset packs or separate third-party licenses are claimed; sourcing and licensing acceptance remain the owner's decision. Manual owner visual and playtest acceptance ([tests/playtest/v0.3.0.md](../../tests/playtest/v0.3.0.md) `PT-1`–`PT-9` and [tests/playtest/v0.3.0-m1.md](../../tests/playtest/v0.3.0-m1.md) `PT-10`) remains pending.
+All `ART-019` and `ART-020` files are the `v0.4.0` Revision 4 refined delivery derived from the owner-authorized `18432 × 10368` continuous 3×3 master painting (`3.2` px/cu; `docs/references/v0.4.0/full-3x3-revision4.png` and `docs/references/v0.4.0/master/`), using built-in ImageGen for raster refinements alongside registered source slicing, repair passes, atlas packing, and lossless RGB8/RGBA8 sRGB PNG encoding. Editable layers, native outputs, prompts, and authoring scripts are preserved in `docs/references/v0.4.0/production-source-revision4.zip`. No third-party asset packs or separate third-party licenses are claimed; sourcing and licensing acceptance remain the owner's decision. Manual owner visual and playtest acceptance is tracked in [tests/playtest/v0.4.0.md](../../tests/playtest/v0.4.0.md) (`PT-1`–`PT-10`).
 
 | Art ID | Exact runtime file(s) | Source & Provenance | Status |
 |---|---|---|---|
-| ART-018 | `Assets/Resources/Art/World/art018_mist_*.png` (8 files) | Reused byte-identical from `v0.2.0` (`OD3`, selected mist option `2A`) | v0.3.0 shipping |
-| ART-019 | `Assets/Resources/Art/Ground/ground_region_000.png`–`ground_region_008.png` (9 files) | Derived `6144 × 3456` RGB8 ground plates from the 3×3 master; built-in OpenAI image generation + System.Drawing registration ([provenance](../../docs/references/v0.3.0/master/full-source-provenance.json), [validation](../../docs/references/v0.3.0/master/full-asset-validation.json)) | v0.3.0 shipping |
-| ART-020 | `Assets/Resources/Art/Occluders/occluders_region_000.png`–`occluders_region_008.png` (9 files) | Derived RGBA8 occluder atlases (`418` occluders / `583` cutouts); built-in OpenAI image generation + System.Drawing atlas packing ([handoff](../../docs/references/v0.3.0/master/FULL-HANDOFF.txt), [provenance](../../docs/references/v0.3.0/master/full-source-provenance.json)) | v0.3.0 shipping |
+| ART-018 | `Assets/Resources/Art/World/art018_mist_*.png` (8 files) | Reused byte-identical from `v0.2.0`/`v0.3.0` (`OD3`, selected mist option `2A`) | v0.4.0 shipping |
+| ART-019 | `Assets/Resources/Art/Ground/ground_region_000.png`–`ground_region_008.png` (9 files) | `v0.4.0` Revision 4 refined `6144 × 3456` RGB8 ground plates sliced directly from the `18432 × 10368` master; built-in ImageGen + registered processing ([handoff](../../docs/references/v0.4.0/delivery/HANDOFF.txt), [validation](../../docs/references/v0.4.0/delivery/validation-report.json), [checksums](../../docs/references/v0.4.0/delivery/SHA256SUMS.json)) | v0.4.0 shipping |
+| ART-020 | `Assets/Resources/Art/Occluders/occluders_region_000.png`–`occluders_region_008.png` (9 files) | `v0.4.0` Revision 4 refined RGBA8 occluder atlases (`418` occluders / `583` unique cutouts); built-in ImageGen + registered atlas packing ([handoff](../../docs/references/v0.4.0/delivery/HANDOFF.txt), [repository handoff](../../docs/references/v0.4.0/delivery/REPOSITORY-HANDOFF.txt), [checksums](../../docs/references/v0.4.0/delivery/SHA256SUMS.json)) | v0.4.0 shipping |
 
 ---
 
 ## Historical / Retired Assets
+
+### `v0.3.0` layered world art (`ART-019`–`ART-020`, superseded in `v0.4.0`)
+
+In `v0.4.0`, the initial `v0.3.0` `ART-019` ground plates and `ART-020` occluder atlases (derived from the `v0.3.0` `18432 × 10368` master composed via 144 overlapping detailed crops using OpenAI built-in image generation and C#/System.Drawing packing; archived under `docs/references/v0.3.0/master/`, see [provenance](../../docs/references/v0.3.0/master/full-source-provenance.json), [validation](../../docs/references/v0.3.0/master/full-asset-validation.json), and [handoff](../../docs/references/v0.3.0/master/FULL-HANDOFF.txt)) were replaced in place by the `v0.4.0` Revision 4 assets. The 8 `ART-018` mist files remain shipping unchanged.
 
 ### `v0.2.0` world art (`ART-009`–`ART-018`)
 
