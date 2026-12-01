@@ -1,0 +1,5200 @@
+{
+  "regionIndex": 4,
+  "atlasWidthPx": 8192,
+  "atlasHeightPx": 4096,
+  "occluders": [
+    {
+      "id": "region004_broadleaf_large_west",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13148,
+        9062
+      ],
+      "base": {
+        "atlasX": 2432,
+        "atlasY": 356,
+        "widthPx": 480,
+        "heightPx": 460,
+        "masterX0": 13000,
+        "masterY0": 8612
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1416,
+        "widthPx": 660,
+        "heightPx": 552,
+        "masterX0": 12908,
+        "masterY0": 8444
+      },
+      "fadeRectMasterPx": [
+        12915,
+        8451,
+        13560,
+        8992
+      ],
+      "footprintMasterPx": [
+        13175.0,
+        9003.0,
+        13175.0,
+        9003.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_north",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15188,
+        8022
+      ],
+      "base": {
+        "atlasX": 3812,
+        "atlasY": 128,
+        "widthPx": 372,
+        "heightPx": 312,
+        "masterX0": 15020,
+        "masterY0": 7720
+      },
+      "canopy": {
+        "atlasX": 868,
+        "atlasY": 3084,
+        "widthPx": 644,
+        "heightPx": 492,
+        "masterX0": 14916,
+        "masterY0": 7476
+      },
+      "fadeRectMasterPx": [
+        14923,
+        7485,
+        15552,
+        7962
+      ],
+      "footprintMasterPx": [
+        15167.0,
+        7973.0,
+        15167.0,
+        7973.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_pine_small_north",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        16108,
+        7712
+      ],
+      "base": {
+        "atlasX": 2788,
+        "atlasY": 3188,
+        "widthPx": 552,
+        "heightPx": 424,
+        "masterX0": 15900,
+        "masterY0": 7300
+      },
+      "canopy": {
+        "atlasX": 816,
+        "atlasY": 2604,
+        "widthPx": 720,
+        "heightPx": 444,
+        "masterX0": 15804,
+        "masterY0": 7220
+      },
+      "fadeRectMasterPx": [
+        15810,
+        7227,
+        16515,
+        7659
+      ],
+      "footprintMasterPx": [
+        16108.0,
+        7667.0,
+        16108.0,
+        7667.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_southwest",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13938,
+        9842
+      ],
+      "base": {
+        "atlasX": 5072,
+        "atlasY": 3188,
+        "widthPx": 328,
+        "heightPx": 284,
+        "masterX0": 13808,
+        "masterY0": 9572
+      },
+      "canopy": {
+        "atlasX": 1236,
+        "atlasY": 596,
+        "widthPx": 576,
+        "heightPx": 436,
+        "masterX0": 13716,
+        "masterY0": 9360
+      },
+      "fadeRectMasterPx": [
+        13725,
+        9367,
+        14286,
+        9792
+      ],
+      "footprintMasterPx": [
+        13943.0,
+        9802.0,
+        13943.0,
+        9802.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_flower_northeast",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        18048,
+        7292
+      ],
+      "base": {
+        "atlasX": 2432,
+        "atlasY": 820,
+        "widthPx": 600,
+        "heightPx": 384,
+        "masterX0": 17736,
+        "masterY0": 6920
+      },
+      "canopy": {
+        "atlasX": 2932,
+        "atlasY": 3708,
+        "widthPx": 600,
+        "heightPx": 388,
+        "masterX0": 17736,
+        "masterY0": 6868
+      },
+      "fadeRectMasterPx": [
+        17741,
+        6877,
+        18331,
+        7249
+      ],
+      "footprintMasterPx": [
+        18056.0,
+        7257.0,
+        18056.0,
+        7257.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1550",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13838,
+        7812
+      ],
+      "base": {
+        "atlasX": 4564,
+        "atlasY": 208,
+        "widthPx": 284,
+        "heightPx": 244,
+        "masterX0": 13712,
+        "masterY0": 7584
+      },
+      "canopy": {
+        "atlasX": 3536,
+        "atlasY": 3712,
+        "widthPx": 504,
+        "heightPx": 384,
+        "masterX0": 13636,
+        "masterY0": 7392
+      },
+      "fadeRectMasterPx": [
+        13642,
+        7400,
+        14131,
+        7772
+      ],
+      "footprintMasterPx": [
+        13835.0,
+        7780.0,
+        13835.0,
+        7780.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2150",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14438,
+        8212
+      ],
+      "base": {
+        "atlasX": 3812,
+        "atlasY": 444,
+        "widthPx": 380,
+        "heightPx": 312,
+        "masterX0": 14304,
+        "masterY0": 7920
+      },
+      "canopy": {
+        "atlasX": 2916,
+        "atlasY": 432,
+        "widthPx": 504,
+        "heightPx": 384,
+        "masterX0": 14228,
+        "masterY0": 7796
+      },
+      "fadeRectMasterPx": [
+        14234,
+        7804,
+        14724,
+        8176
+      ],
+      "footprintMasterPx": [
+        14427.0,
+        8184.0,
+        14427.0,
+        8184.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_560",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12848,
+        8162
+      ],
+      "base": {
+        "atlasX": 4564,
+        "atlasY": 712,
+        "widthPx": 284,
+        "heightPx": 252,
+        "masterX0": 12728,
+        "masterY0": 7924
+      },
+      "canopy": {
+        "atlasX": 3640,
+        "atlasY": 1940,
+        "widthPx": 500,
+        "heightPx": 384,
+        "masterX0": 12652,
+        "masterY0": 7740
+      },
+      "fadeRectMasterPx": [
+        12657,
+        7746,
+        13147,
+        8119
+      ],
+      "footprintMasterPx": [
+        12855.0,
+        8127.0,
+        12855.0,
+        8127.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2450",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14738,
+        7642
+      ],
+      "base": {
+        "atlasX": 5236,
+        "atlasY": 2500,
+        "widthPx": 292,
+        "heightPx": 252,
+        "masterX0": 14604,
+        "masterY0": 7400
+      },
+      "canopy": {
+        "atlasX": 3648,
+        "atlasY": 2372,
+        "widthPx": 500,
+        "heightPx": 384,
+        "masterX0": 14524,
+        "masterY0": 7216
+      },
+      "fadeRectMasterPx": [
+        14529,
+        7222,
+        15019,
+        7595
+      ],
+      "footprintMasterPx": [
+        14709.0,
+        7603.0,
+        14709.0,
+        7603.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3700",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15988,
+        9092
+      ],
+      "base": {
+        "atlasX": 4564,
+        "atlasY": 456,
+        "widthPx": 280,
+        "heightPx": 252,
+        "masterX0": 15876,
+        "masterY0": 8852
+      },
+      "canopy": {
+        "atlasX": 2916,
+        "atlasY": 44,
+        "widthPx": 504,
+        "heightPx": 384,
+        "masterX0": 15780,
+        "masterY0": 8672
+      },
+      "fadeRectMasterPx": [
+        15788,
+        8677,
+        16277,
+        9050
+      ],
+      "footprintMasterPx": [
+        15982.0,
+        9058.0,
+        15982.0,
+        9058.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3280",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15568,
+        8532
+      ],
+      "base": {
+        "atlasX": 4896,
+        "atlasY": 2760,
+        "widthPx": 300,
+        "heightPx": 340,
+        "masterX0": 15456,
+        "masterY0": 8204
+      },
+      "canopy": {
+        "atlasX": 3036,
+        "atlasY": 932,
+        "widthPx": 504,
+        "heightPx": 384,
+        "masterX0": 15376,
+        "masterY0": 8108
+      },
+      "fadeRectMasterPx": [
+        15383,
+        8115,
+        15873,
+        8488
+      ],
+      "footprintMasterPx": [
+        15575.0,
+        8496.0,
+        15575.0,
+        8496.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1940",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14228,
+        9082
+      ],
+      "base": {
+        "atlasX": 4848,
+        "atlasY": 484,
+        "widthPx": 300,
+        "heightPx": 224,
+        "masterX0": 14124,
+        "masterY0": 8872
+      },
+      "canopy": {
+        "atlasX": 3468,
+        "atlasY": 1464,
+        "widthPx": 504,
+        "heightPx": 384,
+        "masterX0": 14032,
+        "masterY0": 8660
+      },
+      "fadeRectMasterPx": [
+        14038,
+        8666,
+        14528,
+        9039
+      ],
+      "footprintMasterPx": [
+        14233.0,
+        9047.0,
+        14233.0,
+        9047.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_woods_5850",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        18138,
+        7932
+      ],
+      "base": {
+        "atlasX": 4852,
+        "atlasY": 748,
+        "widthPx": 284,
+        "heightPx": 216,
+        "masterX0": 18024,
+        "masterY0": 7728
+      },
+      "canopy": {
+        "atlasX": 3848,
+        "atlasY": 2904,
+        "widthPx": 488,
+        "heightPx": 372,
+        "masterX0": 17944,
+        "masterY0": 7524
+      },
+      "fadeRectMasterPx": [
+        17952,
+        7532,
+        18425,
+        7890
+      ],
+      "footprintMasterPx": [
+        18138.0,
+        7898.0,
+        18138.0,
+        7898.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_1",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12638,
+        7862
+      ],
+      "base": {
+        "atlasX": 4884,
+        "atlasY": 2388,
+        "widthPx": 348,
+        "heightPx": 296,
+        "masterX0": 12488,
+        "masterY0": 7584
+      },
+      "canopy": {
+        "atlasX": 1840,
+        "atlasY": 1208,
+        "widthPx": 596,
+        "heightPx": 452,
+        "masterX0": 12392,
+        "masterY0": 7368
+      },
+      "fadeRectMasterPx": [
+        12399,
+        7373,
+        12982,
+        7816
+      ],
+      "footprintMasterPx": [
+        12620.0,
+        7826.0,
+        12620.0,
+        7826.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_2",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13068,
+        7762
+      ],
+      "base": {
+        "atlasX": 4708,
+        "atlasY": 1984,
+        "widthPx": 364,
+        "heightPx": 284,
+        "masterX0": 12928,
+        "masterY0": 7504
+      },
+      "canopy": {
+        "atlasX": 1380,
+        "atlasY": 2120,
+        "widthPx": 632,
+        "heightPx": 480,
+        "masterX0": 12812,
+        "masterY0": 7244
+      },
+      "fadeRectMasterPx": [
+        12819,
+        7251,
+        13435,
+        7718
+      ],
+      "footprintMasterPx": [
+        13074.0,
+        7728.0,
+        13074.0,
+        7728.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_3",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13388,
+        8112
+      ],
+      "base": {
+        "atlasX": 3976,
+        "atlasY": 1592,
+        "widthPx": 368,
+        "heightPx": 344,
+        "masterX0": 13268,
+        "masterY0": 7780
+      },
+      "canopy": {
+        "atlasX": 2440,
+        "atlasY": 1232,
+        "widthPx": 512,
+        "heightPx": 428,
+        "masterX0": 13196,
+        "masterY0": 7640
+      },
+      "fadeRectMasterPx": [
+        13204,
+        7648,
+        13701,
+        8063
+      ],
+      "footprintMasterPx": [
+        13397.0,
+        8072.0,
+        13397.0,
+        8072.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_4",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13688,
+        8262
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2272,
+        "widthPx": 352,
+        "heightPx": 304,
+        "masterX0": 13564,
+        "masterY0": 7964
+      },
+      "canopy": {
+        "atlasX": 2008,
+        "atlasY": 1664,
+        "widthPx": 596,
+        "heightPx": 452,
+        "masterX0": 13468,
+        "masterY0": 7756
+      },
+      "fadeRectMasterPx": [
+        13475,
+        7762,
+        14055,
+        8204
+      ],
+      "footprintMasterPx": [
+        13697.0,
+        8214.0,
+        13697.0,
+        8214.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_5",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13328,
+        8612
+      ],
+      "base": {
+        "atlasX": 4188,
+        "atlasY": 788,
+        "widthPx": 360,
+        "heightPx": 324,
+        "masterX0": 13160,
+        "masterY0": 8300
+      },
+      "canopy": {
+        "atlasX": 1024,
+        "atlasY": 3612,
+        "widthPx": 632,
+        "heightPx": 484,
+        "masterX0": 13056,
+        "masterY0": 8076
+      },
+      "fadeRectMasterPx": [
+        13063,
+        8083,
+        13680,
+        8554
+      ],
+      "footprintMasterPx": [
+        13310.0,
+        8564.0,
+        13310.0,
+        8564.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_6",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13928,
+        8662
+      ],
+      "base": {
+        "atlasX": 3804,
+        "atlasY": 760,
+        "widthPx": 380,
+        "heightPx": 348,
+        "masterX0": 13808,
+        "masterY0": 8324
+      },
+      "canopy": {
+        "atlasX": 3124,
+        "atlasY": 1852,
+        "widthPx": 512,
+        "heightPx": 424,
+        "masterX0": 13744,
+        "masterY0": 8192
+      },
+      "fadeRectMasterPx": [
+        13751,
+        8197,
+        14249,
+        8612
+      ],
+      "footprintMasterPx": [
+        13948.0,
+        8621.0,
+        13948.0,
+        8621.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_7",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14388,
+        8812
+      ],
+      "base": {
+        "atlasX": 4544,
+        "atlasY": 2688,
+        "widthPx": 348,
+        "heightPx": 300,
+        "masterX0": 14252,
+        "masterY0": 8532
+      },
+      "canopy": {
+        "atlasX": 2016,
+        "atlasY": 2184,
+        "widthPx": 596,
+        "heightPx": 452,
+        "masterX0": 14160,
+        "masterY0": 8320
+      },
+      "fadeRectMasterPx": [
+        14167,
+        8325,
+        14748,
+        8768
+      ],
+      "footprintMasterPx": [
+        14386.0,
+        8778.0,
+        14386.0,
+        8778.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_8",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14588,
+        9162
+      ],
+      "base": {
+        "atlasX": 4688,
+        "atlasY": 3408,
+        "widthPx": 380,
+        "heightPx": 316,
+        "masterX0": 14448,
+        "masterY0": 8852
+      },
+      "canopy": {
+        "atlasX": 1540,
+        "atlasY": 2640,
+        "widthPx": 632,
+        "heightPx": 480,
+        "masterX0": 14360,
+        "masterY0": 8628
+      },
+      "fadeRectMasterPx": [
+        14366,
+        8633,
+        14985,
+        9101
+      ],
+      "footprintMasterPx": [
+        14610.0,
+        9111.0,
+        14610.0,
+        9111.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_9",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13508,
+        9312
+      ],
+      "base": {
+        "atlasX": 3544,
+        "atlasY": 1112,
+        "widthPx": 384,
+        "heightPx": 348,
+        "masterX0": 13392,
+        "masterY0": 8972
+      },
+      "canopy": {
+        "atlasX": 2956,
+        "atlasY": 1320,
+        "widthPx": 508,
+        "heightPx": 428,
+        "masterX0": 13332,
+        "masterY0": 8836
+      },
+      "fadeRectMasterPx": [
+        13338,
+        8844,
+        13835,
+        9259
+      ],
+      "footprintMasterPx": [
+        13523.0,
+        9268.0,
+        13523.0,
+        9268.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_10",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13818,
+        9442
+      ],
+      "base": {
+        "atlasX": 5072,
+        "atlasY": 3476,
+        "widthPx": 332,
+        "heightPx": 296,
+        "masterX0": 13668,
+        "masterY0": 9156
+      },
+      "canopy": {
+        "atlasX": 1232,
+        "atlasY": 140,
+        "widthPx": 600,
+        "heightPx": 452,
+        "masterX0": 13568,
+        "masterY0": 8940
+      },
+      "fadeRectMasterPx": [
+        13577,
+        8946,
+        14162,
+        9388
+      ],
+      "footprintMasterPx": [
+        13820.0,
+        9398.0,
+        13820.0,
+        9398.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_11",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14128,
+        9572
+      ],
+      "base": {
+        "atlasX": 4196,
+        "atlasY": 476,
+        "widthPx": 364,
+        "heightPx": 308,
+        "masterX0": 13972,
+        "masterY0": 9280
+      },
+      "canopy": {
+        "atlasX": 2152,
+        "atlasY": 3128,
+        "widthPx": 632,
+        "heightPx": 480,
+        "masterX0": 13880,
+        "masterY0": 9044
+      },
+      "fadeRectMasterPx": [
+        13888,
+        9049,
+        14505,
+        9519
+      ],
+      "footprintMasterPx": [
+        14120.0,
+        9529.0,
+        14120.0,
+        9529.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_12",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13548,
+        9822
+      ],
+      "base": {
+        "atlasX": 3932,
+        "atlasY": 1116,
+        "widthPx": 376,
+        "heightPx": 344,
+        "masterX0": 13420,
+        "masterY0": 9488
+      },
+      "canopy": {
+        "atlasX": 3336,
+        "atlasY": 2760,
+        "widthPx": 508,
+        "heightPx": 424,
+        "masterX0": 13356,
+        "masterY0": 9352
+      },
+      "fadeRectMasterPx": [
+        13361,
+        9357,
+        13858,
+        9772
+      ],
+      "footprintMasterPx": [
+        13560.0,
+        9781.0,
+        13560.0,
+        9781.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_13",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14888,
+        7912
+      ],
+      "base": {
+        "atlasX": 4188,
+        "atlasY": 132,
+        "widthPx": 372,
+        "heightPx": 308,
+        "masterX0": 14752,
+        "masterY0": 7624
+      },
+      "canopy": {
+        "atlasX": 1836,
+        "atlasY": 576,
+        "widthPx": 592,
+        "heightPx": 456,
+        "masterX0": 14656,
+        "masterY0": 7416
+      },
+      "fadeRectMasterPx": [
+        14662,
+        7423,
+        15243,
+        7865
+      ],
+      "footprintMasterPx": [
+        14894.0,
+        7875.0,
+        14894.0,
+        7875.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_14",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15088,
+        7562
+      ],
+      "base": {
+        "atlasX": 4152,
+        "atlasY": 2580,
+        "widthPx": 388,
+        "heightPx": 320,
+        "masterX0": 14936,
+        "masterY0": 7264
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 88,
+        "widthPx": 628,
+        "heightPx": 480,
+        "masterX0": 14844,
+        "masterY0": 7040
+      },
+      "fadeRectMasterPx": [
+        14849,
+        7047,
+        15466,
+        7515
+      ],
+      "footprintMasterPx": [
+        15095.0,
+        7525.0,
+        15095.0,
+        7525.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_15",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15428,
+        7812
+      ],
+      "base": {
+        "atlasX": 3424,
+        "atlasY": 560,
+        "widthPx": 376,
+        "heightPx": 368,
+        "masterX0": 15332,
+        "masterY0": 7452
+      },
+      "canopy": {
+        "atlasX": 2608,
+        "atlasY": 1752,
+        "widthPx": 512,
+        "heightPx": 428,
+        "masterX0": 15260,
+        "masterY0": 7336
+      },
+      "fadeRectMasterPx": [
+        15268,
+        7343,
+        15766,
+        7758
+      ],
+      "footprintMasterPx": [
+        15453.0,
+        7767.0,
+        15453.0,
+        7767.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_16",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15498,
+        8212
+      ],
+      "base": {
+        "atlasX": 4348,
+        "atlasY": 1728,
+        "widthPx": 356,
+        "heightPx": 308,
+        "masterX0": 15364,
+        "masterY0": 7924
+      },
+      "canopy": {
+        "atlasX": 1236,
+        "atlasY": 1036,
+        "widthPx": 600,
+        "heightPx": 452,
+        "masterX0": 15268,
+        "masterY0": 7720
+      },
+      "fadeRectMasterPx": [
+        15275,
+        7725,
+        15861,
+        8168
+      ],
+      "footprintMasterPx": [
+        15501.0,
+        8178.0,
+        15501.0,
+        8178.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_17",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14938,
+        8382
+      ],
+      "base": {
+        "atlasX": 5068,
+        "atlasY": 3776,
+        "widthPx": 372,
+        "heightPx": 320,
+        "masterX0": 14768,
+        "masterY0": 8092
+      },
+      "canopy": {
+        "atlasX": 2296,
+        "atlasY": 3616,
+        "widthPx": 632,
+        "heightPx": 480,
+        "masterX0": 14676,
+        "masterY0": 7868
+      },
+      "fadeRectMasterPx": [
+        14681,
+        7874,
+        15303,
+        8342
+      ],
+      "footprintMasterPx": [
+        14935.0,
+        8352.0,
+        14935.0,
+        8352.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_18",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15048,
+        9132
+      ],
+      "base": {
+        "atlasX": 2432,
+        "atlasY": 0,
+        "widthPx": 384,
+        "heightPx": 352,
+        "masterX0": 14920,
+        "masterY0": 8796
+      },
+      "canopy": {
+        "atlasX": 3344,
+        "atlasY": 3280,
+        "widthPx": 508,
+        "heightPx": 424,
+        "masterX0": 14860,
+        "masterY0": 8668
+      },
+      "fadeRectMasterPx": [
+        14867,
+        8673,
+        15363,
+        9088
+      ],
+      "footprintMasterPx": [
+        15048.0,
+        9097.0,
+        15048.0,
+        9097.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_19",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15588,
+        9382
+      ],
+      "base": {
+        "atlasX": 4720,
+        "atlasY": 3104,
+        "widthPx": 348,
+        "heightPx": 300,
+        "masterX0": 15444,
+        "masterY0": 9100
+      },
+      "canopy": {
+        "atlasX": 632,
+        "atlasY": 112,
+        "widthPx": 596,
+        "heightPx": 456,
+        "masterX0": 15356,
+        "masterY0": 8884
+      },
+      "fadeRectMasterPx": [
+        15361,
+        8892,
+        15944,
+        9335
+      ],
+      "footprintMasterPx": [
+        15590.0,
+        9345.0,
+        15590.0,
+        9345.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_20",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15728,
+        9692
+      ],
+      "base": {
+        "atlasX": 4340,
+        "atlasY": 2992,
+        "widthPx": 376,
+        "heightPx": 320,
+        "masterX0": 15572,
+        "masterY0": 9400
+      },
+      "canopy": {
+        "atlasX": 1516,
+        "atlasY": 3124,
+        "widthPx": 632,
+        "heightPx": 484,
+        "masterX0": 15484,
+        "masterY0": 9172
+      },
+      "fadeRectMasterPx": [
+        15490,
+        9178,
+        16108,
+        9649
+      ],
+      "footprintMasterPx": [
+        15731.0,
+        9659.0,
+        15731.0,
+        9659.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_21",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14988,
+        9632
+      ],
+      "base": {
+        "atlasX": 4684,
+        "atlasY": 3728,
+        "widthPx": 380,
+        "heightPx": 368,
+        "masterX0": 14872,
+        "masterY0": 9276
+      },
+      "canopy": {
+        "atlasX": 2616,
+        "atlasY": 2280,
+        "widthPx": 512,
+        "heightPx": 428,
+        "masterX0": 14812,
+        "masterY0": 9160
+      },
+      "fadeRectMasterPx": [
+        14820,
+        9168,
+        15317,
+        9582
+      ],
+      "footprintMasterPx": [
+        15012.0,
+        9591.0,
+        15012.0,
+        9591.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_22",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15388,
+        8812
+      ],
+      "base": {
+        "atlasX": 4312,
+        "atlasY": 1280,
+        "widthPx": 360,
+        "heightPx": 308,
+        "masterX0": 15248,
+        "masterY0": 8512
+      },
+      "canopy": {
+        "atlasX": 1836,
+        "atlasY": 116,
+        "widthPx": 592,
+        "heightPx": 456,
+        "masterX0": 15168,
+        "masterY0": 8304
+      },
+      "fadeRectMasterPx": [
+        15174,
+        8312,
+        15755,
+        8755
+      ],
+      "footprintMasterPx": [
+        15411.0,
+        8765.0,
+        15411.0,
+        8765.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_23",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15788,
+        8932
+      ],
+      "base": {
+        "atlasX": 4144,
+        "atlasY": 2040,
+        "widthPx": 380,
+        "heightPx": 328,
+        "masterX0": 15652,
+        "masterY0": 8612
+      },
+      "canopy": {
+        "atlasX": 1660,
+        "atlasY": 3612,
+        "widthPx": 632,
+        "heightPx": 484,
+        "masterX0": 15572,
+        "masterY0": 8392
+      },
+      "fadeRectMasterPx": [
+        15578,
+        8399,
+        16195,
+        8870
+      ],
+      "footprintMasterPx": [
+        15802.0,
+        8880.0,
+        15802.0,
+        8880.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_24",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17208,
+        8132
+      ],
+      "base": {
+        "atlasX": 3424,
+        "atlasY": 208,
+        "widthPx": 384,
+        "heightPx": 348,
+        "masterX0": 17088,
+        "masterY0": 7792
+      },
+      "canopy": {
+        "atlasX": 2820,
+        "atlasY": 2756,
+        "widthPx": 512,
+        "heightPx": 428,
+        "masterX0": 17032,
+        "masterY0": 7656
+      },
+      "fadeRectMasterPx": [
+        17039,
+        7665,
+        17537,
+        8079
+      ],
+      "footprintMasterPx": [
+        17222.0,
+        8088.0,
+        17222.0,
+        8088.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_25",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17888,
+        8302
+      ],
+      "base": {
+        "atlasX": 4552,
+        "atlasY": 968,
+        "widthPx": 352,
+        "heightPx": 308,
+        "masterX0": 17760,
+        "masterY0": 8012
+      },
+      "canopy": {
+        "atlasX": 636,
+        "atlasY": 596,
+        "widthPx": 596,
+        "heightPx": 456,
+        "masterX0": 17668,
+        "masterY0": 7804
+      },
+      "fadeRectMasterPx": [
+        17675,
+        7811,
+        18257,
+        8254
+      ],
+      "footprintMasterPx": [
+        17908.0,
+        8264.0,
+        17908.0,
+        8264.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_26",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        18018,
+        8662
+      ],
+      "base": {
+        "atlasX": 4304,
+        "atlasY": 3700,
+        "widthPx": 376,
+        "heightPx": 396,
+        "masterX0": 17892,
+        "masterY0": 8272
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 572,
+        "widthPx": 632,
+        "heightPx": 480,
+        "masterX0": 17800,
+        "masterY0": 8128
+      },
+      "fadeRectMasterPx": [
+        17806,
+        8133,
+        18426,
+        8601
+      ],
+      "footprintMasterPx": [
+        18043.0,
+        8611.0,
+        18043.0,
+        8611.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_27",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17378,
+        8822
+      ],
+      "base": {
+        "atlasX": 4304,
+        "atlasY": 3316,
+        "widthPx": 380,
+        "heightPx": 380,
+        "masterX0": 17268,
+        "masterY0": 8448
+      },
+      "canopy": {
+        "atlasX": 3132,
+        "atlasY": 2328,
+        "widthPx": 512,
+        "heightPx": 424,
+        "masterX0": 17200,
+        "masterY0": 8348
+      },
+      "fadeRectMasterPx": [
+        17208,
+        8353,
+        17706,
+        8768
+      ],
+      "footprintMasterPx": [
+        17395.0,
+        8777.0,
+        17395.0,
+        8777.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_28",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17918,
+        7612
+      ],
+      "base": {
+        "atlasX": 4676,
+        "atlasY": 1420,
+        "widthPx": 356,
+        "heightPx": 304,
+        "masterX0": 17780,
+        "masterY0": 7328
+      },
+      "canopy": {
+        "atlasX": 1404,
+        "atlasY": 1664,
+        "widthPx": 600,
+        "heightPx": 452,
+        "masterX0": 17688,
+        "masterY0": 7120
+      },
+      "fadeRectMasterPx": [
+        17697,
+        7125,
+        18282,
+        7568
+      ],
+      "footprintMasterPx": [
+        17924.0,
+        7578.0,
+        17924.0,
+        7578.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region004_pine_upright_east",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17578,
+        8502
+      ],
+      "base": {
+        "atlasX": 740,
+        "atlasY": 2008,
+        "widthPx": 636,
+        "heightPx": 524,
+        "masterX0": 17168,
+        "masterY0": 7992
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 3052,
+        "widthPx": 864,
+        "heightPx": 524,
+        "masterX0": 17060,
+        "masterY0": 7920
+      },
+      "fadeRectMasterPx": [
+        17067,
+        7926,
+        17917,
+        8439
+      ],
+      "footprintMasterPx": [
+        17592.0,
+        8451.0,
+        17592.0,
+        8451.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_broadleaf_center_center",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15328,
+        9622
+      ],
+      "base": {
+        "atlasX": 3856,
+        "atlasY": 3332,
+        "widthPx": 444,
+        "heightPx": 376,
+        "masterX0": 15160,
+        "masterY0": 9268
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1972,
+        "widthPx": 736,
+        "heightPx": 560,
+        "masterX0": 15056,
+        "masterY0": 9008
+      },
+      "fadeRectMasterPx": [
+        15061,
+        9015,
+        15788,
+        9564
+      ],
+      "footprintMasterPx": [
+        15339.0,
+        9576.0,
+        15339.0,
+        9576.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_pine_arch_southeast",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17788,
+        10332
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 2536,
+        "widthPx": 812,
+        "heightPx": 512,
+        "masterX0": 17332,
+        "masterY0": 9844
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 3580,
+        "widthPx": 1020,
+        "heightPx": 516,
+        "masterX0": 17228,
+        "masterY0": 9772
+      },
+      "fadeRectMasterPx": [
+        17234,
+        9780,
+        18240,
+        10283
+      ],
+      "footprintMasterPx": [
+        17778.0,
+        10297.0,
+        17778.0,
+        10297.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region004_crag_moss_west",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12698,
+        9932
+      ],
+      "base": {
+        "atlasX": 664,
+        "atlasY": 1492,
+        "widthPx": 736,
+        "heightPx": 476,
+        "masterX0": 12332,
+        "masterY0": 9464
+      },
+      "footprintMasterPx": [
+        12503.0,
+        9879.0,
+        12901.0,
+        9874.0,
+        89.60000000000001
+      ]
+    },
+    {
+      "id": "region004_crag_long_east",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17698,
+        9192
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 1056,
+        "widthPx": 1020,
+        "heightPx": 356,
+        "masterX0": 17412,
+        "masterY0": 8844
+      },
+      "footprintMasterPx": [
+        17420.0,
+        9152.0,
+        18017.0,
+        9134.0,
+        89.60000000000001
+      ]
+    },
+    {
+      "id": "region004_fern_floor_1",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12438,
+        7562
+      ],
+      "base": {
+        "atlasX": 3928,
+        "atlasY": 0,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 12372,
+        "masterY0": 7448
+      },
+      "footprintMasterPx": [
+        12445.0,
+        7553.0,
+        12445.0,
+        7553.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_2",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12838,
+        7562
+      ],
+      "base": {
+        "atlasX": 1024,
+        "atlasY": 1356,
+        "widthPx": 172,
+        "heightPx": 132,
+        "masterX0": 12760,
+        "masterY0": 7436
+      },
+      "footprintMasterPx": [
+        12841.0,
+        7549.0,
+        12841.0,
+        7549.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_3",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13338,
+        7462
+      ],
+      "base": {
+        "atlasX": 4720,
+        "atlasY": 2992,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 13280,
+        "masterY0": 7364
+      },
+      "footprintMasterPx": [
+        13344.0,
+        7453.0,
+        13344.0,
+        7453.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_4",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13538,
+        7612
+      ],
+      "base": {
+        "atlasX": 5352,
+        "atlasY": 120,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 13468,
+        "masterY0": 7500
+      },
+      "footprintMasterPx": [
+        13541.0,
+        7604.0,
+        13541.0,
+        7604.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_5",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14288,
+        7612
+      ],
+      "base": {
+        "atlasX": 2108,
+        "atlasY": 1068,
+        "widthPx": 168,
+        "heightPx": 136,
+        "masterX0": 14216,
+        "masterY0": 7488
+      },
+      "footprintMasterPx": [
+        14293.0,
+        7603.0,
+        14293.0,
+        7603.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_6",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14888,
+        7462
+      ],
+      "base": {
+        "atlasX": 5348,
+        "atlasY": 496,
+        "widthPx": 140,
+        "heightPx": 108,
+        "masterX0": 14820,
+        "masterY0": 7364
+      },
+      "footprintMasterPx": [
+        14887.0,
+        7452.0,
+        14887.0,
+        7452.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_7",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15488,
+        7712
+      ],
+      "base": {
+        "atlasX": 5408,
+        "atlasY": 1916,
+        "widthPx": 152,
+        "heightPx": 120,
+        "masterX0": 15428,
+        "masterY0": 7600
+      },
+      "footprintMasterPx": [
+        15504.0,
+        7701.0,
+        15504.0,
+        7701.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_8",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15638,
+        7962
+      ],
+      "base": {
+        "atlasX": 4856,
+        "atlasY": 1280,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 15576,
+        "masterY0": 7836
+      },
+      "footprintMasterPx": [
+        15657.0,
+        7950.0,
+        15657.0,
+        7950.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_9",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16388,
+        8012
+      ],
+      "base": {
+        "atlasX": 5236,
+        "atlasY": 1072,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 16320,
+        "masterY0": 7912
+      },
+      "footprintMasterPx": [
+        16389.0,
+        8005.0,
+        16389.0,
+        8005.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_10",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16788,
+        7412
+      ],
+      "base": {
+        "atlasX": 5460,
+        "atlasY": 2376,
+        "widthPx": 152,
+        "heightPx": 120,
+        "masterX0": 16724,
+        "masterY0": 7300
+      },
+      "footprintMasterPx": [
+        16801.0,
+        7403.0,
+        16801.0,
+        7403.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_11",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17988,
+        7512
+      ],
+      "base": {
+        "atlasX": 1232,
+        "atlasY": 0,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 17924,
+        "masterY0": 7384
+      },
+      "footprintMasterPx": [
+        18006.0,
+        7500.0,
+        18006.0,
+        7500.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_12",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18288,
+        7612
+      ],
+      "base": {
+        "atlasX": 5456,
+        "atlasY": 612,
+        "widthPx": 140,
+        "heightPx": 108,
+        "masterX0": 18232,
+        "masterY0": 7512
+      },
+      "footprintMasterPx": [
+        18297.0,
+        7601.0,
+        18297.0,
+        7601.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_13",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12408,
+        8512
+      ],
+      "base": {
+        "atlasX": 5196,
+        "atlasY": 1652,
+        "widthPx": 152,
+        "heightPx": 124,
+        "masterX0": 12352,
+        "masterY0": 8396
+      },
+      "footprintMasterPx": [
+        12428.0,
+        8502.0,
+        12428.0,
+        8502.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_14",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12688,
+        8812
+      ],
+      "base": {
+        "atlasX": 1404,
+        "atlasY": 1524,
+        "widthPx": 168,
+        "heightPx": 136,
+        "masterX0": 12584,
+        "masterY0": 8688
+      },
+      "footprintMasterPx": [
+        12666.0,
+        8801.0,
+        12666.0,
+        8801.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_15",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12988,
+        9112
+      ],
+      "base": {
+        "atlasX": 5460,
+        "atlasY": 728,
+        "widthPx": 140,
+        "heightPx": 108,
+        "masterX0": 12916,
+        "masterY0": 9012
+      },
+      "footprintMasterPx": [
+        12987.0,
+        9102.0,
+        12987.0,
+        9102.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_16",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13538,
+        8962
+      ],
+      "base": {
+        "atlasX": 5152,
+        "atlasY": 632,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 13472,
+        "masterY0": 8848
+      },
+      "footprintMasterPx": [
+        13549.0,
+        8950.0,
+        13549.0,
+        8950.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_17",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13788,
+        8712
+      ],
+      "base": {
+        "atlasX": 1024,
+        "atlasY": 1220,
+        "widthPx": 172,
+        "heightPx": 132,
+        "masterX0": 13724,
+        "masterY0": 8588
+      },
+      "footprintMasterPx": [
+        13804.0,
+        8700.0,
+        13804.0,
+        8700.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_18",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14088,
+        8462
+      ],
+      "base": {
+        "atlasX": 4544,
+        "atlasY": 2580,
+        "widthPx": 140,
+        "heightPx": 104,
+        "masterX0": 14028,
+        "masterY0": 8364
+      },
+      "footprintMasterPx": [
+        14097.0,
+        8452.0,
+        14097.0,
+        8452.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_19",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14538,
+        8612
+      ],
+      "base": {
+        "atlasX": 5152,
+        "atlasY": 504,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 14452,
+        "masterY0": 8500
+      },
+      "footprintMasterPx": [
+        14534.0,
+        8603.0,
+        14534.0,
+        8603.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_20",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14888,
+        8812
+      ],
+      "base": {
+        "atlasX": 1024,
+        "atlasY": 1084,
+        "widthPx": 168,
+        "heightPx": 132,
+        "masterX0": 14816,
+        "masterY0": 8688
+      },
+      "footprintMasterPx": [
+        14894.0,
+        8801.0,
+        14894.0,
+        8801.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_21",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15188,
+        9112
+      ],
+      "base": {
+        "atlasX": 5348,
+        "atlasY": 384,
+        "widthPx": 140,
+        "heightPx": 108,
+        "masterX0": 15128,
+        "masterY0": 9012
+      },
+      "footprintMasterPx": [
+        15196.0,
+        9103.0,
+        15196.0,
+        9103.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_22",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15788,
+        9312
+      ],
+      "base": {
+        "atlasX": 5460,
+        "atlasY": 2252,
+        "widthPx": 152,
+        "heightPx": 120,
+        "masterX0": 15728,
+        "masterY0": 9200
+      },
+      "footprintMasterPx": [
+        15798.0,
+        9303.0,
+        15798.0,
+        9303.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_23",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16188,
+        9412
+      ],
+      "base": {
+        "atlasX": 1576,
+        "atlasY": 1524,
+        "widthPx": 168,
+        "heightPx": 136,
+        "masterX0": 16108,
+        "masterY0": 9284
+      },
+      "footprintMasterPx": [
+        16185.0,
+        9400.0,
+        16185.0,
+        9400.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_24",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16388,
+        9212
+      ],
+      "base": {
+        "atlasX": 5316,
+        "atlasY": 608,
+        "widthPx": 136,
+        "heightPx": 112,
+        "masterX0": 16324,
+        "masterY0": 9108
+      },
+      "footprintMasterPx": [
+        16394.0,
+        9202.0,
+        16394.0,
+        9202.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_25",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16688,
+        8812
+      ],
+      "base": {
+        "atlasX": 5252,
+        "atlasY": 1788,
+        "widthPx": 156,
+        "heightPx": 120,
+        "masterX0": 16616,
+        "masterY0": 8700
+      },
+      "footprintMasterPx": [
+        16695.0,
+        8803.0,
+        16695.0,
+        8803.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_26",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17138,
+        8512
+      ],
+      "base": {
+        "atlasX": 1408,
+        "atlasY": 0,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 17052,
+        "masterY0": 8384
+      },
+      "footprintMasterPx": [
+        17140.0,
+        8500.0,
+        17140.0,
+        8500.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_27",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17688,
+        8712
+      ],
+      "base": {
+        "atlasX": 5444,
+        "atlasY": 956,
+        "widthPx": 136,
+        "heightPx": 112,
+        "masterX0": 17620,
+        "masterY0": 8608
+      },
+      "footprintMasterPx": [
+        17688.0,
+        8702.0,
+        17688.0,
+        8702.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_28",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17988,
+        9112
+      ],
+      "base": {
+        "atlasX": 5036,
+        "atlasY": 1636,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 17912,
+        "masterY0": 8996
+      },
+      "footprintMasterPx": [
+        17990.0,
+        9101.0,
+        17990.0,
+        9101.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_29",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18288,
+        9362
+      ],
+      "base": {
+        "atlasX": 1584,
+        "atlasY": 0,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 18200,
+        "masterY0": 9236
+      },
+      "footprintMasterPx": [
+        18291.0,
+        9351.0,
+        18291.0,
+        9351.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_30",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18388,
+        9612
+      ],
+      "base": {
+        "atlasX": 5408,
+        "atlasY": 3476,
+        "widthPx": 84,
+        "heightPx": 84,
+        "masterX0": 18348,
+        "masterY0": 9536
+      },
+      "footprintMasterPx": [
+        18391.0,
+        9605.0,
+        18391.0,
+        9605.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_31",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17288,
+        9912
+      ],
+      "base": {
+        "atlasX": 5252,
+        "atlasY": 1912,
+        "widthPx": 152,
+        "heightPx": 124,
+        "masterX0": 17208,
+        "masterY0": 9796
+      },
+      "footprintMasterPx": [
+        17286.0,
+        9902.0,
+        17286.0,
+        9902.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_32",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16988,
+        9812
+      ],
+      "base": {
+        "atlasX": 3544,
+        "atlasY": 972,
+        "widthPx": 168,
+        "heightPx": 136,
+        "masterX0": 16904,
+        "masterY0": 9684
+      },
+      "footprintMasterPx": [
+        16989.0,
+        9800.0,
+        16989.0,
+        9800.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_33",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16488,
+        10062
+      ],
+      "base": {
+        "atlasX": 4688,
+        "atlasY": 2580,
+        "widthPx": 140,
+        "heightPx": 104,
+        "masterX0": 16416,
+        "masterY0": 9964
+      },
+      "footprintMasterPx": [
+        16488.0,
+        10052.0,
+        16488.0,
+        10052.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_34",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15938,
+        9812
+      ],
+      "base": {
+        "atlasX": 4044,
+        "atlasY": 3712,
+        "widthPx": 160,
+        "heightPx": 120,
+        "masterX0": 15856,
+        "masterY0": 9700
+      },
+      "footprintMasterPx": [
+        15939.0,
+        9803.0,
+        15939.0,
+        9803.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_35",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15438,
+        9862
+      ],
+      "base": {
+        "atlasX": 4348,
+        "atlasY": 1592,
+        "widthPx": 176,
+        "heightPx": 132,
+        "masterX0": 15356,
+        "masterY0": 9736
+      },
+      "footprintMasterPx": [
+        15438.0,
+        9849.0,
+        15438.0,
+        9849.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_36",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14988,
+        9962
+      ],
+      "base": {
+        "atlasX": 5492,
+        "atlasY": 500,
+        "widthPx": 140,
+        "heightPx": 108,
+        "masterX0": 14916,
+        "masterY0": 9860
+      },
+      "footprintMasterPx": [
+        14988.0,
+        9951.0,
+        14988.0,
+        9951.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_37",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14588,
+        9712
+      ],
+      "base": {
+        "atlasX": 5404,
+        "atlasY": 2040,
+        "widthPx": 152,
+        "heightPx": 124,
+        "masterX0": 14512,
+        "masterY0": 9596
+      },
+      "footprintMasterPx": [
+        14586.0,
+        9701.0,
+        14586.0,
+        9701.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_38",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14238,
+        10112
+      ],
+      "base": {
+        "atlasX": 4676,
+        "atlasY": 1280,
+        "widthPx": 176,
+        "heightPx": 136,
+        "masterX0": 14144,
+        "masterY0": 9984
+      },
+      "footprintMasterPx": [
+        14235.0,
+        10099.0,
+        14235.0,
+        10099.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_39",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13688,
+        10112
+      ],
+      "base": {
+        "atlasX": 5824,
+        "atlasY": 3984,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 13616,
+        "masterY0": 10012
+      },
+      "footprintMasterPx": [
+        13688.0,
+        10106.0,
+        13688.0,
+        10106.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_40",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13388,
+        9812
+      ],
+      "base": {
+        "atlasX": 5036,
+        "atlasY": 1508,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 13300,
+        "masterY0": 9696
+      },
+      "footprintMasterPx": [
+        13382.0,
+        9802.0,
+        13382.0,
+        9802.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_41",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13088,
+        9612
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2132,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 13000,
+        "masterY0": 9484
+      },
+      "footprintMasterPx": [
+        13089.0,
+        9600.0,
+        13089.0,
+        9600.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_42",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12766,
+        10068
+      ],
+      "base": {
+        "atlasX": 3036,
+        "atlasY": 820,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 12688,
+        "masterY0": 9968
+      },
+      "footprintMasterPx": [
+        12766.0,
+        10060.0,
+        12766.0,
+        10060.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_43",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12468,
+        9662
+      ],
+      "base": {
+        "atlasX": 5092,
+        "atlasY": 1908,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 12388,
+        "masterY0": 9548
+      },
+      "footprintMasterPx": [
+        12471.0,
+        9654.0,
+        12471.0,
+        9654.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_44",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18288,
+        10162
+      ],
+      "base": {
+        "atlasX": 3848,
+        "atlasY": 2764,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 18196,
+        "masterY0": 10036
+      },
+      "footprintMasterPx": [
+        18287.0,
+        10150.0,
+        18287.0,
+        10150.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_45",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18188,
+        9912
+      ],
+      "base": {
+        "atlasX": 5300,
+        "atlasY": 956,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 18108,
+        "masterY0": 9808
+      },
+      "footprintMasterPx": [
+        18187.0,
+        9902.0,
+        18187.0,
+        9902.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_46",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14388,
+        8012
+      ],
+      "base": {
+        "atlasX": 5244,
+        "atlasY": 2040,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 14304,
+        "masterY0": 7900
+      },
+      "footprintMasterPx": [
+        14388.0,
+        8006.0,
+        14388.0,
+        8006.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_47",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15688,
+        7562
+      ],
+      "base": {
+        "atlasX": 4312,
+        "atlasY": 1140,
+        "widthPx": 172,
+        "heightPx": 136,
+        "masterX0": 15592,
+        "masterY0": 7436
+      },
+      "footprintMasterPx": [
+        15685.0,
+        7551.0,
+        15685.0,
+        7551.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_floor_48",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16088,
+        7412
+      ],
+      "base": {
+        "atlasX": 5444,
+        "atlasY": 840,
+        "widthPx": 136,
+        "heightPx": 112,
+        "masterX0": 16016,
+        "masterY0": 7312
+      },
+      "footprintMasterPx": [
+        16089.0,
+        7405.0,
+        16089.0,
+        7405.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_1",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12365,
+        7599
+      ],
+      "base": {
+        "atlasX": 5352,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 116,
+        "masterX0": 12288,
+        "masterY0": 7492
+      },
+      "footprintMasterPx": [
+        12365.0,
+        7590.0,
+        12365.0,
+        7590.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_2",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12524,
+        7543
+      ],
+      "base": {
+        "atlasX": 4188,
+        "atlasY": 0,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 12432,
+        "masterY0": 7424
+      },
+      "footprintMasterPx": [
+        12521.0,
+        7533.0,
+        12521.0,
+        7533.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_3",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12765,
+        7599
+      ],
+      "base": {
+        "atlasX": 5488,
+        "atlasY": 1708,
+        "widthPx": 128,
+        "heightPx": 100,
+        "masterX0": 12704,
+        "masterY0": 7508
+      },
+      "footprintMasterPx": [
+        12769.0,
+        7590.0,
+        12769.0,
+        7590.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_4",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12924,
+        7543
+      ],
+      "base": {
+        "atlasX": 5504,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 116,
+        "masterX0": 12848,
+        "masterY0": 7436
+      },
+      "footprintMasterPx": [
+        12928.0,
+        7534.0,
+        12928.0,
+        7534.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_5",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13265,
+        7499
+      ],
+      "base": {
+        "atlasX": 3976,
+        "atlasY": 1464,
+        "widthPx": 164,
+        "heightPx": 124,
+        "masterX0": 13184,
+        "masterY0": 7384
+      },
+      "footprintMasterPx": [
+        13266.0,
+        7490.0,
+        13266.0,
+        7490.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_6",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13424,
+        7443
+      ],
+      "base": {
+        "atlasX": 5548,
+        "atlasY": 1812,
+        "widthPx": 128,
+        "heightPx": 100,
+        "masterX0": 13356,
+        "masterY0": 7352
+      },
+      "footprintMasterPx": [
+        13424.0,
+        7434.0,
+        13424.0,
+        7434.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_7",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13465,
+        7649
+      ],
+      "base": {
+        "atlasX": 5444,
+        "atlasY": 3776,
+        "widthPx": 148,
+        "heightPx": 108,
+        "masterX0": 13404,
+        "masterY0": 7548
+      },
+      "footprintMasterPx": [
+        13467.0,
+        7640.0,
+        13467.0,
+        7640.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_8",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13624,
+        7593
+      ],
+      "base": {
+        "atlasX": 4356,
+        "atlasY": 0,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 13568,
+        "masterY0": 7476
+      },
+      "footprintMasterPx": [
+        13645.0,
+        7583.0,
+        13645.0,
+        7583.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_9",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14215,
+        7649
+      ],
+      "base": {
+        "atlasX": 5492,
+        "atlasY": 392,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 14144,
+        "masterY0": 7560
+      },
+      "footprintMasterPx": [
+        14203.0,
+        7645.0,
+        14203.0,
+        7645.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_10",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14374,
+        7593
+      ],
+      "base": {
+        "atlasX": 5616,
+        "atlasY": 2288,
+        "widthPx": 144,
+        "heightPx": 112,
+        "masterX0": 14316,
+        "masterY0": 7492
+      },
+      "footprintMasterPx": [
+        14386.0,
+        7584.0,
+        14386.0,
+        7584.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_11",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14815,
+        7499
+      ],
+      "base": {
+        "atlasX": 4524,
+        "atlasY": 0,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 14740,
+        "masterY0": 7380
+      },
+      "footprintMasterPx": [
+        14826.0,
+        7489.0,
+        14826.0,
+        7489.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_12",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14974,
+        7443
+      ],
+      "base": {
+        "atlasX": 5564,
+        "atlasY": 2028,
+        "widthPx": 128,
+        "heightPx": 100,
+        "masterX0": 14916,
+        "masterY0": 7356
+      },
+      "footprintMasterPx": [
+        14978.0,
+        7441.0,
+        14978.0,
+        7441.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_13",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15415,
+        7749
+      ],
+      "base": {
+        "atlasX": 4884,
+        "atlasY": 2272,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 15332,
+        "masterY0": 7644
+      },
+      "footprintMasterPx": [
+        15405.0,
+        7739.0,
+        15405.0,
+        7739.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_14",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15574,
+        7693
+      ],
+      "base": {
+        "atlasX": 4852,
+        "atlasY": 220,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 15504,
+        "masterY0": 7576
+      },
+      "footprintMasterPx": [
+        15586.0,
+        7683.0,
+        15586.0,
+        7683.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_15",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15565,
+        7999
+      ],
+      "base": {
+        "atlasX": 4144,
+        "atlasY": 1940,
+        "widthPx": 132,
+        "heightPx": 96,
+        "masterX0": 15512,
+        "masterY0": 7912
+      },
+      "footprintMasterPx": [
+        15574.0,
+        7991.0,
+        15574.0,
+        7991.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_16",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15724,
+        7943
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 1608,
+        "widthPx": 144,
+        "heightPx": 116,
+        "masterX0": 15660,
+        "masterY0": 7844
+      },
+      "footprintMasterPx": [
+        15731.0,
+        7941.0,
+        15731.0,
+        7941.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_17",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16315,
+        8049
+      ],
+      "base": {
+        "atlasX": 5076,
+        "atlasY": 2036,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 16236,
+        "masterY0": 7936
+      },
+      "footprintMasterPx": [
+        16321.0,
+        8043.0,
+        16321.0,
+        8043.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_18",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16474,
+        7993
+      ],
+      "base": {
+        "atlasX": 5564,
+        "atlasY": 1924,
+        "widthPx": 128,
+        "heightPx": 100,
+        "masterX0": 16396,
+        "masterY0": 7900
+      },
+      "footprintMasterPx": [
+        16462.0,
+        7984.0,
+        16462.0,
+        7984.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_19",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16715,
+        7449
+      ],
+      "base": {
+        "atlasX": 1760,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 16644,
+        "masterY0": 7344
+      },
+      "footprintMasterPx": [
+        16718.0,
+        7439.0,
+        16718.0,
+        7439.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_20",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16874,
+        7393
+      ],
+      "base": {
+        "atlasX": 4860,
+        "atlasY": 88,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 16804,
+        "masterY0": 7272
+      },
+      "footprintMasterPx": [
+        16887.0,
+        7382.0,
+        16887.0,
+        7382.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_21",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17915,
+        7549
+      ],
+      "base": {
+        "atlasX": 5788,
+        "atlasY": 80,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 17864,
+        "masterY0": 7456
+      },
+      "footprintMasterPx": [
+        17927.0,
+        7541.0,
+        17927.0,
+        7541.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_22",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18074,
+        7493
+      ],
+      "base": {
+        "atlasX": 3184,
+        "atlasY": 820,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 18000,
+        "masterY0": 7392
+      },
+      "footprintMasterPx": [
+        18075.0,
+        7485.0,
+        18075.0,
+        7485.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_23",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18215,
+        7649
+      ],
+      "base": {
+        "atlasX": 4692,
+        "atlasY": 76,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 18136,
+        "masterY0": 7528
+      },
+      "footprintMasterPx": [
+        18218.0,
+        7637.0,
+        18218.0,
+        7637.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_24",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18368,
+        7593
+      ],
+      "base": {
+        "atlasX": 5824,
+        "atlasY": 3888,
+        "widthPx": 116,
+        "heightPx": 92,
+        "masterX0": 18316,
+        "masterY0": 7508
+      },
+      "footprintMasterPx": [
+        18371.0,
+        7585.0,
+        18371.0,
+        7585.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_25",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12348,
+        8549
+      ],
+      "base": {
+        "atlasX": 1912,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 12268,
+        "masterY0": 8448
+      },
+      "footprintMasterPx": [
+        12344.0,
+        8541.0,
+        12344.0,
+        8541.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_26",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12494,
+        8493
+      ],
+      "base": {
+        "atlasX": 5016,
+        "atlasY": 220,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 12424,
+        "masterY0": 8372
+      },
+      "footprintMasterPx": [
+        12504.0,
+        8481.0,
+        12504.0,
+        8481.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_27",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12615,
+        8849
+      ],
+      "base": {
+        "atlasX": 5508,
+        "atlasY": 284,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 12556,
+        "masterY0": 8752
+      },
+      "footprintMasterPx": [
+        12617.0,
+        8839.0,
+        12617.0,
+        8839.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_28",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12774,
+        8793
+      ],
+      "base": {
+        "atlasX": 5380,
+        "atlasY": 1072,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 12704,
+        "masterY0": 8692
+      },
+      "footprintMasterPx": [
+        12766.0,
+        8785.0,
+        12766.0,
+        8785.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_29",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12915,
+        9149
+      ],
+      "base": {
+        "atlasX": 5020,
+        "atlasY": 352,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 12840,
+        "masterY0": 9028
+      },
+      "footprintMasterPx": [
+        12926.0,
+        9137.0,
+        12926.0,
+        9137.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_30",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13074,
+        9093
+      ],
+      "base": {
+        "atlasX": 5764,
+        "atlasY": 400,
+        "widthPx": 128,
+        "heightPx": 104,
+        "masterX0": 13016,
+        "masterY0": 9000
+      },
+      "footprintMasterPx": [
+        13082.0,
+        9084.0,
+        13082.0,
+        9084.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_31",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13465,
+        8999
+      ],
+      "base": {
+        "atlasX": 2064,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 13396,
+        "masterY0": 8892
+      },
+      "footprintMasterPx": [
+        13467.0,
+        8988.0,
+        13467.0,
+        8988.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_32",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13624,
+        8943
+      ],
+      "base": {
+        "atlasX": 5024,
+        "atlasY": 88,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 13552,
+        "masterY0": 8824
+      },
+      "footprintMasterPx": [
+        13632.0,
+        8929.0,
+        13632.0,
+        8929.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_33",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13715,
+        8749
+      ],
+      "base": {
+        "atlasX": 5628,
+        "atlasY": 392,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 13652,
+        "masterY0": 8652
+      },
+      "footprintMasterPx": [
+        13718.0,
+        8740.0,
+        13718.0,
+        8740.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_34",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13874,
+        8693
+      ],
+      "base": {
+        "atlasX": 632,
+        "atlasY": 0,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 13804,
+        "masterY0": 8592
+      },
+      "footprintMasterPx": [
+        13879.0,
+        8684.0,
+        13879.0,
+        8684.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_35",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14015,
+        8499
+      ],
+      "base": {
+        "atlasX": 5180,
+        "atlasY": 220,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 13940,
+        "masterY0": 8380
+      },
+      "footprintMasterPx": [
+        14011.0,
+        8485.0,
+        14011.0,
+        8485.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_36",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14174,
+        8443
+      ],
+      "base": {
+        "atlasX": 5480,
+        "atlasY": 1476,
+        "widthPx": 128,
+        "heightPx": 100,
+        "masterX0": 14120,
+        "masterY0": 8352
+      },
+      "footprintMasterPx": [
+        14176.0,
+        8434.0,
+        14176.0,
+        8434.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_37",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14465,
+        8649
+      ],
+      "base": {
+        "atlasX": 5596,
+        "atlasY": 3776,
+        "widthPx": 148,
+        "heightPx": 108,
+        "masterX0": 14396,
+        "masterY0": 8548
+      },
+      "footprintMasterPx": [
+        14470.0,
+        8638.0,
+        14470.0,
+        8638.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_38",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14624,
+        8593
+      ],
+      "base": {
+        "atlasX": 4152,
+        "atlasY": 2448,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 14552,
+        "masterY0": 8472
+      },
+      "footprintMasterPx": [
+        14623.0,
+        8580.0,
+        14623.0,
+        8580.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_39",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14815,
+        8849
+      ],
+      "base": {
+        "atlasX": 5344,
+        "atlasY": 1548,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 14748,
+        "masterY0": 8756
+      },
+      "footprintMasterPx": [
+        14814.0,
+        8841.0,
+        14814.0,
+        8841.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_40",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14974,
+        8793
+      ],
+      "base": {
+        "atlasX": 5196,
+        "atlasY": 1536,
+        "widthPx": 144,
+        "heightPx": 112,
+        "masterX0": 14920,
+        "masterY0": 8688
+      },
+      "footprintMasterPx": [
+        14978.0,
+        8782.0,
+        14978.0,
+        8782.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_41",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15115,
+        9149
+      ],
+      "base": {
+        "atlasX": 4144,
+        "atlasY": 1464,
+        "widthPx": 164,
+        "heightPx": 124,
+        "masterX0": 15032,
+        "masterY0": 9032
+      },
+      "footprintMasterPx": [
+        15127.0,
+        9138.0,
+        15127.0,
+        9138.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_42",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15274,
+        9093
+      ],
+      "base": {
+        "atlasX": 5648,
+        "atlasY": 176,
+        "widthPx": 128,
+        "heightPx": 104,
+        "masterX0": 15220,
+        "masterY0": 8996
+      },
+      "footprintMasterPx": [
+        15281.0,
+        9083.0,
+        15281.0,
+        9083.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_43",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15715,
+        9349
+      ],
+      "base": {
+        "atlasX": 5748,
+        "atlasY": 3776,
+        "widthPx": 148,
+        "heightPx": 108,
+        "masterX0": 15648,
+        "masterY0": 9248
+      },
+      "footprintMasterPx": [
+        15716.0,
+        9340.0,
+        15716.0,
+        9340.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_44",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15874,
+        9293
+      ],
+      "base": {
+        "atlasX": 5140,
+        "atlasY": 892,
+        "widthPx": 156,
+        "heightPx": 128,
+        "masterX0": 15796,
+        "masterY0": 9172
+      },
+      "footprintMasterPx": [
+        15873.0,
+        9282.0,
+        15873.0,
+        9282.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_45",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16115,
+        9449
+      ],
+      "base": {
+        "atlasX": 5352,
+        "atlasY": 1684,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 16056,
+        "masterY0": 9356
+      },
+      "footprintMasterPx": [
+        16122.0,
+        9440.0,
+        16122.0,
+        9440.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_46",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16274,
+        9393
+      ],
+      "base": {
+        "atlasX": 5300,
+        "atlasY": 840,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 16204,
+        "masterY0": 9288
+      },
+      "footprintMasterPx": [
+        16278.0,
+        9381.0,
+        16278.0,
+        9381.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_47",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16315,
+        9249
+      ],
+      "base": {
+        "atlasX": 5184,
+        "atlasY": 376,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 16244,
+        "masterY0": 9132
+      },
+      "footprintMasterPx": [
+        16318.0,
+        9238.0,
+        16318.0,
+        9238.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_48",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16474,
+        9193
+      ],
+      "base": {
+        "atlasX": 4024,
+        "atlasY": 2796,
+        "widthPx": 124,
+        "heightPx": 104,
+        "masterX0": 16424,
+        "masterY0": 9096
+      },
+      "footprintMasterPx": [
+        16484.0,
+        9184.0,
+        16484.0,
+        9184.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_49",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16615,
+        8849
+      ],
+      "base": {
+        "atlasX": 780,
+        "atlasY": 0,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 16528,
+        "masterY0": 8752
+      },
+      "footprintMasterPx": [
+        16612.0,
+        8844.0,
+        16612.0,
+        8844.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_50",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16774,
+        8793
+      ],
+      "base": {
+        "atlasX": 5188,
+        "atlasY": 88,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 16700,
+        "masterY0": 8672
+      },
+      "footprintMasterPx": [
+        16785.0,
+        8781.0,
+        16785.0,
+        8781.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_51",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17065,
+        8549
+      ],
+      "base": {
+        "atlasX": 5636,
+        "atlasY": 508,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 17000,
+        "masterY0": 8452
+      },
+      "footprintMasterPx": [
+        17070.0,
+        8539.0,
+        17070.0,
+        8539.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_52",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17224,
+        8493
+      ],
+      "base": {
+        "atlasX": 5196,
+        "atlasY": 1420,
+        "widthPx": 144,
+        "heightPx": 112,
+        "masterX0": 17156,
+        "masterY0": 8388
+      },
+      "footprintMasterPx": [
+        17230.0,
+        8482.0,
+        17230.0,
+        8482.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_53",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17615,
+        8749
+      ],
+      "base": {
+        "atlasX": 4320,
+        "atlasY": 2448,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 17532,
+        "masterY0": 8628
+      },
+      "footprintMasterPx": [
+        17616.0,
+        8735.0,
+        17616.0,
+        8735.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_54",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17774,
+        8693
+      ],
+      "base": {
+        "atlasX": 5480,
+        "atlasY": 1372,
+        "widthPx": 124,
+        "heightPx": 100,
+        "masterX0": 17720,
+        "masterY0": 8600
+      },
+      "footprintMasterPx": [
+        17778.0,
+        8685.0,
+        17778.0,
+        8685.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_55",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17915,
+        9149
+      ],
+      "base": {
+        "atlasX": 928,
+        "atlasY": 0,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 17856,
+        "masterY0": 9048
+      },
+      "footprintMasterPx": [
+        17924.0,
+        9137.0,
+        17924.0,
+        9137.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_56",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18074,
+        9093
+      ],
+      "base": {
+        "atlasX": 5344,
+        "atlasY": 248,
+        "widthPx": 160,
+        "heightPx": 124,
+        "masterX0": 18016,
+        "masterY0": 8976
+      },
+      "footprintMasterPx": [
+        18088.0,
+        9080.0,
+        18088.0,
+        9080.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_57",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18215,
+        9399
+      ],
+      "base": {
+        "atlasX": 5412,
+        "atlasY": 1812,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 18164,
+        "masterY0": 9308
+      },
+      "footprintMasterPx": [
+        18224.0,
+        9389.0,
+        18224.0,
+        9389.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_58",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18368,
+        9343
+      ],
+      "base": {
+        "atlasX": 5600,
+        "atlasY": 616,
+        "widthPx": 132,
+        "heightPx": 108,
+        "masterX0": 18300,
+        "masterY0": 9244
+      },
+      "footprintMasterPx": [
+        18367.0,
+        9333.0,
+        18367.0,
+        9333.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_59",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18315,
+        9649
+      ],
+      "base": {
+        "atlasX": 4908,
+        "atlasY": 1148,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 18236,
+        "masterY0": 9536
+      },
+      "footprintMasterPx": [
+        18314.0,
+        9645.0,
+        18314.0,
+        9645.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_60",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18368,
+        9593
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2040,
+        "widthPx": 112,
+        "heightPx": 88,
+        "masterX0": 18320,
+        "masterY0": 9512
+      },
+      "footprintMasterPx": [
+        18370.0,
+        9584.0,
+        18370.0,
+        9584.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_61",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17215,
+        9949
+      ],
+      "base": {
+        "atlasX": 2216,
+        "atlasY": 0,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 17156,
+        "masterY0": 9844
+      },
+      "footprintMasterPx": [
+        17231.0,
+        9939.0,
+        17231.0,
+        9939.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_62",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17374,
+        9893
+      ],
+      "base": {
+        "atlasX": 5140,
+        "atlasY": 760,
+        "widthPx": 156,
+        "heightPx": 128,
+        "masterX0": 17320,
+        "masterY0": 9772
+      },
+      "footprintMasterPx": [
+        17392.0,
+        9881.0,
+        17392.0,
+        9881.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_63",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16915,
+        9849
+      ],
+      "base": {
+        "atlasX": 5656,
+        "atlasY": 68,
+        "widthPx": 128,
+        "heightPx": 104,
+        "masterX0": 16860,
+        "masterY0": 9752
+      },
+      "footprintMasterPx": [
+        16920.0,
+        9838.0,
+        16920.0,
+        9838.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_64",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17074,
+        9793
+      ],
+      "base": {
+        "atlasX": 5316,
+        "atlasY": 724,
+        "widthPx": 140,
+        "heightPx": 112,
+        "masterX0": 17008,
+        "masterY0": 9696
+      },
+      "footprintMasterPx": [
+        17073.0,
+        9791.0,
+        17073.0,
+        9791.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_65",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16415,
+        10099
+      ],
+      "base": {
+        "atlasX": 3424,
+        "atlasY": 76,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 16348,
+        "masterY0": 9980
+      },
+      "footprintMasterPx": [
+        16426.0,
+        10086.0,
+        16426.0,
+        10086.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_66",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16574,
+        10043
+      ],
+      "base": {
+        "atlasX": 5520,
+        "atlasY": 1268,
+        "widthPx": 124,
+        "heightPx": 100,
+        "masterX0": 16512,
+        "masterY0": 9952
+      },
+      "footprintMasterPx": [
+        16576.0,
+        10035.0,
+        16576.0,
+        10035.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_67",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15865,
+        9849
+      ],
+      "base": {
+        "atlasX": 5196,
+        "atlasY": 1304,
+        "widthPx": 144,
+        "heightPx": 112,
+        "masterX0": 15800,
+        "masterY0": 9748
+      },
+      "footprintMasterPx": [
+        15872.0,
+        9842.0,
+        15872.0,
+        9842.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_68",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16024,
+        9793
+      ],
+      "base": {
+        "atlasX": 3592,
+        "atlasY": 76,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 15952,
+        "masterY0": 9676
+      },
+      "footprintMasterPx": [
+        16031.0,
+        9783.0,
+        16031.0,
+        9783.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_69",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15365,
+        9899
+      ],
+      "base": {
+        "atlasX": 5344,
+        "atlasY": 1444,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 15304,
+        "masterY0": 9808
+      },
+      "footprintMasterPx": [
+        15365.0,
+        9892.0,
+        15365.0,
+        9892.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_70",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15524,
+        9843
+      ],
+      "base": {
+        "atlasX": 2280,
+        "atlasY": 1088,
+        "widthPx": 148,
+        "heightPx": 116,
+        "masterX0": 15468,
+        "masterY0": 9736
+      },
+      "footprintMasterPx": [
+        15537.0,
+        9833.0,
+        15537.0,
+        9833.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_71",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14915,
+        9999
+      ],
+      "base": {
+        "atlasX": 3760,
+        "atlasY": 0,
+        "widthPx": 164,
+        "heightPx": 124,
+        "masterX0": 14852,
+        "masterY0": 9884
+      },
+      "footprintMasterPx": [
+        14932.0,
+        9988.0,
+        14932.0,
+        9988.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_72",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15074,
+        9943
+      ],
+      "base": {
+        "atlasX": 3124,
+        "atlasY": 1752,
+        "widthPx": 124,
+        "heightPx": 96,
+        "masterX0": 15024,
+        "masterY0": 9856
+      },
+      "footprintMasterPx": [
+        15079.0,
+        9936.0,
+        15079.0,
+        9936.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_73",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14515,
+        9749
+      ],
+      "base": {
+        "atlasX": 1076,
+        "atlasY": 0,
+        "widthPx": 144,
+        "heightPx": 108,
+        "masterX0": 14448,
+        "masterY0": 9648
+      },
+      "footprintMasterPx": [
+        14526.0,
+        9738.0,
+        14526.0,
+        9738.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_74",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14674,
+        9693
+      ],
+      "base": {
+        "atlasX": 5032,
+        "atlasY": 1288,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 14600,
+        "masterY0": 9576
+      },
+      "footprintMasterPx": [
+        14683.0,
+        9685.0,
+        14683.0,
+        9685.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_75",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14165,
+        10149
+      ],
+      "base": {
+        "atlasX": 5512,
+        "atlasY": 176,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 14104,
+        "masterY0": 10052
+      },
+      "footprintMasterPx": [
+        14170.0,
+        10138.0,
+        14170.0,
+        10138.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_76",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14324,
+        10093
+      ],
+      "base": {
+        "atlasX": 5532,
+        "atlasY": 2640,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 14260,
+        "masterY0": 9992
+      },
+      "footprintMasterPx": [
+        14328.0,
+        10086.0,
+        14328.0,
+        10086.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_77",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13615,
+        10149
+      ],
+      "base": {
+        "atlasX": 4044,
+        "atlasY": 3968,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 13544,
+        "masterY0": 10028
+      },
+      "footprintMasterPx": [
+        13626.0,
+        10136.0,
+        13626.0,
+        10136.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_78",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13774,
+        10093
+      ],
+      "base": {
+        "atlasX": 5608,
+        "atlasY": 1372,
+        "widthPx": 124,
+        "heightPx": 100,
+        "masterX0": 13724,
+        "masterY0": 10000
+      },
+      "footprintMasterPx": [
+        13779.0,
+        10084.0,
+        13779.0,
+        10084.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_79",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13315,
+        9849
+      ],
+      "base": {
+        "atlasX": 5236,
+        "atlasY": 2388,
+        "widthPx": 148,
+        "heightPx": 108,
+        "masterX0": 13248,
+        "masterY0": 9748
+      },
+      "footprintMasterPx": [
+        13318.0,
+        9838.0,
+        13318.0,
+        9838.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_80",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13474,
+        9793
+      ],
+      "base": {
+        "atlasX": 5092,
+        "atlasY": 1780,
+        "widthPx": 156,
+        "heightPx": 124,
+        "masterX0": 13404,
+        "masterY0": 9676
+      },
+      "footprintMasterPx": [
+        13474.0,
+        9782.0,
+        13474.0,
+        9782.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_81",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13015,
+        9649
+      ],
+      "base": {
+        "atlasX": 5644,
+        "atlasY": 284,
+        "widthPx": 132,
+        "heightPx": 104,
+        "masterX0": 12960,
+        "masterY0": 9556
+      },
+      "footprintMasterPx": [
+        13023.0,
+        9641.0,
+        13023.0,
+        9641.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_82",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13174,
+        9593
+      ],
+      "base": {
+        "atlasX": 5236,
+        "atlasY": 1188,
+        "widthPx": 144,
+        "heightPx": 112,
+        "masterX0": 13104,
+        "masterY0": 9488
+      },
+      "footprintMasterPx": [
+        13178.0,
+        9583.0,
+        13178.0,
+        9583.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_83",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12693,
+        10089
+      ],
+      "base": {
+        "atlasX": 4044,
+        "atlasY": 3836,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 12624,
+        "masterY0": 9972
+      },
+      "footprintMasterPx": [
+        12705.0,
+        10079.0,
+        12705.0,
+        10079.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_84",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12900,
+        10097
+      ],
+      "base": {
+        "atlasX": 5344,
+        "atlasY": 1340,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 12840,
+        "masterY0": 10004
+      },
+      "footprintMasterPx": [
+        12906.0,
+        10088.0,
+        12906.0,
+        10088.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_85",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12395,
+        9699
+      ],
+      "base": {
+        "atlasX": 5560,
+        "atlasY": 2132,
+        "widthPx": 144,
+        "heightPx": 116,
+        "masterX0": 12328,
+        "masterY0": 9592
+      },
+      "footprintMasterPx": [
+        12397.0,
+        9691.0,
+        12397.0,
+        9691.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_86",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12554,
+        9643
+      ],
+      "base": {
+        "atlasX": 4908,
+        "atlasY": 1016,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 12488,
+        "masterY0": 9524
+      },
+      "footprintMasterPx": [
+        12569.0,
+        9633.0,
+        12569.0,
+        9633.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_87",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18215,
+        10199
+      ],
+      "base": {
+        "atlasX": 5384,
+        "atlasY": 1236,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 18172,
+        "masterY0": 10108
+      },
+      "footprintMasterPx": [
+        18222.0,
+        10192.0,
+        18222.0,
+        10192.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_88",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18368,
+        10143
+      ],
+      "base": {
+        "atlasX": 3252,
+        "atlasY": 1752,
+        "widthPx": 116,
+        "heightPx": 96,
+        "masterX0": 18316,
+        "masterY0": 10056
+      },
+      "footprintMasterPx": [
+        18369.0,
+        10137.0,
+        18369.0,
+        10137.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_89",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18115,
+        9949
+      ],
+      "base": {
+        "atlasX": 4852,
+        "atlasY": 352,
+        "widthPx": 164,
+        "heightPx": 128,
+        "masterX0": 18028,
+        "masterY0": 9828
+      },
+      "footprintMasterPx": [
+        18111.0,
+        9937.0,
+        18111.0,
+        9937.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_90",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18274,
+        9893
+      ],
+      "base": {
+        "atlasX": 5780,
+        "atlasY": 292,
+        "widthPx": 128,
+        "heightPx": 104,
+        "masterX0": 18212,
+        "masterY0": 9800
+      },
+      "footprintMasterPx": [
+        18276.0,
+        9887.0,
+        18276.0,
+        9887.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_91",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14315,
+        8049
+      ],
+      "base": {
+        "atlasX": 5532,
+        "atlasY": 2524,
+        "widthPx": 148,
+        "heightPx": 112,
+        "masterX0": 14252,
+        "masterY0": 7944
+      },
+      "footprintMasterPx": [
+        14316.0,
+        8039.0,
+        14316.0,
+        8039.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_92",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14474,
+        7993
+      ],
+      "base": {
+        "atlasX": 5072,
+        "atlasY": 1156,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 14400,
+        "masterY0": 7876
+      },
+      "footprintMasterPx": [
+        14475.0,
+        7985.0,
+        14475.0,
+        7985.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_93",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15615,
+        7599
+      ],
+      "base": {
+        "atlasX": 5480,
+        "atlasY": 1580,
+        "widthPx": 132,
+        "heightPx": 100,
+        "masterX0": 15540,
+        "masterY0": 7508
+      },
+      "footprintMasterPx": [
+        15603.0,
+        7591.0,
+        15603.0,
+        7591.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_94",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15774,
+        7543
+      ],
+      "base": {
+        "atlasX": 5616,
+        "atlasY": 2404,
+        "widthPx": 140,
+        "heightPx": 116,
+        "masterX0": 15704,
+        "masterY0": 7436
+      },
+      "footprintMasterPx": [
+        15772.0,
+        7531.0,
+        15772.0,
+        7531.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_95",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16015,
+        7449
+      ],
+      "base": {
+        "atlasX": 5072,
+        "atlasY": 1024,
+        "widthPx": 160,
+        "heightPx": 128,
+        "masterX0": 15940,
+        "masterY0": 7328
+      },
+      "footprintMasterPx": [
+        16017.0,
+        7437.0,
+        16017.0,
+        7437.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_fern_cluster_96",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16174,
+        7393
+      ],
+      "base": {
+        "atlasX": 5780,
+        "atlasY": 184,
+        "widthPx": 128,
+        "heightPx": 104,
+        "masterX0": 16116,
+        "masterY0": 7300
+      },
+      "footprintMasterPx": [
+        16175.0,
+        7386.0,
+        16175.0,
+        7386.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region004_crag_moss_northwest",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12848,
+        7412
+      ],
+      "base": {
+        "atlasX": 2176,
+        "atlasY": 2712,
+        "widthPx": 640,
+        "heightPx": 412,
+        "masterX0": 12528,
+        "masterY0": 7012
+      },
+      "footprintMasterPx": [
+        12679.0,
+        7372.0,
+        13031.0,
+        7372.0,
+        83.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_1000_3410",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13288,
+        10322
+      ],
+      "base": {
+        "atlasX": 5200,
+        "atlasY": 2972,
+        "widthPx": 376,
+        "heightPx": 212,
+        "masterX0": 13120,
+        "masterY0": 10116
+      },
+      "footprintMasterPx": [
+        13228.0,
+        10299.0,
+        13354.0,
+        10299.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_4350_2900",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16638,
+        9812
+      ],
+      "base": {
+        "atlasX": 5200,
+        "atlasY": 2756,
+        "widthPx": 376,
+        "heightPx": 212,
+        "masterX0": 16464,
+        "masterY0": 9608
+      },
+      "footprintMasterPx": [
+        16577.0,
+        9792.0,
+        16703.0,
+        9792.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_3800_1020",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16088,
+        7932
+      ],
+      "base": {
+        "atlasX": 4708,
+        "atlasY": 1764,
+        "widthPx": 380,
+        "heightPx": 216,
+        "masterX0": 15936,
+        "masterY0": 7724
+      },
+      "footprintMasterPx": [
+        16034.0,
+        7910.0,
+        16160.0,
+        7910.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_5500_1680",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17788,
+        8592
+      ],
+      "base": {
+        "atlasX": 5076,
+        "atlasY": 2168,
+        "widthPx": 380,
+        "heightPx": 216,
+        "masterX0": 17624,
+        "masterY0": 8388
+      },
+      "footprintMasterPx": [
+        17732.0,
+        8574.0,
+        17858.0,
+        8574.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_2830_1350",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15118,
+        8262
+      ],
+      "base": {
+        "atlasX": 5404,
+        "atlasY": 3260,
+        "widthPx": 372,
+        "heightPx": 212,
+        "masterX0": 14956,
+        "masterY0": 8060
+      },
+      "footprintMasterPx": [
+        15059.0,
+        8241.0,
+        15185.0,
+        8241.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_4790_2090",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17078,
+        9002
+      ],
+      "base": {
+        "atlasX": 5408,
+        "atlasY": 3564,
+        "widthPx": 376,
+        "heightPx": 208,
+        "masterX0": 16916,
+        "masterY0": 8800
+      },
+      "footprintMasterPx": [
+        17019.0,
+        8980.0,
+        17145.0,
+        8980.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_6000_2010",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        18288,
+        8922
+      ],
+      "base": {
+        "atlasX": 1840,
+        "atlasY": 1036,
+        "widthPx": 264,
+        "heightPx": 168,
+        "masterX0": 18168,
+        "masterY0": 8760
+      },
+      "footprintMasterPx": [
+        18240.0,
+        8905.0,
+        18336.0,
+        8905.0,
+        67.2
+      ]
+    },
+    {
+      "id": "region004_boulder_moss_2200_350",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14488,
+        7262
+      ],
+      "base": {
+        "atlasX": 5444,
+        "atlasY": 3888,
+        "widthPx": 376,
+        "heightPx": 208,
+        "masterX0": 14332,
+        "masterY0": 7060
+      },
+      "footprintMasterPx": [
+        14429.0,
+        7240.0,
+        14555.0,
+        7240.0,
+        67.2
+      ]
+    }
+  ]
+}

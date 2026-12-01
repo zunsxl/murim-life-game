@@ -1,0 +1,152 @@
+[
+  {
+    "id": "objects_bamboo_large_003",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-270d6503-f33f-4f39-bf88-ef8e0341f794.png",
+    "prompt": "Precise local production-art repair. Preserve the entire bamboo clump: all thin culms, foliage clusters, height and width, golden upper-left lighting, style and transparent background. Change ONLY the small bottom root collar. Its current bottom edge is too level like a narrow horizontal platform. Paint an organically uneven group of visible bamboo roots with separate staggered contacts: one slender root reaches lower near the left, a rounded moss/root knuckle projects lower at the center-right, and short asymmetric fern or grass tufts wrap these contacts, with clear irregular transparent notches between them. No flat bottom edge, ground plane, cast shadow or dirt platform. Keep the collar narrow and natural and retain generous transparent margin. All other pixels should stay visually unchanged.",
+    "reason": "Irregular root contact replaces flat baseline"
+  },
+  {
+    "id": "objects_bamboo_large_036",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-589eda39-dffd-424b-aaa4-e0818f8c98ef.png",
+    "prompt": "Remove ALL background and pale white/yellow haze from this bamboo cutout. Preserve the complete painted bamboo culms, leaves, roots and tiny surrounding fern tufts exactly, with crisp natural alpha edges and no white or gray halo. Every pixel outside the actual plant must be truly transparent, including between individual leaves and culms. No lighting aura, no shadow, no backdrop, no new objects. Keep the plant centered with generous transparent margin.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_bamboo_medium_000",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-b6f4e6c2-592b-4e6c-8235-e8d7e1e4294b.png",
+    "prompt": "Precise local repair to a four-subject contact sheet. Keep the 2 by 2 layout, same framing, same silhouettes, colors, lighting and transparent background. Modify ONLY the bottom root collar of the bamboo in the TOP-RIGHT cell: its tiny base is too flat horizontally. Paint an irregular visible root curl and mossy stone foot extending downward at staggered heights, with asymmetric short fern tufts and transparent notches between them. Keep the contact narrow; no horizontal platform or ground plane. Do not alter the top-left bamboo or either broadleaf tree in the bottom row. Do not alter any foliage crown or culm. Keep all four subjects separated in their original cells with transparent gutters and margins; no labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_000",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-fa2ba65a-705c-47df-978e-2b04e1eee797.png",
+    "prompt": "Reframe this EXACT 4 by 4 contact sheet of sixteen distinct plants on transparent background. Keep every plant identical including its newly irregular root curl, colors and shape. Make EACH entire plant 35 percent smaller around the center of its OWN cell, ensuring every plant including roots fits completely within the central 65 percent of its cell. The sixteen equal square cells are in a 4 by 4 layout. Leave generous fully transparent margins on all sides of every subject and wide gutters. No plant may cross its cell boundary or touch image edges. Preserve all leaves and complete downward roots. No labels, grid lines, extra plants, background or shadows. This is only a framing and spacing correction, no art redesign.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_000",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-8d3fc946-90ec-45aa-9683-e84b6b6fd3e2.png",
+    "prompt": "Precise art correction to this sixteen-subject 4 by 4 contact sheet. Preserve every plant species, upper foliage, individual size and location, golden painterly lighting and exact separate cells. Repaint ONLY all sixteen bottom root collars to remove their flat horizontal lower edges. Give each a visibly deeper, asymmetric root curl descending in the center, short diagonal roots at different heights, small moss stones and scattered fern tufts with transparent notches. The natural lower contour must rise toward both sides and have several different depth levels, not a shallow horizontal mat. Keep everything inside the original cell with clear transparent gutters. No ground plane, floating island, shadow, labels or backdrop. True transparent alpha everywhere outside actual plants. Keep cream flowers cream. BASE SHAPE REQUIREMENT: Give every subject a natural, deeply irregular lower silhouette: a central root curl or stone projecting downward, shorter side roots at different heights, and transparent notches separating scattered tufts. The root-and-moss collar must have visible front-to-back depth, tapering upward toward the sides. Avoid a broad shallow oval, straight bottom baseline, horizontal mat, or platform. Keep all additions inside the same cell and preserve clear gutters.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_001",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-4635c83b-feca-45fc-ad50-7e692d6391e3.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_002",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-514751e8-ea16-4dad-8e4a-646b0e15c932.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_003",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-e795a9c4-cb2d-404b-96b0-a60c8029f2fc.png",
+    "prompt": "Reframe this EXACT 4 by 4 contact sheet of sixteen distinct plants on transparent background. Keep every plant identical including its newly irregular root curl, colors and shape. Make EACH entire plant 35 percent smaller around the center of its OWN cell, ensuring every plant including roots fits completely within the central 65 percent of its cell. The sixteen equal square cells are in a 4 by 4 layout. Leave generous fully transparent margins on all sides of every subject and wide gutters. No plant may cross its cell boundary or touch image edges. Preserve all leaves and complete downward roots. No labels, grid lines, extra plants, background or shadows. This is only a framing and spacing correction, no art redesign.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_003",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-80b1c641-9eb8-4e6d-87e3-df887399d5e1.png",
+    "prompt": "Precise art correction to this sixteen-subject 4 by 4 contact sheet. Preserve every plant species, upper foliage, individual size and location, golden painterly lighting and exact separate cells. Repaint ONLY all sixteen bottom root collars to remove their flat horizontal lower edges. Give each a visibly deeper, asymmetric root curl descending in the center, short diagonal roots at different heights, small moss stones and scattered fern tufts with transparent notches. The natural lower contour must rise toward both sides and have several different depth levels, not a shallow horizontal mat. Keep everything inside the original cell with clear transparent gutters. No ground plane, floating island, shadow, labels or backdrop. True transparent alpha everywhere outside actual plants. Keep cream flowers cream. BASE SHAPE REQUIREMENT: Give every subject a natural, deeply irregular lower silhouette: a central root curl or stone projecting downward, shorter side roots at different heights, and transparent notches separating scattered tufts. The root-and-moss collar must have visible front-to-back depth, tapering upward toward the sides. Avoid a broad shallow oval, straight bottom baseline, horizontal mat, or platform. Keep all additions inside the same cell and preserve clear gutters.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_005",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-7f1d84c4-98d1-4ad0-8d57-6d563a580f93.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_006",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-aad4b72f-79aa-4b37-ae22-fd542bd99ebe.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_007",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-70b0bf50-f5a7-498c-83d9-93ac5ea90a65.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_008",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-1ddab958-1562-4a0c-b005-2f32c0e1e07c.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_009",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-2e1b6fad-c718-4127-8228-1164e58bdeab.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_flora_small_010",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-14bc651e-edd9-4cf1-8ab8-c5711aae9c9a.png",
+    "prompt": "Correct all sixteen ground plants in this 4 by 4 sheet. Keep all sixteen subjects in their original cells, same plant species, foliage shapes, colors and golden painterly lighting. Make each subject 25 percent smaller within its cell to allow generous transparent margins. Repaint each bottom root collar with a natural asymmetric descending root curl, moss stone and staggered short roots/tufts, giving the bottom contour substantial front-to-back depth and transparent notches. Lower silhouette rises toward sides, never a straight horizontal line or flat oval. All complete roots and leaves must remain within central 65 percent of their cell; no clipping or crossing into gutters. No ground platforms, islands or cast shadows. Remove ALL haze or background. True alpha transparency outside and between the actual plant parts. No labels.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_large_014",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-649e80ed-46e4-4bd7-a4b2-8b1fe5de2180.png",
+    "prompt": "Precise local production-art repair. Preserve this complete granite outcrop, proportions, upper-left warm lighting, fracture painting and transparent background. Repaint ONLY its lower ground-contact silhouette: the current lower edge has a long almost straight horizontal baseline. Replace that with pronounced natural irregular stone feet at staggered heights, rounded projecting smaller stones, deep irregular moss notches and a few short fern or grass tufts wrapping around the stone. Make several widely spaced stone lobes project downward by visibly different amounts so there is no long flat lower border, shelf or cut-paper base. Keep all upper stone masses exactly recognizable. No ground plane, shadow, floating island, border, text or background. Maintain transparent margins on all four sides and full subject, genuine transparency.",
+    "reason": "Irregular stone contact replaces flat baseline"
+  },
+  {
+    "id": "objects_rock_large_015",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-a4ae917c-f72e-4b89-9d83-919cde7a512a.png",
+    "prompt": "Precise production-art correction. Keep this complete warm sunlit granite outcrop, its scale, elevated orthographic view, upper-left light, painterly stone texture and dominant upper silhouette. REPAINT ITS ENTIRE LOWER CONTACT EDGE: remove the ruler-straight horizontal cut. The rock must end in an irregular scalloped natural outline at several visibly different heights, with rounded embedded stone toes, deep shallow notches between rocks, asymmetric little moss collars and short wrapping fern/grass tufts. Let some foreground stones protrude downward noticeably and others recede; no large continuous horizontal bottom segment. It sits into terrain, never on a flat platform or floating dirt island. Preserve genuinely transparent background around and between all shapes, no shadows, glow, backdrop, or added ground plane. Fit the entire subject within the central 75% of the square with wide transparent margins on all sides, no clipping. Crisp painted details, no text.",
+    "reason": "Natural irregular rock contact; initial bottom-flat share exceeded .35"
+  },
+  {
+    "id": "objects_rock_large_016",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-a9334395-69e0-45db-92b9-68e115099071.png",
+    "prompt": "Precise production-art correction. Keep this complete warm sunlit granite outcrop, its scale, elevated orthographic view, upper-left light, painterly stone texture and dominant upper silhouette. REPAINT ITS ENTIRE LOWER CONTACT EDGE: remove the ruler-straight horizontal cut. The rock must end in an irregular scalloped natural outline at several visibly different heights, with rounded embedded stone toes, deep shallow notches between rocks, asymmetric little moss collars and short wrapping fern/grass tufts. Let some foreground stones protrude downward noticeably and others recede; no large continuous horizontal bottom segment. It sits into terrain, never on a flat platform or floating dirt island. Preserve genuinely transparent background around and between all shapes, no shadows, glow, backdrop, or added ground plane. Fit the entire subject within the central 75% of the square with wide transparent margins on all sides, no clipping. Crisp painted details, no text.",
+    "reason": "Natural irregular rock contact; initial bottom-flat share exceeded .35"
+  },
+  {
+    "id": "objects_rock_medium_001",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-0f556e9c-814e-4342-929b-d7946fcac673.png",
+    "prompt": "Precise local correction to this 2 by 2 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 1, column 2; row 2, column 2. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_medium_002",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-356ab1ec-1892-4101-b574-5efe987188e2.png",
+    "prompt": "Precise local correction to this 2 by 2 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 2, column 1; row 2, column 2. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_medium_003",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-0c6526d8-c09d-4fe5-8abd-682559908401.png",
+    "prompt": "Precise local correction to this 2 by 2 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 1, column 1. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_medium_005",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-e660d638-6917-4146-84c6-1463360b7acd.png",
+    "prompt": "Precise local correction to this 2 by 2 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 2, column 1. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_medium_006",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-f834d713-3953-41d8-90bb-3cad27eddd14.png",
+    "prompt": "Precise local correction to this 2 by 2 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 2, column 1. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_rock_small_001",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-6abbfdb8-70bb-4680-b80d-4eb2f348c61c.png",
+    "prompt": "Precise local correction to this 4 by 4 contact sheet. Change ONLY the LOWER OUTLINES of the rocks in row 2, column 1. All other subjects and blank cells remain unchanged. Preserve rock mass, cracks, moss, plants, painterly golden lighting and position. Their current bases are too flat. Paint three or four naturally protruding angular stone toes at substantially staggered depths, a deeper central rounded stone lobe and small irregular root/fern tufts between them. Lower outline should slope up to sides and have real uneven depth; no broad straight baseline or platform. Do not create a dirt island or cast shadow. Do not enlarge rock width; use the generous empty space below within its own cell for the irregular feet, leaving at least 15 percent transparent margin around each complete subject. Preserve all subjects fully within their own cells, no clipping. Truly transparent alpha, no background haze, labels or grid.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "objects_tree_large_007",
+    "source": "C:\\Users\\andyb\\.codex\\generated_images\\01a22eba-1d68-75d2-8886-6b122485c620\\exec-ad737a16-13be-4c76-af31-ed25a314de5e.png",
+    "prompt": "Precise transparency repair. Remove ALL pale white, gray, cream and yellow background haze from this tree cutout, especially the enclosed gaps between branches and the large hollow inside the curved trunk. Keep only the actual solid painted tree: every branch, trunk, root, leaf, small fern and cream flower at the root collar. Preserve its exact shape, golden upper-left light, painterly details, scale and framing. Outside and between the tree parts must be true transparent alpha, including every enclosed gap. No aura, glow, backdrop, shadow or light beams. Do not add or rearrange foliage. Return the complete unchanged tree with clean natural transparent edges.",
+    "tool": "built-in image_gen"
+  }
+]

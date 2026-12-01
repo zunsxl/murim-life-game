@@ -1,0 +1,62 @@
+{
+  "authority": [
+    {
+      "path": "agents/designer.md",
+      "sha256": "a49966d536f2075f556cedcd2862ecece62ff4e22630e2ea9b78b3a4377e9af6"
+    },
+    {
+      "path": "docs/specs/v0.4.0.md",
+      "sha256": "4495d64fea03cd8f92666268710ad31ec96b1d1789370e9228297df4c2102ec2"
+    },
+    {
+      "path": "docs/specs/v0.4.0-technical.md",
+      "sha256": "4ce082153b503396e89100a185638733283bfb2b21aafc263bc96af11ae6ca2f"
+    },
+    {
+      "path": "docs/art-direction.md",
+      "sha256": "529d96ed939f9821bb8270d529e31b3bd4a2794ec459b426482fa46aa673d1ab"
+    },
+    {
+      "path": "docs/decisions.md",
+      "sha256": "f604ddb6651958ef85a8eb6c4b1d7401e84d48dd5cdc7951b715f5298f95ffc8"
+    }
+  ],
+  "ART-018": "Reuse existing eight PNGs unchanged",
+  "reusedMistFiles": [
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_east.png",
+      "sha256": "b5d7512419535ed2792d11f9784d19bc25d01bbc8aafceef574aa045764e856c"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_ne.png",
+      "sha256": "69d18e7ca67126b6896aaa363ddc65742271915343e6256d635250cc85ec252c"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_north.png",
+      "sha256": "c7f9bbe33f4bcdec14a195e8aedc05b39b9f768b9f406350d2646d3861977a15"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_nw.png",
+      "sha256": "d89ae3aa2907795e98c54fbe0e7adbdf9f72f9484269505bf621092928a66d06"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_se.png",
+      "sha256": "163dcab5dbdb0aae76af0457f7fa20935cc5f254e6e4ff92b201b3d9fe93b43d"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_south.png",
+      "sha256": "15e2db31223e85748fa8cc5c37be455a7e40208ae12fb4c6489dbb530f071615"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_sw.png",
+      "sha256": "146cb3360e4218e73d892bba8a10b4fab545210fb9e0c991bf150e8bfe7f7a69"
+    },
+    {
+      "path": "Assets/Resources/Art/World/art018_mist_west.png",
+      "sha256": "19b104fa94ceb0bff8145723ebf623e40160a683f3a445efef3337ec3e404c41"
+    }
+  ],
+  "baseline": "Owner-supplied v0.3.0-full registered master and existing repository ground plates",
+  "assembly": "Registered ImageGen refinements on a continuous 18432x10368 canvas; foliage/base separation, alpha cleanup, atlas packing, PNG encoding and exact region cropping. Native source sizes are preserved. This is not a single native 18K generation.",
+  "integration": "Not performed. No Unity metadata, code or region tables changed."
+}

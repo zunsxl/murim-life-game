@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ground_003_0_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      12288,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_003_0_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      14336,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_003_0_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      16384,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_003_1_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      12288,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_003_1_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      14336,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_003_1_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      16384,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_004_0_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      12288,
+      6912,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 22.00392723083496
+  },
+  {
+    "id": "ground_004_0_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      14336,
+      6912,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_004_0_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      16384,
+      6912,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 41.21603775024414
+  },
+  {
+    "id": "ground_004_1_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      12288,
+      8576,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_004_1_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      14336,
+      8576,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_004_1_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      16384,
+      8576,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 51.827632904052734
+  },
+  {
+    "id": "ground_007_0_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      0,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_007_0_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      2048,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_007_0_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      4096,
+      3456,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 64.0
+  },
+  {
+    "id": "ground_007_1_0",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      0,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 61.516944885253906
+  },
+  {
+    "id": "ground_007_1_1",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      2048,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 53.403602600097656
+  },
+  {
+    "id": "ground_007_1_2",
+    "nativeSize": [
+      1341,
+      1173
+    ],
+    "registeredRect": [
+      4096,
+      5120,
+      2048,
+      1792
+    ],
+    "maxRegistrationPx": 52.64125061035156
+  }
+]

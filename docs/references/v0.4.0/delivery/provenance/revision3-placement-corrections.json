@@ -1,0 +1,35 @@
+{
+  "reason": "Move complete bamboo base/canopy pairs and footprints from the waterfall lip onto the visible grassy bank. Image pixels are unchanged.",
+  "changes": [
+    {
+      "id": "region000_bamboo_rear_04",
+      "beforeAnchor": [
+        10738,
+        4335
+      ],
+      "afterAnchor": [
+        9674,
+        4071
+      ],
+      "translationMasterPx": [
+        -1064,
+        -264
+      ]
+    },
+    {
+      "id": "region000_bamboo_rear_03",
+      "beforeAnchor": [
+        10484,
+        4491
+      ],
+      "afterAnchor": [
+        10044,
+        4267
+      ],
+      "translationMasterPx": [
+        -440,
+        -224
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Art registration handoff for Implementer ARCH-002. No repository probe data has been changed.",
+  "adjustments": [
+    {
+      "regionIndex": 4,
+      "label": "region004_tree_trunk_blocked",
+      "objectId": "region004_broadleaf_center_north",
+      "originalA": [1840.0, -920.0],
+      "originalB": [1837.34, -878.88],
+      "newA": [1840.0, -920.0],
+      "newB": [1859.6875, -871.5625],
+      "expectPass": false,
+      "reason": "The repainted solid trunk contact is 23.52 cu from the prior target. Move only the probe target onto that same tree's new solid contact, within the contract's 48 cu endpoint allowance."
+    }
+  ]
+}

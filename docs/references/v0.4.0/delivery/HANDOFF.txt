@@ -1,0 +1,46 @@
+MURIM v0.4.0 - PRODUCTION ART HANDOFF
+
+Contract: https://github.com/zunsxl/murim-life-game/pull/16
+Authority commit: 44622d7d14611d1ef7baaa31c22ac2a5405d25b1
+
+Revision 4: reviewed all nine regions and 418 object contexts, correcting 43 placements:
+15 trees, 11 bamboo stands, 14 small flora groups and 3 boulders. Roots on exposed rock
+and grassy bases in water move onto adjacent natural ground. Complete base/canopy pairs,
+anchors, fade rectangles and collision footprints move together. No source pixels repaint.
+See review/revision4.html and provenance/revision4-*.json for comparisons and scan evidence.
+Revision 3's waterfall bamboo and western terrain repairs remain; revision3.html records that history.
+Revision 2's rock-contact and eastern seam repairs are retained; corrections.html records that history.
+
+18 runtime replacements: nine RGB ground plates at 6144 x 3456 and nine RGBA occluder atlases.
+21 non-shipping master files at the contract paths under docs/references/v0.4.0/master.
+418 registered objects; 583 unique cutouts; 3 large atlases.
+Master canvas: 18432 x 10368, at 3.2 pixels per cu.
+Master grid, north to south: 008 001 002 / 007 000 003 / 006 005 004.
+
+INSTALLATION HANDOFF
+The Assets PNG replacements and master references are committed at their contract paths.
+Retain existing PNG .meta files and GUIDs. ART-018's eight mist PNGs remain unchanged.
+The new atlases require the Implementer's ARCH-002 region-table derivation from these manifests.
+Do not preview with old atlas coordinates. This delivery changes no code, tables, Unity metadata,
+settings or general repository documentation. The owner/Implementer must record the supplied
+source information in Assets/Art/ART_README.md.
+Apply the one documented probe endpoint adjustment in probe-adjustments.json during ARCH-002:
+region004_tree_trunk_blocked targets the same tree's new solid contact, 23.52 cu from its old
+target, within the contract's 48 cu allowance. Its label and expected blocked result are retained.
+
+VALIDATION
+Offline production-art validation: PASS.
+validation-report.json contains measurements, dimensions and runtime SHA-256 hashes.
+Checked: all region sharpness floors, 12 joins, 18 interior scans, 12 outer edges, declared
+composition-seam pieces, five ford luminance ratios, atlas bounds/padding/gaps, cutout uniqueness,
+base shapes, anchors, footprints and required manifest files.
+An isolated verifier using the unchanged CollisionWorld checked all 64 retained movement probes
+against the delivered footprints, with the documented endpoint adjustment (movement-checks.json).
+Unity import checks, regenerated Core tables, runtime fade/walking tests and owner playtest
+remain the integration and acceptance stages in PR #16; they were not run here.
+
+REVIEW AND SOURCES
+Open review/index.html for the overview, all nine regions, collision overlays and 48 join views.
+These are offline art composites, not Unity screenshots. The ../production-source-revision4.zip archive preserves
+registered layers, native ImageGen outputs and exact prompts. Raster refinements used built-in
+ImageGen; provenance records include repair passes, source registration and unchanged reuse.

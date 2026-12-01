@@ -1,0 +1,674 @@
+{
+  "status": "PASS",
+  "completeArt": true,
+  "objects": 418,
+  "scope": "Isolated offline verification using unchanged repository CollisionWorld, retained probe labels and expected results, and documented endpoint adjustments within 48 cu; not a Unity playtest or region-table integration.",
+  "endpointAdjustments": [
+    {
+      "regionIndex": 4,
+      "label": "region004_tree_trunk_blocked",
+      "objectId": "region004_broadleaf_center_north",
+      "originalA": [
+        1840.0,
+        -920.0
+      ],
+      "originalB": [
+        1837.34,
+        -878.88
+      ],
+      "newA": [
+        1840.0,
+        -920.0
+      ],
+      "newB": [
+        1859.6875,
+        -871.5625
+      ],
+      "expectPass": false,
+      "reason": "The repainted solid trunk contact is 23.52 cu from the prior target. Move only the probe target onto that same tree\u0027s new solid contact, within the contract\u0027s 48 cu endpoint allowance."
+    }
+  ],
+  "failures": [],
+  "probes": [
+    {
+      "region": 0,
+      "label": "ford_f2_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 34,
+      "endX": -110,
+      "endY": -305,
+      "distanceToTarget": 10
+    },
+    {
+      "region": 0,
+      "label": "ford_f2_deep",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 38,
+      "endX": -280.0801,
+      "endY": -200.0806,
+      "distanceToTarget": 70.103714
+    },
+    {
+      "region": 0,
+      "label": "r000_north_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 77,
+      "endX": 112,
+      "endY": 140,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 0,
+      "label": "r000_south_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 102,
+      "endX": 312,
+      "endY": -380,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 0,
+      "label": "r000_peninsula_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 72,
+      "endX": -632,
+      "endY": -360,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 0,
+      "label": "r000_spring_pool_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 31,
+      "endX": -40,
+      "endY": 45,
+      "distanceToTarget": 57
+    },
+    {
+      "region": 0,
+      "label": "r000_waterfall_gorge_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 70,
+      "endX": 320.1578,
+      "endY": 161.48474,
+      "distanceToTarget": 104.48103
+    },
+    {
+      "region": 0,
+      "label": "r000_bamboo_rear_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 30,
+      "endX": 282.56674,
+      "endY": 229.97528,
+      "distanceToTarget": 30.134232
+    },
+    {
+      "region": 0,
+      "label": "r000_crag_west_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 30,
+      "endX": -679.8489,
+      "endY": -89.91127,
+      "distanceToTarget": 69.91143
+    },
+    {
+      "region": 1,
+      "label": "ford_f5_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 41,
+      "endX": 617.5244,
+      "endY": 846.5432,
+      "distanceToTarget": 7.7274446
+    },
+    {
+      "region": 1,
+      "label": "ford_f5_deep",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 58,
+      "endX": 614.2614,
+      "endY": 997.07654,
+      "distanceToTarget": 142.89795
+    },
+    {
+      "region": 1,
+      "label": "region001_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 110,
+      "endX": 242.25566,
+      "endY": 829.3115,
+      "distanceToTarget": 7.7748814
+    },
+    {
+      "region": 1,
+      "label": "region001_saddle_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 87,
+      "endX": -329.21387,
+      "endY": 1139.2322,
+      "distanceToTarget": 9.245805
+    },
+    {
+      "region": 1,
+      "label": "region001_bluff_west_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 79,
+      "endX": -628.1328,
+      "endY": 805.75073,
+      "distanceToTarget": 154.46352
+    },
+    {
+      "region": 1,
+      "label": "region001_stream_lower_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 74,
+      "endX": 646.5283,
+      "endY": 560.7007,
+      "distanceToTarget": 104.78887
+    },
+    {
+      "region": 1,
+      "label": "region001_bamboo_north_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 53,
+      "endX": 477.95502,
+      "endY": 1297.9775,
+      "distanceToTarget": 42.07219
+    },
+    {
+      "region": 1,
+      "label": "region001_boulder_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 32,
+      "endX": -291,
+      "endY": 1056.5,
+      "distanceToTarget": 51.5
+    },
+    {
+      "region": 2,
+      "label": "region002_meadow_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 104,
+      "endX": 1740,
+      "endY": 795,
+      "distanceToTarget": 10
+    },
+    {
+      "region": 2,
+      "label": "region002_ridge_saddle_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 113,
+      "endX": 2372.781,
+      "endY": 1297.8945,
+      "distanceToTarget": 7.519766
+    },
+    {
+      "region": 2,
+      "label": "region002_headwater_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 107,
+      "endX": 2132.754,
+      "endY": 1428.9779,
+      "distanceToTarget": 199.11044
+    },
+    {
+      "region": 2,
+      "label": "region002_bluff_central_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 72,
+      "endX": 1940.9823,
+      "endY": 883.81555,
+      "distanceToTarget": 142.21727
+    },
+    {
+      "region": 2,
+      "label": "region002_bluff_se_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 79,
+      "endX": 2418.0771,
+      "endY": 659.80383,
+      "distanceToTarget": 174.06123
+    },
+    {
+      "region": 2,
+      "label": "region002_bamboo_west_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 45,
+      "endX": 1228.1458,
+      "endY": 1104.277,
+      "distanceToTarget": 46.442955
+    },
+    {
+      "region": 3,
+      "label": "region003_glade_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 142,
+      "endX": 1613.6013,
+      "endY": 146.80084,
+      "distanceToTarget": 7.153862
+    },
+    {
+      "region": 3,
+      "label": "region003_eastern_slope_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 135,
+      "endX": 2292.5574,
+      "endY": -119.45882,
+      "distanceToTarget": 7.462277
+    },
+    {
+      "region": 3,
+      "label": "region003_bluff_east_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 72,
+      "endX": 2531.1895,
+      "endY": 205.99995,
+      "distanceToTarget": 156.67719
+    },
+    {
+      "region": 3,
+      "label": "region003_crag_glade_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 49,
+      "endX": 1527.7574,
+      "endY": -202.49315,
+      "distanceToTarget": 92.81789
+    },
+    {
+      "region": 3,
+      "label": "region003_crag_high_east_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 58,
+      "endX": 2465.1042,
+      "endY": 18.320744,
+      "distanceToTarget": 117.00415
+    },
+    {
+      "region": 3,
+      "label": "region003_boulder_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 42,
+      "endX": 1715,
+      "endY": 254.3125,
+      "distanceToTarget": 85.6875
+    },
+    {
+      "region": 4,
+      "label": "region004_eastern_glade_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 86,
+      "endX": 2573.854,
+      "endY": -681.8075,
+      "distanceToTarget": 6.406271
+    },
+    {
+      "region": 4,
+      "label": "region004_woodland_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 81,
+      "endX": 2372.7148,
+      "endY": -978.6754,
+      "distanceToTarget": 7.404595
+    },
+    {
+      "region": 4,
+      "label": "region004_bluff_sw_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 64,
+      "endX": 1064.404,
+      "endY": -1373.5388,
+      "distanceToTarget": 164.28079
+    },
+    {
+      "region": 4,
+      "label": "region004_bluff_east_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 64,
+      "endX": 2872.992,
+      "endY": -915.47754,
+      "distanceToTarget": 83.49428
+    },
+    {
+      "region": 4,
+      "label": "region004_crag_east_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 53,
+      "endX": 2655.5603,
+      "endY": -1272.2478,
+      "distanceToTarget": 112.38544
+    },
+    {
+      "region": 4,
+      "label": "region004_boulder_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 42,
+      "endX": 2140,
+      "endY": -879.875,
+      "distanceToTarget": 89.875
+    },
+    {
+      "region": 4,
+      "label": "region004_tree_trunk_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 20,
+      "endX": 1852.5331,
+      "endY": -889.16406,
+      "distanceToTarget": 19.00002
+    },
+    {
+      "region": 5,
+      "label": "ford_f1_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 37,
+      "endX": -678.2969,
+      "endY": -1224.4814,
+      "distanceToTarget": 8.313064
+    },
+    {
+      "region": 5,
+      "label": "ford_f1_deep",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 53,
+      "endX": -832.55756,
+      "endY": -936.00885,
+      "distanceToTarget": 216.4537
+    },
+    {
+      "region": 5,
+      "label": "r005_meadow_central_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 134,
+      "endX": 153.26619,
+      "endY": -1347.7983,
+      "distanceToTarget": 7.084597
+    },
+    {
+      "region": 5,
+      "label": "r005_west_bank_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 52,
+      "endX": -820,
+      "endY": -832,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 5,
+      "label": "r005_crag_meadow_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 38,
+      "endX": 285.4595,
+      "endY": -1242.0848,
+      "distanceToTarget": 82.2662
+    },
+    {
+      "region": 5,
+      "label": "r005_bluff_se_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 103,
+      "endX": 773.39026,
+      "endY": -1295.4786,
+      "distanceToTarget": 165.06537
+    },
+    {
+      "region": 5,
+      "label": "r005_pine_sw_blocked",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 30,
+      "endX": -572.19183,
+      "endY": -1453.9587,
+      "distanceToTarget": 29.02062
+    },
+    {
+      "region": 6,
+      "label": "ford_f4_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 49,
+      "endX": -1890,
+      "endY": -935,
+      "distanceToTarget": 10
+    },
+    {
+      "region": 6,
+      "label": "ford_f4_deep",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 42,
+      "endX": -2024.5498,
+      "endY": -800.82446,
+      "distanceToTarget": 60.651703
+    },
+    {
+      "region": 6,
+      "label": "north_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 197,
+      "endX": -1558,
+      "endY": -660,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 6,
+      "label": "island_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 127,
+      "endX": -1509.5,
+      "endY": -1059.2692,
+      "distanceToTarget": 9.52807
+    },
+    {
+      "region": 6,
+      "label": "south_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 208,
+      "endX": -1456.9185,
+      "endY": -1480.3286,
+      "distanceToTarget": 6.9262567
+    },
+    {
+      "region": 6,
+      "label": "boulder_south_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 45,
+      "endX": -1620,
+      "endY": -1424.8125,
+      "distanceToTarget": 74.8125
+    },
+    {
+      "region": 6,
+      "label": "deep_bank_sw_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 60,
+      "endX": -2283.6729,
+      "endY": -1391.596,
+      "distanceToTarget": 94.599884
+    },
+    {
+      "region": 7,
+      "label": "ford_f3_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 42,
+      "endX": -1411.25,
+      "endY": -505.75,
+      "distanceToTarget": 8
+    },
+    {
+      "region": 7,
+      "label": "ford_f3_deep",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 68,
+      "endX": -1223.75,
+      "endY": -375,
+      "distanceToTarget": 147.5
+    },
+    {
+      "region": 7,
+      "label": "woodland_clearing_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 186,
+      "endX": -1606.2002,
+      "endY": 39.33856,
+      "distanceToTarget": 6.235377
+    },
+    {
+      "region": 7,
+      "label": "east_slope_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 97,
+      "endX": -1239.5754,
+      "endY": 351.51016,
+      "distanceToTarget": 8.500447
+    },
+    {
+      "region": 7,
+      "label": "crag_east_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 45,
+      "endX": -1495,
+      "endY": -275.3125,
+      "distanceToTarget": 95.3125
+    },
+    {
+      "region": 7,
+      "label": "north_bluff_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 45,
+      "endX": -2026.3833,
+      "endY": 402.31042,
+      "distanceToTarget": 67.98989
+    },
+    {
+      "region": 7,
+      "label": "deep_river_west_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 42,
+      "endX": -2072.2058,
+      "endY": -383.64163,
+      "distanceToTarget": 89.167625
+    },
+    {
+      "region": 8,
+      "label": "west_saddle_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 112,
+      "endX": -2328.1104,
+      "endY": 1244.8235,
+      "distanceToTarget": 8.112272
+    },
+    {
+      "region": 8,
+      "label": "central_saddle_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 90,
+      "endX": -1787.7129,
+      "endY": 1299.2544,
+      "distanceToTarget": 7.7488456
+    },
+    {
+      "region": 8,
+      "label": "lower_valley_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 124,
+      "endX": -1550,
+      "endY": 840,
+      "distanceToTarget": 10
+    },
+    {
+      "region": 8,
+      "label": "east_saddle_pass",
+      "expectedPass": true,
+      "passed": true,
+      "steps": 91,
+      "endX": -1056.7393,
+      "endY": 1018.9071,
+      "distanceToTarget": 6.827299
+    },
+    {
+      "region": 8,
+      "label": "central_bluff_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 53,
+      "endX": -1831.5106,
+      "endY": 921.2954,
+      "distanceToTarget": 100.42138
+    },
+    {
+      "region": 8,
+      "label": "crag_1_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 42,
+      "endX": -2412.649,
+      "endY": 831.02057,
+      "distanceToTarget": 89.01048
+    },
+    {
+      "region": 8,
+      "label": "nw_bluff_block",
+      "expectedPass": false,
+      "passed": true,
+      "steps": 49,
+      "endX": -2421.554,
+      "endY": 1283.2224,
+      "distanceToTarget": 72.58391
+    }
+  ]
+}

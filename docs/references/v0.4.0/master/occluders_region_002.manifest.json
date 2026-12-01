@@ -1,0 +1,1527 @@
+{
+  "regionIndex": 2,
+  "atlasWidthPx": 8192,
+  "atlasHeightPx": 4096,
+  "occluders": [
+    {
+      "id": "region002_pine_small",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        16608,
+        1180
+      ],
+      "base": {
+        "atlasX": 2244,
+        "atlasY": 36,
+        "widthPx": 232,
+        "heightPx": 248,
+        "masterX0": 16472,
+        "masterY0": 944
+      },
+      "canopy": {
+        "atlasX": 3812,
+        "atlasY": 516,
+        "widthPx": 548,
+        "heightPx": 348,
+        "masterX0": 16328,
+        "masterY0": 796
+      },
+      "fadeRectMasterPx": [
+        16337,
+        803,
+        16870,
+        1140
+      ],
+      "footprintMasterPx": [
+        16601.0,
+        1148.0,
+        16601.0,
+        1148.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region002_broad_south",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13488,
+        3000
+      ],
+      "base": {
+        "atlasX": 1544,
+        "atlasY": 92,
+        "widthPx": 304,
+        "heightPx": 356,
+        "masterX0": 13352,
+        "masterY0": 2652
+      },
+      "canopy": {
+        "atlasX": 3808,
+        "atlasY": 868,
+        "widthPx": 472,
+        "heightPx": 436,
+        "masterX0": 13264,
+        "masterY0": 2512
+      },
+      "fadeRectMasterPx": [
+        13271,
+        2519,
+        13729,
+        2944
+      ],
+      "footprintMasterPx": [
+        13484.0,
+        2954.0,
+        13484.0,
+        2954.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region002_flower_north",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17048,
+        820
+      ],
+      "base": {
+        "atlasX": 2640,
+        "atlasY": 76,
+        "widthPx": 372,
+        "heightPx": 352,
+        "masterX0": 16872,
+        "masterY0": 476
+      },
+      "canopy": {
+        "atlasX": 4284,
+        "atlasY": 892,
+        "widthPx": 440,
+        "heightPx": 412,
+        "masterX0": 16852,
+        "masterY0": 364
+      },
+      "fadeRectMasterPx": [
+        16860,
+        371,
+        17284,
+        769
+      ],
+      "footprintMasterPx": [
+        17040.0,
+        778.0,
+        17040.0,
+        778.0,
+        32.0
+      ]
+    },
+    {
+      "id": "region002_pine_river",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15808,
+        1520
+      ],
+      "base": {
+        "atlasX": 0,
+        "atlasY": 20,
+        "widthPx": 880,
+        "heightPx": 372,
+        "masterX0": 15480,
+        "masterY0": 1156
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 3172,
+        "widthPx": 1016,
+        "heightPx": 456,
+        "masterX0": 15388,
+        "masterY0": 1012
+      },
+      "fadeRectMasterPx": [
+        15393,
+        1018,
+        16398,
+        1464
+      ],
+      "footprintMasterPx": [
+        15808.0,
+        1472.0,
+        15808.0,
+        1472.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_pine_hill",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        17568,
+        2024
+      ],
+      "base": {
+        "atlasX": 856,
+        "atlasY": 2196,
+        "widthPx": 868,
+        "heightPx": 444,
+        "masterX0": 17132,
+        "masterY0": 1588
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 3632,
+        "widthPx": 1000,
+        "heightPx": 464,
+        "masterX0": 17064,
+        "masterY0": 1508
+      },
+      "fadeRectMasterPx": [
+        17072,
+        1513,
+        18058,
+        1967
+      ],
+      "footprintMasterPx": [
+        17591.0,
+        1976.0,
+        17591.0,
+        1976.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_broad_northeast",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        18000,
+        1760
+      ],
+      "base": {
+        "atlasX": 3860,
+        "atlasY": 2808,
+        "widthPx": 556,
+        "heightPx": 400,
+        "masterX0": 17764,
+        "masterY0": 1372
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 2140,
+        "widthPx": 852,
+        "heightPx": 504,
+        "masterX0": 17580,
+        "masterY0": 1200
+      },
+      "fadeRectMasterPx": [
+        17587,
+        1207,
+        18425,
+        1699
+      ],
+      "footprintMasterPx": [
+        18010.0,
+        1710.0,
+        18010.0,
+        1710.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_crag_ridge",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17168,
+        1720
+      ],
+      "base": {
+        "atlasX": 880,
+        "atlasY": 2644,
+        "widthPx": 740,
+        "heightPx": 524,
+        "masterX0": 16792,
+        "masterY0": 1216
+      },
+      "footprintMasterPx": [
+        16968.0,
+        1673.0,
+        17320.0,
+        1673.0,
+        102.4
+      ]
+    },
+    {
+      "id": "region002_placement_018",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        16968,
+        1200
+      ],
+      "base": {
+        "atlasX": 4220,
+        "atlasY": 24,
+        "widthPx": 276,
+        "heightPx": 248,
+        "masterX0": 16836,
+        "masterY0": 960
+      },
+      "canopy": {
+        "atlasX": 3812,
+        "atlasY": 196,
+        "widthPx": 404,
+        "heightPx": 316,
+        "masterX0": 16748,
+        "masterY0": 852
+      },
+      "fadeRectMasterPx": [
+        16753,
+        860,
+        17145,
+        1163
+      ],
+      "footprintMasterPx": [
+        16977.0,
+        1169.0,
+        16977.0,
+        1169.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_bamboo_north_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13839,
+        1040
+      ],
+      "base": {
+        "atlasX": 4404,
+        "atlasY": 3384,
+        "widthPx": 196,
+        "heightPx": 712,
+        "masterX0": 13740,
+        "masterY0": 340
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 396,
+        "widthPx": 476,
+        "heightPx": 872,
+        "masterX0": 13556,
+        "masterY0": 108
+      },
+      "fadeRectMasterPx": [
+        13562,
+        116,
+        14026,
+        973
+      ],
+      "footprintMasterPx": [
+        13794.0,
+        954.0,
+        13856.0,
+        953.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_north_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14168,
+        1080
+      ],
+      "base": {
+        "atlasX": 1416,
+        "atlasY": 1260,
+        "widthPx": 392,
+        "heightPx": 932,
+        "masterX0": 13960,
+        "masterY0": 164
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 1272,
+        "widthPx": 488,
+        "heightPx": 864,
+        "masterX0": 13944,
+        "masterY0": 156
+      },
+      "fadeRectMasterPx": [
+        13951,
+        163,
+        14423,
+        1016
+      ],
+      "footprintMasterPx": [
+        14068.0,
+        1001.0,
+        14257.0,
+        997.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_north_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14423,
+        1059
+      ],
+      "base": {
+        "atlasX": 2408,
+        "atlasY": 2836,
+        "widthPx": 172,
+        "heightPx": 452,
+        "masterX0": 14340,
+        "masterY0": 620
+      },
+      "canopy": {
+        "atlasX": 480,
+        "atlasY": 400,
+        "widthPx": 472,
+        "heightPx": 868,
+        "masterX0": 14256,
+        "masterY0": 128
+      },
+      "fadeRectMasterPx": [
+        14263,
+        135,
+        14721,
+        992
+      ],
+      "footprintMasterPx": [
+        14381.0,
+        973.0,
+        14450.0,
+        973.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_west_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12853,
+        1629
+      ],
+      "base": {
+        "atlasX": 3900,
+        "atlasY": 1904,
+        "widthPx": 236,
+        "heightPx": 900,
+        "masterX0": 12736,
+        "masterY0": 744
+      },
+      "canopy": {
+        "atlasX": 492,
+        "atlasY": 1296,
+        "widthPx": 464,
+        "heightPx": 840,
+        "masterX0": 12576,
+        "masterY0": 736
+      },
+      "fadeRectMasterPx": [
+        12582,
+        742,
+        13032,
+        1569
+      ],
+      "footprintMasterPx": [
+        12770.0,
+        1559.0,
+        12915.0,
+        1550.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_west_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13168,
+        1680
+      ],
+      "base": {
+        "atlasX": 3500,
+        "atlasY": 4,
+        "widthPx": 308,
+        "heightPx": 832,
+        "masterX0": 13000,
+        "masterY0": 856
+      },
+      "canopy": {
+        "atlasX": 1812,
+        "atlasY": 1944,
+        "widthPx": 420,
+        "heightPx": 840,
+        "masterX0": 12972,
+        "masterY0": 776
+      },
+      "fadeRectMasterPx": [
+        12981,
+        783,
+        13385,
+        1612
+      ],
+      "footprintMasterPx": [
+        13093.0,
+        1602.0,
+        13254.0,
+        1593.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_west_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13365,
+        1655
+      ],
+      "base": {
+        "atlasX": 4364,
+        "atlasY": 276,
+        "widthPx": 220,
+        "heightPx": 612,
+        "masterX0": 13280,
+        "masterY0": 1064
+      },
+      "canopy": {
+        "atlasX": 1944,
+        "atlasY": 3256,
+        "widthPx": 428,
+        "heightPx": 840,
+        "masterX0": 13272,
+        "masterY0": 764
+      },
+      "fadeRectMasterPx": [
+        13279,
+        771,
+        13691,
+        1599
+      ],
+      "footprintMasterPx": [
+        13312.0,
+        1589.0,
+        13399.0,
+        1580.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_south_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12627,
+        3270
+      ],
+      "base": {
+        "atlasX": 4336,
+        "atlasY": 1708,
+        "widthPx": 152,
+        "heightPx": 516,
+        "masterX0": 12548,
+        "masterY0": 2768
+      },
+      "canopy": {
+        "atlasX": 3132,
+        "atlasY": 2440,
+        "widthPx": 364,
+        "heightPx": 872,
+        "masterX0": 12376,
+        "masterY0": 2340
+      },
+      "fadeRectMasterPx": [
+        12383,
+        2348,
+        12732,
+        3205
+      ],
+      "footprintMasterPx": [
+        12589.0,
+        3205.0,
+        12664.0,
+        3205.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_south_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12828,
+        3280
+      ],
+      "base": {
+        "atlasX": 3860,
+        "atlasY": 3212,
+        "widthPx": 312,
+        "heightPx": 884,
+        "masterX0": 12700,
+        "masterY0": 2408
+      },
+      "canopy": {
+        "atlasX": 2244,
+        "atlasY": 288,
+        "widthPx": 392,
+        "heightPx": 868,
+        "masterX0": 12676,
+        "masterY0": 2348
+      },
+      "fadeRectMasterPx": [
+        12682,
+        2353,
+        13063,
+        3211
+      ],
+      "footprintMasterPx": [
+        12750.0,
+        3192.0,
+        12904.0,
+        3192.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_bamboo_south_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12988,
+        3243
+      ],
+      "base": {
+        "atlasX": 4420,
+        "atlasY": 2828,
+        "widthPx": 164,
+        "heightPx": 552,
+        "masterX0": 12932,
+        "masterY0": 2700
+      },
+      "canopy": {
+        "atlasX": 3072,
+        "atlasY": 784,
+        "widthPx": 384,
+        "heightPx": 848,
+        "masterX0": 12936,
+        "masterY0": 2312
+      },
+      "fadeRectMasterPx": [
+        12944,
+        2319,
+        13313,
+        3098
+      ],
+      "footprintMasterPx": [
+        12976.0,
+        3153.0,
+        12997.0,
+        3153.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_011_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12672,
+        844
+      ],
+      "base": {
+        "atlasX": 4140,
+        "atlasY": 2160,
+        "widthPx": 192,
+        "heightPx": 644,
+        "masterX0": 12588,
+        "masterY0": 216
+      },
+      "canopy": {
+        "atlasX": 2308,
+        "atlasY": 1220,
+        "widthPx": 432,
+        "heightPx": 780,
+        "masterX0": 12452,
+        "masterY0": 12
+      },
+      "fadeRectMasterPx": [
+        12460,
+        19,
+        12878,
+        787
+      ],
+      "footprintMasterPx": [
+        12656.0,
+        772.0,
+        12714.0,
+        768.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_011_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12968,
+        848
+      ],
+      "base": {
+        "atlasX": 3500,
+        "atlasY": 2508,
+        "widthPx": 356,
+        "heightPx": 832,
+        "masterX0": 12772,
+        "masterY0": 32
+      },
+      "canopy": {
+        "atlasX": 1864,
+        "atlasY": 1160,
+        "widthPx": 440,
+        "heightPx": 780,
+        "masterX0": 12760,
+        "masterY0": 20
+      },
+      "fadeRectMasterPx": [
+        12769,
+        25,
+        13192,
+        793
+      ],
+      "footprintMasterPx": [
+        12879.0,
+        775.0,
+        13052.0,
+        775.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_011_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13195,
+        844
+      ],
+      "base": {
+        "atlasX": 4384,
+        "atlasY": 1320,
+        "widthPx": 164,
+        "heightPx": 384,
+        "masterX0": 13108,
+        "masterY0": 472
+      },
+      "canopy": {
+        "atlasX": 2640,
+        "atlasY": 432,
+        "widthPx": 428,
+        "heightPx": 784,
+        "masterX0": 13032,
+        "masterY0": 8
+      },
+      "fadeRectMasterPx": [
+        13039,
+        16,
+        13453,
+        785
+      ],
+      "footprintMasterPx": [
+        13152.0,
+        769.0,
+        13211.0,
+        767.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_012_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14801,
+        890
+      ],
+      "base": {
+        "atlasX": 4336,
+        "atlasY": 2228,
+        "widthPx": 188,
+        "heightPx": 576,
+        "masterX0": 14700,
+        "masterY0": 320
+      },
+      "canopy": {
+        "atlasX": 2376,
+        "atlasY": 3292,
+        "widthPx": 444,
+        "heightPx": 804,
+        "masterX0": 14540,
+        "masterY0": 24
+      },
+      "fadeRectMasterPx": [
+        14547,
+        29,
+        14976,
+        823
+      ],
+      "footprintMasterPx": [
+        14757.0,
+        806.0,
+        14826.0,
+        806.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_012_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15088,
+        920
+      ],
+      "base": {
+        "atlasX": 2744,
+        "atlasY": 1636,
+        "widthPx": 384,
+        "heightPx": 864,
+        "masterX0": 14892,
+        "masterY0": 68
+      },
+      "canopy": {
+        "atlasX": 960,
+        "atlasY": 1384,
+        "widthPx": 452,
+        "heightPx": 808,
+        "masterX0": 14892,
+        "masterY0": 52
+      },
+      "fadeRectMasterPx": [
+        14898,
+        59,
+        15338,
+        856
+      ],
+      "footprintMasterPx": [
+        15004.0,
+        836.0,
+        15185.0,
+        838.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_012_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15327,
+        903
+      ],
+      "base": {
+        "atlasX": 2744,
+        "atlasY": 1220,
+        "widthPx": 172,
+        "heightPx": 412,
+        "masterX0": 15244,
+        "masterY0": 504
+      },
+      "canopy": {
+        "atlasX": 1416,
+        "atlasY": 452,
+        "widthPx": 444,
+        "heightPx": 804,
+        "masterX0": 15164,
+        "masterY0": 44
+      },
+      "fadeRectMasterPx": [
+        15171,
+        50,
+        15600,
+        843
+      ],
+      "footprintMasterPx": [
+        15297.0,
+        828.0,
+        15352.0,
+        826.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_013_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12322,
+        1432
+      ],
+      "base": {
+        "atlasX": 4176,
+        "atlasY": 3464,
+        "widthPx": 224,
+        "heightPx": 632,
+        "masterX0": 12244,
+        "masterY0": 808
+      },
+      "canopy": {
+        "atlasX": 3132,
+        "atlasY": 1688,
+        "widthPx": 404,
+        "heightPx": 748,
+        "masterX0": 12092,
+        "masterY0": 628
+      },
+      "fadeRectMasterPx": [
+        12098,
+        633,
+        12488,
+        1372
+      ],
+      "footprintMasterPx": [
+        12297.0,
+        1356.0,
+        12351.0,
+        1356.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_013_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12588,
+        1460
+      ],
+      "base": {
+        "atlasX": 3540,
+        "atlasY": 1696,
+        "widthPx": 356,
+        "heightPx": 808,
+        "masterX0": 12428,
+        "masterY0": 664
+      },
+      "canopy": {
+        "atlasX": 3072,
+        "atlasY": 28,
+        "widthPx": 424,
+        "heightPx": 752,
+        "masterX0": 12400,
+        "masterY0": 656
+      },
+      "fadeRectMasterPx": [
+        12406,
+        662,
+        12816,
+        1401
+      ],
+      "footprintMasterPx": [
+        12513.0,
+        1387.0,
+        12674.0,
+        1385.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_013_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        12809,
+        1444
+      ],
+      "base": {
+        "atlasX": 4552,
+        "atlasY": 1440,
+        "widthPx": 156,
+        "heightPx": 364,
+        "masterX0": 12724,
+        "masterY0": 1092
+      },
+      "canopy": {
+        "atlasX": 3256,
+        "atlasY": 3344,
+        "widthPx": 408,
+        "heightPx": 752,
+        "masterX0": 12656,
+        "masterY0": 640
+      },
+      "fadeRectMasterPx": [
+        12664,
+        648,
+        13058,
+        1386
+      ],
+      "footprintMasterPx": [
+        12772.0,
+        1370.0,
+        12821.0,
+        1370.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_014_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13650,
+        1329
+      ],
+      "base": {
+        "atlasX": 3668,
+        "atlasY": 3388,
+        "widthPx": 176,
+        "heightPx": 708,
+        "masterX0": 13564,
+        "masterY0": 636
+      },
+      "canopy": {
+        "atlasX": 1484,
+        "atlasY": 3256,
+        "widthPx": 456,
+        "heightPx": 840,
+        "masterX0": 13376,
+        "masterY0": 432
+      },
+      "fadeRectMasterPx": [
+        13381,
+        438,
+        13826,
+        1266
+      ],
+      "footprintMasterPx": [
+        13619.0,
+        1250.0,
+        13682.0,
+        1247.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_014_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        13948,
+        1360
+      ],
+      "base": {
+        "atlasX": 1864,
+        "atlasY": 248,
+        "widthPx": 376,
+        "heightPx": 908,
+        "masterX0": 13752,
+        "masterY0": 468
+      },
+      "canopy": {
+        "atlasX": 1020,
+        "atlasY": 3256,
+        "widthPx": 460,
+        "heightPx": 840,
+        "masterX0": 13736,
+        "masterY0": 464
+      },
+      "fadeRectMasterPx": [
+        13744,
+        471,
+        14188,
+        1298
+      ],
+      "footprintMasterPx": [
+        13868.0,
+        1278.0,
+        14041.0,
+        1279.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_014_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14195,
+        1341
+      ],
+      "base": {
+        "atlasX": 4140,
+        "atlasY": 1712,
+        "widthPx": 188,
+        "heightPx": 444,
+        "masterX0": 14112,
+        "masterY0": 912
+      },
+      "canopy": {
+        "atlasX": 956,
+        "atlasY": 452,
+        "widthPx": 456,
+        "heightPx": 840,
+        "masterX0": 14036,
+        "masterY0": 444
+      },
+      "fadeRectMasterPx": [
+        14042,
+        450,
+        14484,
+        1278
+      ],
+      "footprintMasterPx": [
+        14162.0,
+        1259.0,
+        14230.0,
+        1259.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_015_01",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14432,
+        1026
+      ],
+      "base": {
+        "atlasX": 4588,
+        "atlasY": 228,
+        "widthPx": 188,
+        "heightPx": 660,
+        "masterX0": 14352,
+        "masterY0": 380
+      },
+      "canopy": {
+        "atlasX": 2824,
+        "atlasY": 3316,
+        "widthPx": 428,
+        "heightPx": 780,
+        "masterX0": 14196,
+        "masterY0": 192
+      },
+      "fadeRectMasterPx": [
+        14202,
+        198,
+        14619,
+        968
+      ],
+      "footprintMasterPx": [
+        14403.0,
+        952.0,
+        14470.0,
+        950.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_015_02",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14728,
+        1060
+      ],
+      "base": {
+        "atlasX": 3460,
+        "atlasY": 840,
+        "widthPx": 344,
+        "heightPx": 844,
+        "masterX0": 14556,
+        "masterY0": 228
+      },
+      "canopy": {
+        "atlasX": 2236,
+        "atlasY": 2004,
+        "widthPx": 436,
+        "heightPx": 780,
+        "masterX0": 14528,
+        "masterY0": 224
+      },
+      "fadeRectMasterPx": [
+        14533,
+        230,
+        14959,
+        999
+      ],
+      "footprintMasterPx": [
+        14660.0,
+        994.0,
+        14818.0,
+        981.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_015_03",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        14955,
+        1041
+      ],
+      "base": {
+        "atlasX": 4492,
+        "atlasY": 1808,
+        "widthPx": 156,
+        "heightPx": 416,
+        "masterX0": 14880,
+        "masterY0": 640
+      },
+      "canopy": {
+        "atlasX": 2676,
+        "atlasY": 2504,
+        "widthPx": 428,
+        "heightPx": 784,
+        "masterX0": 14796,
+        "masterY0": 208
+      },
+      "fadeRectMasterPx": [
+        14804,
+        215,
+        15217,
+        985
+      ],
+      "footprintMasterPx": [
+        14918.0,
+        970.0,
+        14979.0,
+        967.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_016",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        15288,
+        640
+      ],
+      "base": {
+        "atlasX": 3808,
+        "atlasY": 1308,
+        "widthPx": 572,
+        "heightPx": 384,
+        "masterX0": 15036,
+        "masterY0": 276
+      },
+      "canopy": {
+        "atlasX": 0,
+        "atlasY": 2648,
+        "widthPx": 876,
+        "heightPx": 520,
+        "masterX0": 14848,
+        "masterY0": 72
+      },
+      "fadeRectMasterPx": [
+        14855,
+        77,
+        15717,
+        587
+      ],
+      "footprintMasterPx": [
+        15296.0,
+        598.0,
+        15296.0,
+        598.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_placement_017",
+      "mode": "Fade",
+      "anchorMasterPx": [
+        16568,
+        1400
+      ],
+      "base": {
+        "atlasX": 884,
+        "atlasY": 0,
+        "widthPx": 656,
+        "heightPx": 396,
+        "masterX0": 16204,
+        "masterY0": 1012
+      },
+      "canopy": {
+        "atlasX": 1624,
+        "atlasY": 2788,
+        "widthPx": 780,
+        "heightPx": 464,
+        "masterX0": 16180,
+        "masterY0": 884
+      },
+      "fadeRectMasterPx": [
+        16186,
+        891,
+        16952,
+        1341
+      ],
+      "footprintMasterPx": [
+        16575.0,
+        1351.0,
+        16575.0,
+        1351.0,
+        38.400000000000006
+      ]
+    },
+    {
+      "id": "region002_fern",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17768,
+        1440
+      ],
+      "base": {
+        "atlasX": 4552,
+        "atlasY": 1308,
+        "widthPx": 168,
+        "heightPx": 128,
+        "masterX0": 17684,
+        "masterY0": 1320
+      },
+      "footprintMasterPx": [
+        17768.0,
+        1428.0,
+        17768.0,
+        1428.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_040",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15468,
+        1780
+      ],
+      "base": {
+        "atlasX": 3812,
+        "atlasY": 0,
+        "widthPx": 316,
+        "heightPx": 192,
+        "masterX0": 15316,
+        "masterY0": 1596
+      },
+      "footprintMasterPx": [
+        15425.0,
+        1760.0,
+        15521.0,
+        1760.0,
+        59.2
+      ]
+    },
+    {
+      "id": "region002_placement_041",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16848,
+        2240
+      ],
+      "base": {
+        "atlasX": 4500,
+        "atlasY": 48,
+        "widthPx": 284,
+        "heightPx": 176,
+        "masterX0": 16708,
+        "masterY0": 2076
+      },
+      "footprintMasterPx": [
+        16804.0,
+        2225.0,
+        16892.0,
+        2225.0,
+        53.760000000000005
+      ]
+    },
+    {
+      "id": "region002_placement_028",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14148,
+        2396
+      ],
+      "base": {
+        "atlasX": 1624,
+        "atlasY": 2656,
+        "widthPx": 168,
+        "heightPx": 128,
+        "masterX0": 14072,
+        "masterY0": 2276
+      },
+      "footprintMasterPx": [
+        14148.0,
+        2385.0,
+        14148.0,
+        2385.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_029",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        15528,
+        2580
+      ],
+      "base": {
+        "atlasX": 2480,
+        "atlasY": 164,
+        "widthPx": 156,
+        "heightPx": 120,
+        "masterX0": 15452,
+        "masterY0": 2468
+      },
+      "footprintMasterPx": [
+        15530.0,
+        2570.0,
+        15530.0,
+        2570.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_030",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        16188,
+        2580
+      ],
+      "base": {
+        "atlasX": 4176,
+        "atlasY": 3256,
+        "widthPx": 172,
+        "heightPx": 124,
+        "masterX0": 16108,
+        "masterY0": 2464
+      },
+      "footprintMasterPx": [
+        16192.0,
+        2570.0,
+        16192.0,
+        2570.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_031",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17088,
+        3160
+      ],
+      "base": {
+        "atlasX": 2480,
+        "atlasY": 48,
+        "widthPx": 156,
+        "heightPx": 112,
+        "masterX0": 17012,
+        "masterY0": 3056
+      },
+      "footprintMasterPx": [
+        17089.0,
+        3152.0,
+        17089.0,
+        3152.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_032",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17888,
+        3080
+      ],
+      "base": {
+        "atlasX": 3900,
+        "atlasY": 1776,
+        "widthPx": 172,
+        "heightPx": 124,
+        "masterX0": 17808,
+        "masterY0": 2964
+      },
+      "footprintMasterPx": [
+        17886.0,
+        3070.0,
+        17886.0,
+        3070.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_033",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        17088,
+        1400
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2700,
+        "widthPx": 164,
+        "heightPx": 124,
+        "masterX0": 17008,
+        "masterY0": 1284
+      },
+      "footprintMasterPx": [
+        17087.0,
+        1389.0,
+        17087.0,
+        1389.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_034",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        13488,
+        2240
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2576,
+        "widthPx": 160,
+        "heightPx": 120,
+        "masterX0": 13412,
+        "masterY0": 2128
+      },
+      "footprintMasterPx": [
+        13490.0,
+        2229.0,
+        13490.0,
+        2229.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_035",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        12468,
+        3280
+      ],
+      "base": {
+        "atlasX": 4528,
+        "atlasY": 2460,
+        "widthPx": 156,
+        "heightPx": 112,
+        "masterX0": 12392,
+        "masterY0": 3176
+      },
+      "footprintMasterPx": [
+        12468.0,
+        3272.0,
+        12468.0,
+        3272.0,
+        28.8
+      ]
+    },
+    {
+      "id": "region002_placement_039",
+      "mode": "Solid",
+      "anchorMasterPx": [
+        14088,
+        2200
+      ],
+      "base": {
+        "atlasX": 1852,
+        "atlasY": 84,
+        "widthPx": 260,
+        "heightPx": 160,
+        "masterX0": 13956,
+        "masterY0": 2048
+      },
+      "footprintMasterPx": [
+        14049.0,
+        2184.0,
+        14123.0,
+        2184.0,
+        51.2
+      ]
+    }
+  ]
+}

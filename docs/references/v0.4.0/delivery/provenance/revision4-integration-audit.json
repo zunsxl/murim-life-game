@@ -1,0 +1,2137 @@
+{
+  "revision": 4,
+  "scope": "Visual environmental integration review of all nine region composites and 418 registered object contexts: 165 tree/bamboo contact crops and 253 rock/flora contact crops. Natural canopy/rock occlusion remains; obscured bases are not all independently visible in composites. Offline art review, not Unity acceptance.",
+  "correctedPlacements": 43,
+  "treePlacements": 15,
+  "bambooPlacements": 11,
+  "smallFloraPlacements": 14,
+  "boulderPlacements": 3,
+  "regionsReviewed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "evidence": [
+    "fade-contacts-00.jpg",
+    "fade-contacts-01.jpg",
+    "fade-contacts-02.jpg",
+    "fade-contacts-03.jpg",
+    "fade-contacts-04.jpg",
+    "fade-contacts-05.jpg",
+    "fade-contacts-06.jpg",
+    "fade-contacts-07.jpg",
+    "fade-contacts-08.jpg",
+    "solid-after-00.jpg",
+    "solid-after-01.jpg",
+    "solid-after-02.jpg",
+    "solid-after-03.jpg",
+    "solid-after-04.jpg",
+    "solid-after-05.jpg",
+    "solid-after-06.jpg",
+    "solid-after-07.jpg",
+    "solid-after-08.jpg",
+    "solid-after-09.jpg",
+    "solid-after-10.jpg",
+    "changed-after-00.jpg",
+    "changed-after-01.jpg",
+    "changed-after-02.jpg"
+  ],
+  "objects": [
+    {
+      "id": "region000_pine_hero",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_tree_west",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_flower_west",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_flower_small",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_broad_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_flower_mid",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_broad_south",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_flower_south",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_pine_south",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_pine_small",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_broad_south",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_flower_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_pine_small_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_flower_glade",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_flower_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_west",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_pine_small_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_southwest",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_flower_northeast",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1550",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2150",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_560",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_2450",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3700",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_3280",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_1940",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_woods_5850",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_1",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_2",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_3",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_4",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_5",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_6",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_7",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_8",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_9",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_10",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_11",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_12",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_13",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_14",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_15",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_16",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_17",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_18",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_19",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_20",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_21",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_22",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_23",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_24",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_25",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_26",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_large_cluster_27",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_cluster_28",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_flower_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_pine_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_pine_southwest",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_pine_west",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_eastlower",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_northeast",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_upperleft",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_westmiddle",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_westnorth",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_westsouth",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_pine_river",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_pine_north",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region008_pine_south",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region008_flower_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_flower_nw",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region005_pine_meadow",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region005_pine_southwest",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region005_pine_southeast",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region005_flower_south",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region005_flower_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_pine_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_pine_middle",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_pine_west",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_pine_river",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_pine_hill",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_broad_northeast",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_pine_arch_north",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_pine_small_west",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_pine_upright_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_pine_small_south",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_pine_arch_west_edge",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_pine_upright_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_broadleaf_center_center",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_pine_arch_southeast",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_pine_center",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_pine_eastmiddle",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_pine_northeast",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_pine_northwest",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_pine_northeast",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_pine_center",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region008_pine_west",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region008_pine_lower",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region008_pine_east",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_crag_west",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_crag_rear",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_crag_river",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_crag_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region005_crag_meadow",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_crag_ridge",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_crag_long_north",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_crag_high_east",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_crag_long_glade",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_crag_long_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_crag_moss_west",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_crag_long_east",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_crag_east",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_crag_riverbend",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_crag_1",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_crag_2",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_crag_3",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_bamboo_rear_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_bamboo_rear_04",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_006",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_007",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_008",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_009",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_010",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_018",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region000_bamboo_rear_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_bamboo_rear_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_bamboo_gorge_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region000_bamboo_gorge_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_middle_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_middle_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_middle_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_north_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_north_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_north_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_bamboo_east_01",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_bamboo_east_02",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_bamboo_south_01",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_bamboo_south_02",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_bamboo_south_03",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_placement_001_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_001_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_001_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_002_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_002_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_002_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_003_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_003_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_003_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_004_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_004_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_004_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_005_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_005_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_005_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_north_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_north_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_north_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_west_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_west_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_west_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_south_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_south_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_bamboo_south_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_011_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_011_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_011_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_012_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_012_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_012_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_013_01",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_013_02",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_013_03",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_014_01",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_014_02",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_014_03",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_015_01",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_015_02",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_015_03",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_016",
+      "mode": "Fade",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_017",
+      "mode": "Fade",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region000_fern_west",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region005_fern_east",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_fern",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_1",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_2",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_3",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_4",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_5",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_6",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_7",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_8",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_9",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_10",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_shrub_border_11",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_12",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_13",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_14",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_15",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_shrub_border_16",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_shrub_border_17",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_fern_border_18",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_shrub_border_19",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region003_shrub_border_20",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_21",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_22",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_shrub_border_23",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_fern_border_24",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_1",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_2",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_3",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_4",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_5",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_6",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_7",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_8",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_9",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_10",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_11",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_12",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_13",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_14",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_15",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_16",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_17",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_18",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_19",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_20",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_21",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_22",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_23",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_24",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_25",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_26",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_27",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_28",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_29",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_30",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_31",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_32",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_33",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_34",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_35",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_36",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_37",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_38",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_39",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_40",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_41",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_42",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region004_fern_floor_43",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_44",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_45",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_46",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_47",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_floor_48",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_1",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_2",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_3",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_4",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_5",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_6",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_7",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_8",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_9",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_10",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_11",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_12",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_13",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_14",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_15",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_16",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_17",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_18",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_19",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_20",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_21",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_22",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_23",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_24",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_25",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_26",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_27",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_28",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_29",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_30",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_31",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_32",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_33",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_34",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_35",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_36",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_37",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_38",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_39",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_40",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_41",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_42",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_43",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_44",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_45",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_46",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_47",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_48",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_49",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_50",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_51",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_52",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_53",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_54",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_55",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_56",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_57",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_58",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_59",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_60",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_61",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_62",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_63",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_64",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_65",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_66",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_67",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_68",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_69",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_70",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_71",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_72",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_73",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_74",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_75",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_76",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_77",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_78",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_79",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_80",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_81",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_82",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_83",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region004_fern_cluster_84",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region004_fern_cluster_85",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_86",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_87",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_88",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_89",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_90",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_91",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_92",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_93",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_94",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_95",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_fern_cluster_96",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_island",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_meadow",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_north",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_northeast",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_fern_southwest",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_flower_shrub_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_eastmiddle",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_eastnorth",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_rivermiddle",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_riverwest",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region007_fern_southwest",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_westmiddle",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_fern_westnorth",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_flower_shrub_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_fern_center",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_fern_east",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_boulder",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_036",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_037",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_038",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_040",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_041",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_crag_terrace",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_2420_850",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_4470_720",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_3450_3080",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_4750_2930",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_1300_1830",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region003_boulder_2900_2220",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_crag_moss_northwest",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_1000_3410",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_4350_2900",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_3800_1020",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_5500_1680",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_2830_1350",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_4790_2090",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_6000_2010",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region004_boulder_moss_2200_350",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_boulder_midriver",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_boulder_northwest",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region006_boulder_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region007_boulder_riversouth",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region008_boulder_south",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_019",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_020",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_021",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_placement_022",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_023",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_024",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_placement_025",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region001_placement_026",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region001_placement_027",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_028",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region002_placement_029",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_030",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_031",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_032",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_033",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_034",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_035",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region002_placement_039",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_boulder_eastbank",
+      "mode": "Solid",
+      "disposition": "reviewed, retained"
+    },
+    {
+      "id": "region006_boulder_north",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    },
+    {
+      "id": "region006_boulder_southwest",
+      "mode": "Solid",
+      "disposition": "placement corrected"
+    }
+  ]
+}

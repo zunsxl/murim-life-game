@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rock-contact",
+    "rect": [
+      7168,
+      3264,
+      2304,
+      1536
+    ],
+    "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\rock-contact-input.png"
+  },
+  {
+    "id": "east-north",
+    "rect": [
+      11008,
+      0,
+      2560,
+      4096
+    ],
+    "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-north-input.png"
+  },
+  {
+    "id": "east-middle",
+    "rect": [
+      11008,
+      3136,
+      2560,
+      4096
+    ],
+    "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-middle-input.png"
+  },
+  {
+    "id": "east-south",
+    "rect": [
+      11008,
+      6272,
+      2560,
+      4096
+    ],
+    "input": "C:\\Users\\andyb\\Documents\\Codex\\2026-11-30\\pro\\work\\seam-correction\\east-south-input.png"
+  }
+]

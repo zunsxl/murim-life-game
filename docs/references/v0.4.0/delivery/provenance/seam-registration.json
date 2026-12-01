@@ -1,0 +1,996 @@
+[
+  {
+    "id": "seam_000",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      0,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 22.548805236816406
+  },
+  {
+    "id": "seam_001",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      960,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 6.313717365264893
+  },
+  {
+    "id": "seam_002",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      1920,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 20.43889045715332
+  },
+  {
+    "id": "seam_003",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 28.235645294189453
+  },
+  {
+    "id": "seam_004",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_005",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 14.827230453491211
+  },
+  {
+    "id": "seam_006",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      6912,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 24.91907501220703
+  },
+  {
+    "id": "seam_007",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      7872,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 3.65968918800354
+  },
+  {
+    "id": "seam_008",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      5888,
+      8832,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 14.283398628234863
+  },
+  {
+    "id": "seam_009",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      0,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 22.06245231628418
+  },
+  {
+    "id": "seam_010",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      960,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 6.617795944213867
+  },
+  {
+    "id": "seam_011",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      1920,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 5.683919906616211
+  },
+  {
+    "id": "seam_012",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 25.000839233398438
+  },
+  {
+    "id": "seam_013",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 23.8376407623291
+  },
+  {
+    "id": "seam_014",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 18.200096130371094
+  },
+  {
+    "id": "seam_015",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      6912,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_016",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      7872,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 19.418479919433594
+  },
+  {
+    "id": "seam_017",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      12032,
+      8832,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 7.814563751220703
+  },
+  {
+    "id": "seam_018",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      0,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 6.8304595947265625
+  },
+  {
+    "id": "seam_019",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      1152,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 25.974374771118164
+  },
+  {
+    "id": "seam_020",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      2304,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 13.632219314575195
+  },
+  {
+    "id": "seam_021",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      3456,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 25.472354888916016
+  },
+  {
+    "id": "seam_022",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      4608,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 30.86968231201172
+  },
+  {
+    "id": "seam_023",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      6144,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 17.40694808959961
+  },
+  {
+    "id": "seam_024",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      7296,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 21.717077255249023
+  },
+  {
+    "id": "seam_025",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      8448,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 16.594982147216797
+  },
+  {
+    "id": "seam_026",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      9600,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 2.6231536865234375
+  },
+  {
+    "id": "seam_027",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      10752,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 9.748443603515625
+  },
+  {
+    "id": "seam_028",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      12288,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_029",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      13440,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_030",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      14592,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_031",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      15744,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_032",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      16896,
+      3200,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 22.02328109741211
+  },
+  {
+    "id": "seam_033",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      0,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 30.901809692382812
+  },
+  {
+    "id": "seam_034",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      1152,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 17.42747688293457
+  },
+  {
+    "id": "seam_035",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      2304,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 31.471956253051758
+  },
+  {
+    "id": "seam_036",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      3456,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 17.16120147705078
+  },
+  {
+    "id": "seam_037",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      4608,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 31.65752410888672
+  },
+  {
+    "id": "seam_038",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      6144,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 20.269025802612305
+  },
+  {
+    "id": "seam_039",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      7296,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 14.035426139831543
+  },
+  {
+    "id": "seam_040",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      8448,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 29.008182525634766
+  },
+  {
+    "id": "seam_041",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      9600,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 25.90013885498047
+  },
+  {
+    "id": "seam_042",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      10752,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 29.018388748168945
+  },
+  {
+    "id": "seam_043",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      12288,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 16.624202728271484
+  },
+  {
+    "id": "seam_044",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      13440,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 10.601367950439453
+  },
+  {
+    "id": "seam_045",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      14592,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 7.156102180480957
+  },
+  {
+    "id": "seam_046",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      15744,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 30.68512725830078
+  },
+  {
+    "id": "seam_047",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      16896,
+      6656,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 23.928030014038086
+  },
+  {
+    "id": "seam_048",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 22.01443862915039
+  },
+  {
+    "id": "seam_049",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 3.6056716442108154
+  },
+  {
+    "id": "seam_050",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 5.3287248611450195
+  },
+  {
+    "id": "seam_051",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_052",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 9.90616226196289
+  },
+  {
+    "id": "seam_053",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 19.753381729125977
+  },
+  {
+    "id": "seam_054",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      6912,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 6.659231185913086
+  },
+  {
+    "id": "seam_055",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      7872,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 3.359847068786621
+  },
+  {
+    "id": "seam_056",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      14080,
+      8832,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 3.421603202819824
+  },
+  {
+    "id": "seam_057",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      6912,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 10.769088745117188
+  },
+  {
+    "id": "seam_058",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      7872,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 26.661121368408203
+  },
+  {
+    "id": "seam_059",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      16128,
+      8832,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 5.117439270019531
+  },
+  {
+    "id": "seam_060",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      1792,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 5.33635139465332
+  },
+  {
+    "id": "seam_061",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      1792,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 21.017202377319336
+  },
+  {
+    "id": "seam_062",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      1792,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 21.636920928955078
+  },
+  {
+    "id": "seam_063",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      3840,
+      3456,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 17.126646041870117
+  },
+  {
+    "id": "seam_064",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      3840,
+      4416,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 21.721771240234375
+  },
+  {
+    "id": "seam_065",
+    "nativeSize": [
+      724,
+      2172
+    ],
+    "rect": [
+      3840,
+      5376,
+      512,
+      1536
+    ],
+    "registrationMaxPx": 2.24772310256958
+  },
+  {
+    "id": "seam_066",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      6144,
+      9856,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 8.692203521728516
+  },
+  {
+    "id": "seam_067",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      7296,
+      9856,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 32.0
+  },
+  {
+    "id": "seam_068",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      8448,
+      9856,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 8.414884567260742
+  },
+  {
+    "id": "seam_069",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      9600,
+      9856,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 6.194923400878906
+  },
+  {
+    "id": "seam_070",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "rect": [
+      10752,
+      9856,
+      1536,
+      512
+    ],
+    "registrationMaxPx": 4.83026647567749
+  }
+]
