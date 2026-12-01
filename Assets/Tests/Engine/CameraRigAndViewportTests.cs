@@ -198,7 +198,7 @@ namespace Murim.Tests.Engine
                 Rect expectedRect = mainCamera.rect;
                 Assert.That(expectedRect, Is.Not.EqualTo(new Rect(0f, 0f, 1f, 1f)));
 
-                string capturePath = Path.Combine("artifacts", "capture", "v0.3.0-default-1920x1080.png");
+                string capturePath = Path.Combine("artifacts", "capture", "v0.4.0-default-1920x1080.png");
                 DevCapture.CaptureToFile(mainCamera, capturePath);
                 Assert.That(File.Exists(capturePath), Is.True);
                 AssertRectApprox(mainCamera.rect, expectedRect.x, expectedRect.y, expectedRect.width, expectedRect.height);

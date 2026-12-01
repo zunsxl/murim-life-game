@@ -17,7 +17,7 @@ namespace Murim.Editor
         public const string GroundArtDirectory = "Assets/Resources/Art/Ground";
         public const string OccludersArtDirectory = "Assets/Resources/Art/Occluders";
         public const string OutputExecutablePath = "Builds/Windows/MurimLifeGame.exe";
-        public const string BuildReportPath = "artifacts/build/v0.3.0-build-report.json";
+        public const string BuildReportPath = "artifacts/build/v0.4.0-build-report.json";
 
         public static readonly string[] RequiredArtFiles = CreateRequiredArtFiles();
 
