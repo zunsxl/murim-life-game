@@ -2,8 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
-using System.IO.Compression;
-using System.Text;
 using Murim.Core.World;
 using Murim.View;
 using NUnit.Framework;
@@ -32,8 +30,6 @@ namespace Murim.Tests.Editor.Art
         private const byte MinVisualObstructionAlpha = 128;
         private const float MaxAnchorContactPx = 16f;
         private const float FadeRectToleranceCu = 0.001f;
-
-        private static readonly byte[] PngSignature = { 137, 80, 78, 71, 13, 10, 26, 10 };
 
         private static readonly (string FileName, int Width, int Height)[] ExpectedMistSpecs =
         {
@@ -69,19 +65,6 @@ namespace Murim.Tests.Editor.Art
             Bottom,
             Left,
             Right,
-        }
-
-        private sealed class PngInfo
-        {
-            public int Width;
-            public int Height;
-            public byte BitDepth;
-            public byte ColorType;
-            public byte CompressionMethod;
-            public byte FilterMethod;
-            public byte InterlaceMethod;
-            public bool HasTransparencyChunk;
-            public byte[] Pixels;
         }
 
         private sealed class GroundEdges
@@ -168,7 +151,7 @@ namespace Murim.Tests.Editor.Art
                 string atlasPath = OccludersArtDirectory + "/" + region.OccluderAtlasResource + ".png";
                 if (File.Exists(atlasPath))
                 {
-                    PngInfo atlasPng = ReadPng(atlasPath, decodePixels: false);
+                    PngInfo atlasPng = PngReader.ReadPng(atlasPath, decodePixels: false);
                     AssertPngCommonHeader(atlasPath, atlasPng, expectedColorType: 6, allowTrns: true);
                     AssertFileSizeUnderCap(atlasPath);
                     if (region.Derived)
@@ -206,7 +189,7 @@ namespace Murim.Tests.Editor.Art
                 string groundPath = GroundArtDirectory + "/" + region.GroundResource + ".png";
                 if (File.Exists(groundPath))
                 {
-                    PngInfo groundPng = ReadPng(groundPath, decodePixels: true);
+                    PngInfo groundPng = PngReader.ReadPng(groundPath, decodePixels: true);
                     Assert.That(groundPng.ColorType, Is.EqualTo(2), groundPath);
                     Assert.That(groundPng.InterlaceMethod, Is.EqualTo(0), groundPath);
                     Assert.That(groundPng.HasTransparencyChunk, Is.False, $"{groundPath} must not contain tRNS.");
@@ -224,7 +207,7 @@ namespace Murim.Tests.Editor.Art
                 string atlasPath = OccludersArtDirectory + "/" + region.OccluderAtlasResource + ".png";
                 if (region.Derived && File.Exists(atlasPath))
                 {
-                    PngInfo atlasPng = ReadPng(atlasPath, decodePixels: true);
+                    PngInfo atlasPng = PngReader.ReadPng(atlasPath, decodePixels: true);
                     Assert.That(atlasPng.ColorType, Is.EqualTo(6), atlasPath);
                     Assert.That(atlasPng.InterlaceMethod, Is.EqualTo(0), atlasPath);
                     Assert.That(atlasPng.Width, Is.EqualTo(region.AtlasWidthPx), atlasPath);
@@ -300,7 +283,7 @@ namespace Murim.Tests.Editor.Art
             {
                 string fileName = ExpectedMistSpecs[i].FileName;
                 string path = WorldArtDirectory + "/" + fileName;
-                PngInfo png = ReadPng(path, decodePixels: true);
+                PngInfo png = PngReader.ReadPng(path, decodePixels: true);
                 Assert.That(png.ColorType, Is.EqualTo(2), path);
                 Assert.That(png.InterlaceMethod, Is.EqualTo(0), path);
                 Assert.That(png.HasTransparencyChunk, Is.False, $"{path} must not contain tRNS.");
@@ -660,7 +643,7 @@ namespace Murim.Tests.Editor.Art
             bool allowTrns)
         {
             AssertFileSizeUnderCap(assetPath);
-            PngInfo png = ReadPng(assetPath, decodePixels: false);
+            PngInfo png = PngReader.ReadPng(assetPath, decodePixels: false);
             AssertPngCommonHeader(assetPath, png, expectedColorType, allowTrns);
             Assert.That(png.Width, Is.EqualTo(expectedWidth), $"{assetPath} width mismatch.");
             Assert.That(png.Height, Is.EqualTo(expectedHeight), $"{assetPath} height mismatch.");
@@ -770,187 +753,6 @@ namespace Murim.Tests.Editor.Art
             }
 
             return (double)diffSum / channelCount;
-        }
-
-        private static PngInfo ReadPng(string path, bool decodePixels)
-        {
-            using FileStream fs = File.OpenRead(path);
-            using var reader = new BinaryReader(fs);
-
-            byte[] sig = reader.ReadBytes(8);
-            Assert.That(sig, Is.EqualTo(PngSignature), $"Invalid PNG signature: {path}");
-
-            var info = new PngInfo();
-            MemoryStream idatStream = decodePixels ? new MemoryStream() : null;
-            bool seenIhdr = false;
-
-            try
-            {
-                while (fs.Position < fs.Length)
-                {
-                    int chunkLen = ReadInt32BigEndian(reader);
-                    string chunkType = Encoding.ASCII.GetString(reader.ReadBytes(4));
-
-                    if (chunkType == "IHDR")
-                    {
-                        Assert.That(chunkLen, Is.EqualTo(13), $"Invalid IHDR length in {path}");
-                        info.Width = ReadInt32BigEndian(reader);
-                        info.Height = ReadInt32BigEndian(reader);
-                        info.BitDepth = reader.ReadByte();
-                        info.ColorType = reader.ReadByte();
-                        info.CompressionMethod = reader.ReadByte();
-                        info.FilterMethod = reader.ReadByte();
-                        info.InterlaceMethod = reader.ReadByte();
-                        seenIhdr = true;
-                        reader.ReadUInt32(); // CRC
-                    }
-                    else if (chunkType == "tRNS")
-                    {
-                        info.HasTransparencyChunk = true;
-                        fs.Seek(chunkLen + 4L, SeekOrigin.Current);
-                    }
-                    else if (chunkType == "IDAT" && decodePixels)
-                    {
-                        byte[] data = reader.ReadBytes(chunkLen);
-                        idatStream.Write(data, 0, data.Length);
-                        reader.ReadUInt32(); // CRC
-                    }
-                    else if (chunkType == "IEND")
-                    {
-                        fs.Seek(chunkLen + 4L, SeekOrigin.Current);
-                        break;
-                    }
-                    else
-                    {
-                        fs.Seek(chunkLen + 4L, SeekOrigin.Current);
-                    }
-                }
-
-                Assert.That(seenIhdr, Is.True, $"Missing IHDR in {path}");
-                Assert.That(info.BitDepth, Is.EqualTo(ExpectedBitDepth), $"Unexpected PNG bit depth {info.BitDepth} in {path}");
-                Assert.That(info.InterlaceMethod, Is.EqualTo(0), $"Unexpected interlaced PNG (method {info.InterlaceMethod}) in {path}");
-                Assert.That(info.ColorType == 2 || info.ColorType == 6, Is.True, $"Unexpected PNG color type {info.ColorType} in {path}");
-
-                if (decodePixels)
-                {
-                    int bpp = info.ColorType == 6 ? 4 : 3;
-                    idatStream.Position = 0;
-                    int cmf = idatStream.ReadByte();
-                    int flg = idatStream.ReadByte();
-                    Assert.That(cmf & 0x0F, Is.EqualTo(8), $"Invalid zlib CM in {path}");
-                    Assert.That(((cmf << 8) | flg) % 31, Is.EqualTo(0), $"Invalid zlib header check in {path}");
-
-                    int stride = info.Width * bpp;
-                    var pixels = new byte[info.Height * stride];
-                    var rawRow = new byte[stride];
-                    var prevRow = new byte[stride];
-                    var currRow = new byte[stride];
-
-                    using var deflate = new DeflateStream(idatStream, CompressionMode.Decompress, leaveOpen: true);
-                    for (int y = 0; y < info.Height; y++)
-                    {
-                        int filter = deflate.ReadByte();
-                        Assert.That(filter, Is.InRange(0, 4), $"Unsupported PNG filter {filter} in {path}");
-                        ReadExact(deflate, rawRow, 0, stride);
-
-                        UnfilterRow(filter, rawRow, prevRow, currRow, bpp, stride);
-                        Buffer.BlockCopy(currRow, 0, pixels, y * stride, stride);
-
-                        byte[] swap = prevRow;
-                        prevRow = currRow;
-                        currRow = swap;
-                    }
-
-                    info.Pixels = pixels;
-                }
-
-                return info;
-            }
-            finally
-            {
-                idatStream?.Dispose();
-            }
-        }
-
-        private static void UnfilterRow(
-            int filter,
-            byte[] raw,
-            byte[] prev,
-            byte[] curr,
-            int bpp,
-            int stride)
-        {
-            switch (filter)
-            {
-                case 0:
-                    Buffer.BlockCopy(raw, 0, curr, 0, stride);
-                    break;
-                case 1:
-                    for (int i = 0; i < stride; i++)
-                    {
-                        byte left = i >= bpp ? curr[i - bpp] : (byte)0;
-                        curr[i] = (byte)(raw[i] + left);
-                    }
-                    break;
-                case 2:
-                    for (int i = 0; i < stride; i++)
-                    {
-                        curr[i] = (byte)(raw[i] + prev[i]);
-                    }
-                    break;
-                case 3:
-                    for (int i = 0; i < stride; i++)
-                    {
-                        int left = i >= bpp ? curr[i - bpp] : 0;
-                        int up = prev[i];
-                        curr[i] = (byte)(raw[i] + ((left + up) >> 1));
-                    }
-                    break;
-                case 4:
-                    for (int i = 0; i < stride; i++)
-                    {
-                        byte left = i >= bpp ? curr[i - bpp] : (byte)0;
-                        byte up = prev[i];
-                        byte upLeft = i >= bpp ? prev[i - bpp] : (byte)0;
-                        curr[i] = (byte)(raw[i] + PaethPredictor(left, up, upLeft));
-                    }
-                    break;
-            }
-        }
-
-        private static byte PaethPredictor(byte a, byte b, byte c)
-        {
-            int p = a + b - c;
-            int pa = Math.Abs(p - a);
-            int pb = Math.Abs(p - b);
-            int pc = Math.Abs(p - c);
-            if (pa <= pb && pa <= pc)
-            {
-                return a;
-            }
-
-            return pb <= pc ? b : c;
-        }
-
-        private static void ReadExact(Stream stream, byte[] buffer, int offset, int count)
-        {
-            int totalRead = 0;
-            while (totalRead < count)
-            {
-                int read = stream.Read(buffer, offset + totalRead, count - totalRead);
-                if (read <= 0)
-                {
-                    throw new EndOfStreamException("Unexpected end of PNG IDAT stream.");
-                }
-
-                totalRead += read;
-            }
-        }
-
-        private static int ReadInt32BigEndian(BinaryReader reader)
-        {
-            byte[] bytes = reader.ReadBytes(4);
-            return (bytes[0] << 24) | (bytes[1] << 16) | (bytes[2] << 8) | bytes[3];
         }
     }
 }

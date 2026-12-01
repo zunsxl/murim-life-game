@@ -93,7 +93,7 @@ namespace Murim.Tests.Editor.Build
             // T-BLD-03
             Assert.That(PlayerSettings.productName, Is.EqualTo("Murim Life Game"));
             Assert.That(PlayerSettings.companyName, Is.EqualTo("Murim Life Game"));
-            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.3.0"));
+            Assert.That(PlayerSettings.bundleVersion, Is.EqualTo("0.4.0"));
             Assert.That(PlayerSettings.colorSpace, Is.EqualTo(ColorSpace.Gamma));
 
             Assert.That(PlayerSettings.fullScreenMode, Is.EqualTo(FullScreenMode.Windowed));
