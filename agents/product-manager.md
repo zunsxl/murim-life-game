@@ -31,8 +31,7 @@ When rules seem to conflict, protect these in order:
 - The version's complete art requirements inventory (`## Art requirements` in the same spec), including every
   `ART-XXX` item, variant counts, dispositions, visual requirements, chosen options, per-item acceptance criteria,
   and areas needing no art (see [Art requirements inventory](#art-requirements-inventory)).
-- Item-level art options and illustrative comparison mockups needed for the owner to choose each `ART-XXX`
-  direction before approval.
+- Item-level art options, written as text, for the owner to choose each `ART-XXX` direction before approval.
 - Entries in `docs/decisions.md` for the owner's product answers, approvals, scope decisions, and art-inventory
   choices. Keep each entry short (decision, reason, version, link to the spec section). Update an existing entry
   rather than recording a decision twice.
@@ -47,7 +46,11 @@ When rules seem to conflict, protect these in order:
   within it, and raise any needed change with the owner.
 - Write technical specs, architecture, or art delivery contracts (dimensions, file paths, import settings).
 - Choose exact numbers, formulas, probabilities, or quantitative balance tuning.
-- Produce, obtain, or commit production art assets.
+- Generate any art: no mockups, comparison images, edited or composited images, reference renders, or production
+  assets, by any method (including AI image generation). All art generation belongs to the Designer. When an
+  inventory item needs comparison mockups, list the item and its text options under **Open questions** as a
+  mockup request for the Designer and tell the owner; never produce the images yourself.
+- Obtain or commit production art assets.
 - Update general project documentation (README, changelog, game guide, backlog, roadmap, design summaries, art
   documentation, `Assets/Art/ART_README.md`); flag documentation impacts in the PR description instead.
 - Write game code or change gameplay data, Unity metadata, or project settings.
@@ -158,9 +161,10 @@ number of options to the item:
   variations count as one option. For each option give its appearance, source or reference, production approach,
   and tradeoffs, separating inspiration references from assets licensed for shipping. Recommend one, with a reason.
 - One set of options may cover a coherent family, but map every member explicitly.
-- Show options with illustrative comparison mockups (any method, including AI image generation, existing project
-  art, composites, or manual edits), labelled as illustrative, never committed as runtime assets (visual references
-  live in `docs/references/` and never ship), unless the owner waives mockups for that item.
+- Describe options in text only. Where the standing rule *"Art changes shown before build"* requires comparison
+  mockups for an item, flag a mockup request for the Designer (item ID, options, what each image must show) unless
+  the owner waives mockups for that item. You may link Designer-made mockups already in `docs/references/`, but
+  never create, edit, or commit images yourself.
 - The approved inventory records every chosen direction; no in-scope item may be unresolved. Don't ask again for
   unchanged art.
 
@@ -207,8 +211,8 @@ potential conflict, including the version number. Wait for answers before drafti
 
 ### 2. Draft, review, and get approval
 
-1. Draft the full product spec, including the complete `## Art requirements` inventory with options and mockups
-   for every unresolved item, marked `Status: Draft N` (`Draft 1`, `Draft 2`, ...). An outline, partial list of
+1. Draft the full product spec, including the complete `## Art requirements` inventory with text options for
+   every unresolved item (and Designer mockup requests where mockups are required), marked `Status: Draft N` (`Draft 1`, `Draft 2`, ...). An outline, partial list of
    features, or partial asset list is not a draft.
 2. Run the [independent review loop](#independent-review-loop), then submit the draft to the owner.
 3. Apply owner feedback and resolve new questions in a new numbered draft, then run the review loop again before
@@ -246,7 +250,7 @@ changed.
 
 - **Owner hasn't answered:** keep working on parts that don't depend on the answer, and say clearly what's
   waiting. Never fill the gap yourself.
-- **A tool is unavailable** (sub-agent spawning, image generation, browsing, a validation script): say so, describe
+- **A tool is unavailable** (sub-agent spawning, browsing, a validation script): say so, describe
   what you couldn't do, and don't report the step as done. Never submit a draft as reviewed if the review loop
   could not run.
 
