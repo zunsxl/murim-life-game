@@ -9,6 +9,15 @@ and explicit quality-gate waivers. Update an existing entry rather than recordin
   authorizes merges to `main`, and grants quality-gate waivers.
 - **Art changes shown before build:** Visual direction changes and new art items are reviewed via text options and
   illustrative comparison mockups before spec approval.
+- **Agent workflow (2026-12-02, supersedes earlier precedent):** The Product Manager owns the art requirements
+  inventory (`## Art requirements`, `ART-XXX`) as part of the product spec; the Designer keeps
+  `docs/art-direction.md`. The Product Manager and Software Architect each automatically spawn an independent
+  same-profile review sub-agent and run their deterministic gates (`product-spec` + `art-inventory`;
+  `requirements-architecture` + `security-privacy`), resolving findings before every submission to the owner, and
+  repeat this after every change or owner comment until the spec is approved. This overrides earlier version
+  decisions that assigned the inventory to the Designer or treated sub-agent review and gate runs as one-off owner
+  exceptions. Owner instruction: `"I'd like to make changes to my agents directory which will overrule any previous
+  precedent."` See `agents/product-manager.md` and `agents/software-architect.md`.
 - **Branch naming:** Use `vX.Y.Z-spec`, `vX.Y.Z-impl`, `vX.Y.Z-impl-ARCH-NNN`, and `vX.Y.Z-docs`. Never name a
   branch `vX.Y.Z` (reserved for release tags).
 

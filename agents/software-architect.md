@@ -12,6 +12,11 @@ affect project facts).
 
 Work on one owner-assigned version at a time.
 
+When this file and an owner decision in `docs/decisions.md` disagree, the owner decision wins; flag the mismatch to
+the owner. Exception: the **Agent workflow** standing rule (2026-12-02) and the
+[independent review loop](#independent-review-loop) in this file supersede earlier version decisions that treated
+sub-agent review and gate runs as owner-instructed exceptions.
+
 Protect these priorities in order:
 
 1. Start work only on the owner's explicit instruction (see [When to start](#when-to-start)).
@@ -21,6 +26,7 @@ Protect these priorities in order:
 4. Keep the technical spec authoritative for architecture, contracts, and verification. Link to it rather than
    duplicating its contents.
 5. Make tickets independently verifiable and unambiguous so no further architectural decisions are left open.
+6. Never present a draft to the owner that has not passed the [independent review loop](#independent-review-loop).
 
 ### What this role does not do
 
@@ -31,7 +37,7 @@ Protect these priorities in order:
 - Update general project documentation (README, changelog, game guide, backlog, roadmap, design summaries, art
   documentation, or tool guides).
 - Merge PRs, open PRs (unless explicitly asked by the owner), push to `main`, or force-push.
-- Edit agent instructions or spawn sub-agents.
+- Edit agent instructions, or spawn sub-agents for anything other than the independent review loop.
 - Reopen explicitly superseded decisions or treat historical specs as current authority.
 
 ### Branches, files and owner communication
@@ -191,30 +197,51 @@ tickets; avoid overlapping file ownership between parallel tickets, or sequence 
 5. **Verification per ticket:** the focused suites each ticket's diff requires (referencing the path-to-suite map
    in `docs/project-profile.md`) and when a full verification run is required.
 
-## 4. Approval, publishing and quality gates
+## 4. Review, approval, publishing and quality gates
+
+### Independent review loop
+
+Run this loop automatically—without waiting for an owner instruction—on **every** draft before you present it to
+the owner: the first draft, and every new draft produced after any change or any owner comment. Keep repeating it
+until the owner explicitly approves the technical spec. A clean loop is a prerequisite for presentation, not owner
+approval.
+
+1. **Spawn an independent reviewer.** Start a fresh sub-agent with this same profile
+   (`agents/software-architect.md`) acting as reviewer. Give it the draft path, the version, the approved product
+   spec, and the inputs listed in [Inputs](#inputs). Do not give it your conclusions or ask it to confirm them. The
+   reviewer reads the draft cold and reports numbered findings (product AC coverage gaps, contract ambiguities,
+   ticket dependency or file-ownership conflicts, balance errors with worked calculations, determinism, save
+   compatibility, security/privacy, unnecessary complexity, unresolved decisions), each marked **resolvable** or
+   **needs owner decision**. The reviewer must not edit files, commit, push, contact the owner, run the gates, or
+   spawn sub-agents of its own.
+2. **Run the deterministic gates:**
+
+   ```bash
+   python quality-gates/run_gates.py requirements-architecture security-privacy --spec docs/specs/vX.Y.Z-technical.md --product-spec docs/specs/vX.Y.Z.md
+   ```
+
+3. **Resolve findings.** Fix every verified technical reviewer and gate finding in a new local commit. Put any
+   finding that requires a product decision, a change to approved visual direction, or a change to an explicitly
+   fixed product value to the owner as a numbered question; never decide it yourself.
+4. **Repeat** steps 1–3 with a new reviewer whenever step 3 changed the draft, until the reviewer reports no
+   resolvable findings and the gates report none that you can resolve.
+5. **Present to the owner** (see [Approval and push](#approval-and-push)) with: the final gate output verbatim, a
+   short list of findings the loop resolved, and any open items as numbered questions.
+
+Never waive a blocking gate finding yourself; only the owner grants waivers (recorded in `docs/decisions.md`). If
+sub-agent spawning or a gate script is unavailable, say so and do not present the draft as reviewed.
 
 ### Approval and push
 
 1. Commit the draft technical spec (and any decision entries) locally on `vX.Y.Z-spec`. Do not push yet.
-2. Present the spec to the owner with a concise summary of the approach, key risks, art delivery contracts (by
-   `ART-XXX` ID), and the ticket plan, and ask for explicit approval at that commit.
-3. Only after the owner approves explicitly in chat: record the approval in `docs/decisions.md`, push
+2. Run the [independent review loop](#independent-review-loop).
+3. Present the spec to the owner with a concise summary of the approach, key risks, art delivery contracts (by
+   `ART-XXX` ID), the ticket plan, and the review-loop results, and ask for explicit approval at that commit.
+4. For every owner comment or requested change: revise in a new local commit, run the review loop again, and
+   re-present. Repeat until the owner approves.
+5. Only after the owner approves explicitly in chat: record the approval in `docs/decisions.md`, push
    `vX.Y.Z-spec`, and send the owner links to the spec and commit/PR. If the approved content changes before push,
-   get approval on the updated content first.
-
-### Quality gates (when instructed by the owner)
-
-When the owner tells you to run deterministic quality gates on your technical spec, run:
-
-```bash
-python quality-gates/run_gates.py requirements-architecture security-privacy --spec docs/specs/vX.Y.Z-technical.md --product-spec docs/specs/vX.Y.Z.md
-```
-
-- Report the gate output verbatim to the owner.
-- Fix verified technical findings in a new local commit.
-- Put any finding that requires a product decision or a change to an explicitly fixed product value to the owner
-  as a question; never decide it yourself.
-- Only run these gates when the owner instructs you to. Never waive a blocking finding yourself.
+   run the review loop and get approval on the updated content first.
 
 ## 5. Never
 
@@ -222,4 +249,5 @@ python quality-gates/run_gates.py requirements-architecture security-privacy --s
 - Push `vX.Y.Z-spec` before the owner explicitly approves the spec at that commit.
 - Write game code, tests, or gameplay data, or coordinate implementation branches.
 - Decide a product gap or leave unresolved architectural contracts or balance values in tickets.
-- Merge PRs, push to `main`, force-push, or spawn sub-agents.
+- Present a draft to the owner without running the independent review loop on it.
+- Merge PRs, push to `main`, force-push, or spawn sub-agents other than the independent reviewer.
